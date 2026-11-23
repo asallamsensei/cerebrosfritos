@@ -801,6 +801,26 @@ function borrarProgresoGuardado(){
 }
 
 const ACCESOS = {
+  "preventiva132": {
+    "estudiante": "Preparación profesional",
+    "titulo": "Procuraduría · Función preventiva · Resolución 132 de 2014",
+    "subtitulo": "Artículos 11 y 12 · 20 preguntas originales de práctica",
+    "archivo": "data/simulacro_preventiva132_20_preguntas.json",
+    "ordenAleatorio": true,
+    "modoExamen": true,
+    "minutos": 30,
+    "esPreventiva132": true
+  },
+  "preventiva132_estudio": {
+    "estudiante": "Preparación profesional",
+    "titulo": "Procuraduría · Función preventiva · Resolución 132 de 2014 · Estudio",
+    "subtitulo": "Artículos 11 y 12 · 20 preguntas originales de práctica",
+    "archivo": "data/simulacro_preventiva132_20_preguntas.json",
+    "ordenAleatorio": true,
+    "modoExamen": false,
+    "esPreventiva132": true
+  },
+
   "procuraduria_mix_1": {
   "estudiante": "Preparación profesional",
   "titulo": "Procuraduría · Convocatoria 142–2026 · Mixto 1",
@@ -1305,6 +1325,21 @@ function configurarModo(){
       : "Modo estudio sin tiempo: responde y pulsa Comprobar para leer la explicación. ")
       + "Cada nuevo intento selecciona 10 preguntas de cada uno de los tres bancos y mezcla las 30. La distribución por temas varía. Recargar conserva la selección y el avance guardados; Reiniciar o Repetir simulacro genera una selección nueva. Práctica orientativa, no prueba oficial; el porcentaje de aciertos no equivale al puntaje oficial.";
   }
+  if(accesoActual?.esPreventiva132){
+    aviso.classList.remove("hidden");
+    aviso.innerText = (modoExamen
+      ? "Simulacro de práctica de 30 minutos. Puedes volver y cambiar tus respuestas antes de la entrega. Las explicaciones y su fuente aparecen al entregar. "
+      : "Estudio sin límite de tiempo. Selecciona una opción y pulsa Comprobar para leer la explicación. ")
+      + "Material de práctica no oficial sobre los artículos 11 y 12 de la Resolución 132 de 2014.";
+    if(!modoExamen && !modoRepaso){
+      const enlace = document.createElement("a");
+      enlace.href = "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm";
+      enlace.target = "_blank";
+      enlace.rel = "noopener noreferrer";
+      enlace.textContent = "Consultar la Resolución 132 de 2014 en el Normograma";
+      aviso.append(document.createTextNode(" "), enlace);
+    }
+  }
   if(modoRepaso){
     aviso.classList.remove("hidden");
     aviso.innerText = "Repaso de fallos sin tiempo: solo incluye respuestas incorrectas, no preguntas omitidas. Al elegir una opción verás inmediatamente la respuesta correcta y su explicación. Léelas antes de avanzar. Tu resultado inicial no se modifica.";
@@ -1697,6 +1732,9 @@ function terminarSimulacro(tiempoAgotado = false){
     `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. ${mensaje} Este porcentaje es de práctica; no equivale al resultado global ni garantiza ingreso a la UNAM.`;
   if(accesoActual?.esPGN142){
     document.getElementById("mensajeFinal").innerText = `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. ${mensaje} Porcentaje de práctica, no puntaje oficial. El concurso pondera conocimientos 70%, comportamentales 20% y antecedentes 10%, con calificación estadística. Esta práctica no determina aprobación ni ingreso.`;
+  }
+  if(accesoActual?.esPreventiva132){
+    document.getElementById("mensajeFinal").innerText = `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. ${mensaje} Este resultado corresponde solo a la práctica de los artículos 11 y 12, no a un puntaje oficial ni a una decisión del concurso.`;
   }
   if(modoRepaso){
     document.getElementById("mensajeFinal").innerText = `Repaso completado: ${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores. Este resultado corresponde solo a esta ronda y no cambia tu resultado inicial. ${s.errores ? "Puedes volver a practicar los errores de esta ronda." : "Has resuelto correctamente todos los fallos de esta ronda."}`;

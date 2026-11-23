@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pgn132-01",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Una alcaldía está por ejecutar una obra vial. Al revisar el diseño, la PGN detecta que la única entrada accesible al centro de salud quedaría bloqueada. Las obras aún no empiezan y la entrada funciona. ¿Qué actuación corresponde a este momento?",
+    "opciones": {
+      "a": "Acompañar a usuarios para gestionar una entrada de emergencia ya cerrada.",
+      "b": "Intervenir para reanudar un servicio de salud ya suspendido.",
+      "c": "Advertir el riesgo y promover un acceso alternativo antes del inicio.",
+      "d": "Explicar a un usuario cómo solicitar una copia del plano vial."
+    },
+    "respuesta": "c",
+    "explicacion": "La entrada sigue disponible. Se identifica un riesgo y se actúa antes de que la obra afecte el acceso: anticipación (11.1).",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.1"
+  },
+  {
+    "id": "pgn132-02",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Una mujer llama a la PGN porque quiere solicitar atención a una entidad pública y no sabe qué canal utilizar. Pide que le expliquen cómo presentar su solicitud. No solicita una actuación de vigilancia. ¿Qué actuación se ajusta a su necesidad?",
+    "opciones": {
+      "a": "Indicarle ante quién presentar la solicitud y por qué vía.",
+      "b": "Solicitar medidas para restituir el servicio que perdió la usuaria.",
+      "c": "Abrir seguimiento sobre posibles cuellos de botella del procedimiento.",
+      "d": "Inspeccionar el trámite y pedir un plan por demoras de la entidad."
+    },
+    "respuesta": "a",
+    "explicacion": "La usuaria busca una guía para ejercer su derecho ante otra entidad. Lo determinante es el propósito de su consulta, no que use el teléfono: orientación (11.3).",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.3"
+  },
+  {
+    "id": "pgn132-03",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Una falla ya dejó sin agua a varios barrios. La PGN hace seguimiento a medidas para abastecer a las familias afectadas y evitar que se prolongue la interrupción. ¿Qué explica mejor la clasificación de esta actuación?",
+    "opciones": {
+      "a": "La actuación es anticipación porque se quiere evitar una nueva interrupción.",
+      "b": "La acción es mitigación o restitución porque responde al corte ya ocurrido.",
+      "c": "Es orientación porque se informará a la comunidad por dónde pasa el reparto.",
+      "d": "La intervención es anticipación porque todavía pueden afectarse más barrios."
+    },
+    "respuesta": "b",
+    "explicacion": "Ya ocurrió la afectación. Controlar sus efectos y prevenir su repetición no convierte la actuación en anticipación: mitigación y/o restitución (11.2).",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.2"
+  },
+  {
+    "id": "pgn132-04",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 12 · Competencia",
+    "pregunta": "Dos dependencias de la PGN tienen competencia para conocer del mismo asunto. Una está en el lugar de los hechos y la otra fuera de él. No se ha dispuesto una asignación especial. Según el criterio territorial, ¿cuál se prefiere?",
+    "opciones": {
+      "a": "La situada donde se radicó la petición del ciudadano.",
+      "b": "La ubicada en el lugar donde ocurrieron los hechos.",
+      "c": "La que está en el domicilio habitual del solicitante.",
+      "d": "La que recibió primero la documentación del asunto."
+    },
+    "respuesta": "b",
+    "explicacion": "El criterio territorial del 12.1 prefiere, entre dependencias competentes, la del lugar de ocurrencia de los hechos.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 12.1"
+  },
+  {
+    "id": "pgn132-05",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Antes de adjudicar el transporte escolar del siguiente semestre, un análisis de oficio identifica que el itinerario proyectado excluye una vereda. El servicio actual sí llega allí. ¿Qué sustenta una actuación anticipada?",
+    "opciones": {
+      "a": "El riesgo identificado en las rutas antes de la adjudicación.",
+      "b": "La necesidad de informar a quienes pidieron el horario actual.",
+      "c": "La existencia de una petición individual para conocer la ruta vigente.",
+      "d": "La inexistencia de una queja formal por la vereda en cuestión."
+    },
+    "respuesta": "a",
+    "explicacion": "El análisis de oficio permite detectar un riesgo en la gestión pública y actuar antes de que se concrete. No se requiere esperar una queja o una vulneración (11.1).",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.1"
+  },
+  {
+    "id": "pgn132-06",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "En un colegio público ya hubo estudiantes excluidos por un criterio indebido de matrícula. La regla se eliminó, pero la PGN verifica que se reviertan las exclusiones y que no se use de nuevo. ¿Qué finalidad encaja con el escenario?",
+    "opciones": {
+      "a": "Prevenir la primera aplicación de una regla de matrícula futura.",
+      "b": "Orientar sobre los canales generales sin revisar las exclusiones.",
+      "c": "Explicar el calendario a quienes aún no han pedido un cupo.",
+      "d": "Recuperar el acceso perdido y prevenir que se repita la exclusión."
+    },
+    "respuesta": "d",
+    "explicacion": "Eliminar la regla no borra lo ocurrido. Procurar el restablecimiento y prevenir la reiteración son fines del escenario de mitigación y/o restitución (11.2).",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.2"
+  },
+  {
+    "id": "pgn132-07",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Una empresa privada administra recursos públicos de un programa municipal. Una persona le pregunta a la PGN por dónde debe presentar una solicitud para acceder al programa. No denuncia una negativa. ¿En qué escenario encaja la respuesta que solo explica la ruta?",
+    "opciones": {
+      "a": "Restitución, porque se procura que la persona llegue a recibir un beneficio.",
+      "b": "Mitigación, porque la atención de la petición disminuye el perjuicio.",
+      "c": "Orientación, porque se explica cómo ejercer el derecho ante el operador.",
+      "d": "Anticipación, por la posibilidad de trabas cuando empiece el trámite."
+    },
+    "respuesta": "c",
+    "explicacion": "El 11.3 incluye orientación para ejercer derechos ante entidades y particulares que administran recursos públicos. Ser privado no excluye al operador de ese supuesto.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.3"
+  },
+  {
+    "id": "pgn132-08",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 12 · Competencia",
+    "pregunta": "Para distribuir un asunto preventivo entre delegadas se analiza qué dependencia tiene asignada la materia. ¿Qué información permite aplicar de forma correcta ese criterio?",
+    "opciones": {
+      "a": "La fecha de radicación y el área que recibió los documentos.",
+      "b": "El domicilio del solicitante y la ubicación de la entidad vigilada.",
+      "c": "La materia del asunto y los actos que asignan esas competencias.",
+      "d": "El lugar de los hechos y la oficina que recibió el primer aviso."
+    },
+    "respuesta": "c",
+    "explicacion": "El criterio temático vincula la materia del asunto con las funciones de las delegadas según los actos de distribución, asignación y delegación (12.2).",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 12.2"
+  },
+  {
+    "id": "pgn132-09",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "En una visita presencial, una asociación pregunta qué pasos seguir para acceder a información pública de una entidad. La PGN describe el trámite y los canales para solicitarla. ¿Qué rasgo define el escenario?",
+    "opciones": {
+      "a": "La PGN vigila el riesgo general derivado de los sistemas de archivo.",
+      "b": "La asociación acude en busca de una guía para ejercer su derecho.",
+      "c": "Se busca revertir una negativa de información ya comunicada.",
+      "d": "El asunto se clasifica por el lugar en que vive la asociación."
+    },
+    "respuesta": "b",
+    "explicacion": "La finalidad de la atención es orientar a quienes acuden. No se describe una negativa previa ni un análisis preventivo de riesgo institucional (11.3).",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.3"
+  },
+  {
+    "id": "pgn132-10",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Una entidad suspendió pagos que ya correspondían a varias personas. El operador se entera por una petición y hace seguimiento al restablecimiento de los pagos para contener los efectos. ¿Cuál es el dato más relevante para clasificar el escenario?",
+    "opciones": {
+      "a": "La actuación surgió de una petición presentada por interesados.",
+      "b": "La entidad pretende corregir errores en el calendario futuro.",
+      "c": "Los pagos ya se habían suspendido antes de la intervención.",
+      "d": "Los solicitantes debieron informar a la sede de la PGN."
+    },
+    "respuesta": "c",
+    "explicacion": "La petición no define por sí sola el escenario. Aquí ya ocurrió la afectación y la actuación procura restablecer el derecho y limitar efectos: 11.2.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.2"
+  },
+  {
+    "id": "pgn132-11",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Una petición priorizada alerta sobre una posible reducción de personal que dejaría sin atención una oficina pública. La PGN comprueba que el riesgo es concreto, pero la oficina sigue atendiendo. ¿Qué distingue este supuesto de la orientación?",
+    "opciones": {
+      "a": "Se actúa sobre el riesgo mientras la oficina aún presta atención.",
+      "b": "La PGN se limita a explicar el canal por el que se presenta una queja.",
+      "c": "La clasificación depende de que la petición haya llegado por escrito.",
+      "d": "El análisis se enfoca en restituir una atención ya interrumpida."
+    },
+    "respuesta": "a",
+    "explicacion": "La actuación no se limita a indicar una ruta. Se evalúa un riesgo y se busca evitar su materialización antes de que se pierda el servicio (11.1).",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.1"
+  },
+  {
+    "id": "pgn132-12",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 12 · Competencia",
+    "pregunta": "Una dependencia territorial tramita un asunto preventivo. Otra dependencia que tiene competencia nacional decide asumirlo. ¿Qué condición fija la regla territorial para ese desplazamiento?",
+    "opciones": {
+      "a": "La territorial debe remitir el asunto solo cuando cierre su gestión.",
+      "b": "Se requiere autorización expresa de la dependencia desplazada.",
+      "c": "La nacional debe comunicar antes que asume la competencia.",
+      "d": "Solo puede ocurrir antes de que se radique la actuación."
+    },
+    "respuesta": "c",
+    "explicacion": "Según el 12.1, la dependencia competente a nivel nacional puede desplazar a la territorial en cualquier momento, previa comunicación de la que asume.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 12.1"
+  },
+  {
+    "id": "pgn132-13",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Después de una afectación, la PGN interviene aunque el hecho puntual ya cesó. La actuación busca evitar que se agraven sus secuelas y que el hecho se repita. ¿Qué escenario describe mejor esa finalidad?",
+    "opciones": {
+      "a": "Anticipación, si existe el riesgo de que el hecho vuelva a ocurrir.",
+      "b": "Mitigación y/o restitución, por responder a la vulneración previa.",
+      "c": "Orientación, si los afectados ahora conocen la entidad competente.",
+      "d": "Orientación, porque los afectados pueden preguntar por la situación."
+    },
+    "respuesta": "b",
+    "explicacion": "El escenario 11.2 no exige que la conducta siga ocurriendo: también comprende contener secuelas e impedir la reiteración.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.2"
+  },
+  {
+    "id": "pgn132-14",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Una persona desconoce a quién acudir para pedir un ajuste de accesibilidad. Escribe a la PGN y una funcionaria explica cómo formular su petición. Todavía no se ha evaluado el riesgo del caso ni se busca reparar un daño. ¿Cómo se clasifica esa atención?",
+    "opciones": {
+      "a": "Restitución a raíz de una decisión que negó el ajuste.",
+      "b": "Orientación para que pueda gestionar el derecho solicitado.",
+      "c": "Mitigación de una limitación reconocida al revisar el caso.",
+      "d": "Anticipación de una falla comprobada en la gestión pública."
+    },
+    "respuesta": "b",
+    "explicacion": "La respuesta ayuda al público a tramitar un derecho. Que el ajuste todavía no se haya pedido no convierte esa guía en una actuación anticipada de vigilancia (11.3).",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.3"
+  },
+  {
+    "id": "pgn132-15",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "La PGN analiza informes de mantenimiento y detecta que varios ascensores de un edificio público podrían quedar inhabilitados simultáneamente. Pide revisar el plan antes de que se afecte el ingreso. ¿Qué papel cumple la información en este caso?",
+    "opciones": {
+      "a": "Acredita que se restituyó el acceso tras una suspensión.",
+      "b": "Documenta los efectos de una suspensión que ya tuvo lugar.",
+      "c": "Permite orientar una solicitud individual por el canal disponible.",
+      "d": "Permite advertir un riesgo y actuar antes de la afectación."
+    },
+    "respuesta": "d",
+    "explicacion": "La información estratégica se usa para identificar un riesgo y evitar que ocurra. Ese uso preventivo anticipado se recoge en el 11.1 y su parágrafo.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.1"
+  },
+  {
+    "id": "pgn132-16",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 12 · Competencia",
+    "pregunta": "Se asigna expresamente un mismo asunto preventivo a dos dependencias a la vez. Una propone que cada una elabore actuaciones sin comunicarlas con la otra. ¿Qué exige el artículo 12 para esa asignación?",
+    "opciones": {
+      "a": "Que la primera que actúe se quede automáticamente con todo.",
+      "b": "Que ninguna intervenga hasta que haya una nueva asignación.",
+      "c": "Que cada una actúe por separado según quién radicó la solicitud.",
+      "d": "Que coordinen sus actuaciones sobre el asunto asignado."
+    },
+    "respuesta": "d",
+    "explicacion": "El primer parágrafo exige coordinación cuando dos o más dependencias reciben simultáneamente el conocimiento del asunto.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 12.par.1"
+  },
+  {
+    "id": "pgn132-17",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Después de que una entidad le negó una solicitud, una persona consulta a la PGN únicamente para saber qué mecanismo puede usar y dónde presentarlo. La PGN se limita a explicar esa ruta. ¿Qué clasifica su actuación en ese momento?",
+    "opciones": {
+      "a": "La indicación de un mecanismo anticipa un acto futuro y por eso es anticipación.",
+      "b": "La existencia de una negativa anterior convierte toda atención en restitución.",
+      "c": "La respuesta es mitigación porque interviene sobre la decisión que causó el daño.",
+      "d": "La explicación de una vía de actuación es orientación, aunque ya hubo una negativa."
+    },
+    "respuesta": "d",
+    "explicacion": "La clasificación recae en lo que hace la PGN: orientar a la persona. Si actuara para contener o revertir la afectación, se examinaría el 11.2.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.3"
+  },
+  {
+    "id": "pgn132-18",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Dos municipios comparten infraestructura de drenaje. Una simulación anticipa reboses si continúan las obras como están programadas, pero todavía no hay daños ni interrupciones. ¿Cuál respuesta se ajusta más a la etapa descrita?",
+    "opciones": {
+      "a": "Advertir del riesgo y promover ajustes antes de que haya reboses.",
+      "b": "Verificar si las indemnizaciones ya reconocidas se pagaron oportunamente.",
+      "c": "Abrir seguimiento solo después de que se documenten los primeros daños.",
+      "d": "Explicar cómo reclamar a quienes ya perdieron sus bienes por los reboses."
+    },
+    "respuesta": "a",
+    "explicacion": "Hay evidencia sobre una afectación posible que todavía no ocurre. La respuesta evita que se materialice, en contraste con una intervención por daños existentes (11.1).",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.1"
+  },
+  {
+    "id": "pgn132-19",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 12 · Competencia",
+    "pregunta": "El equipo que realiza la radicación y el reparto propone enviar los asuntos a la oficina con menos casos, sin atender dónde ocurrieron los hechos ni qué materia tienen. ¿Qué debe hacerse según el artículo 12?",
+    "opciones": {
+      "a": "Aplicar los criterios pertinentes al clasificar y distribuir en el sistema.",
+      "b": "Repartir según carga de trabajo, con revisión solo si alguien objeta.",
+      "c": "Enviar a quien reciba el expediente, sin revisar las competencias asignadas.",
+      "d": "Resolver por el orden de llegada y dejar la clasificación para el cierre."
+    },
+    "respuesta": "a",
+    "explicacion": "El segundo parágrafo pide observar los criterios del artículo al clasificar y distribuir los asuntos en el sistema, sin afectar las facultades del Procurador General.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 12.par.2"
+  },
+  {
+    "id": "pgn132-20",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "Función preventiva",
+    "tema": "Artículo 11 · Escenarios",
+    "pregunta": "Un sistema de atención pública ya borró citas válidas de un grupo de usuarios. La PGN busca que se recuperen las citas y que se corrija el procedimiento para que el problema no vuelva. ¿Qué dato separa este caso de la anticipación?",
+    "opciones": {
+      "a": "La corrección del procedimiento puede evitar fallas en el futuro.",
+      "b": "Es necesario tener información antes de decidir cómo intervenir.",
+      "c": "La actuación de la PGN se realiza sobre la gestión de otra entidad.",
+      "d": "Se trata de una falla que ya privó de citas a usuarios concretos."
+    },
+    "respuesta": "d",
+    "explicacion": "La intervención parte de una afectación ya producida. Restituir las citas y evitar una repetición son fines del escenario 11.2.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm",
+    "referencia": "Resolución 132 de 2014, 11.2"
+  }
+]
