@@ -1,0 +1,410 @@
+[
+  {
+    "id": "pgn-cpaca-1",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Principios",
+    "pregunta": "Antes de imponer una sanción, una entidad decide usar como prueba un informe que nunca puso a disposición del investigado. ¿Qué debe hacer para garantizar el debido proceso?",
+    "opciones": {
+      "a": "Explicar el contenido del informe solo al notificar la sanción.",
+      "b": "Incorporar el informe sin traslado si proviene de otra entidad.",
+      "c": "Dar acceso al informe y permitir que el investigado lo controvierta.",
+      "d": "Reservar el informe hasta que el investigado interponga un recurso."
+    },
+    "respuesta": "c",
+    "explicacion": "La defensa y la contradicción deben garantizarse en la actuación. La procedencia oficial de la prueba no sustituye la oportunidad de controvertirla.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 3.1"
+  },
+  {
+    "id": "pgn-cpaca-2",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Principios",
+    "pregunta": "Una usuaria en situación de debilidad manifiesta necesita apoyo para intervenir en un trámite. ¿Qué permite el principio de igualdad?",
+    "opciones": {
+      "a": "Darle protección especial sin convertirla en un privilegio arbitrario.",
+      "b": "Atenderla de la misma forma aunque no pueda intervenir eficazmente.",
+      "c": "Exigirle que solicite a un juez el trato preferente antes de intervenir.",
+      "d": "Darle por probado el fondo de su solicitud para compensar la barrera."
+    },
+    "respuesta": "a",
+    "explicacion": "La igualdad exige trato y protección equivalentes y prevé protección especial frente a condiciones de debilidad manifiesta. No implica conceder de antemano lo solicitado.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 3.2"
+  },
+  {
+    "id": "pgn-cpaca-3",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Principios",
+    "pregunta": "Un servidor propone decidir primero una solicitud porque simpatiza con su promotor, sin un criterio objetivo de priorización. ¿Qué principio se afecta de forma más directa?",
+    "opciones": {
+      "a": "Coordinación entre las autoridades competentes.",
+      "b": "Publicidad de las actuaciones administrativas.",
+      "c": "Responsabilidad por omisiones de la entidad.",
+      "d": "Imparcialidad en el trámite de las solicitudes."
+    },
+    "respuesta": "d",
+    "explicacion": "La imparcialidad impide orientar el procedimiento por afectos, intereses o motivaciones subjetivas.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 3.3"
+  },
+  {
+    "id": "pgn-cpaca-4",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Principios",
+    "pregunta": "Una persona pide consultar una actuación sin reserva legal y, en otro caso, la entidad difunde sus decisiones sin esperar solicitudes. ¿Qué principios describe cada hecho, respectivamente?",
+    "opciones": {
+      "a": "Responsabilidad y economía.",
+      "b": "Transparencia y publicidad.",
+      "c": "Participación y buena fe.",
+      "d": "Publicidad y transparencia."
+    },
+    "respuesta": "b",
+    "explicacion": "La transparencia permite conocer las actuaciones salvo reserva legal. La publicidad exige que la autoridad dé a conocer sus decisiones en la forma prevista por la ley, sin esperar una petición.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 3.8 y 3.9"
+  },
+  {
+    "id": "pgn-cpaca-5",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Principios",
+    "pregunta": "Dos entidades tienen competencias complementarias y cada una inicia actuaciones aisladas, lo que dificulta el reconocimiento de un derecho. ¿Qué medida responde más directamente a la coordinación?",
+    "opciones": {
+      "a": "Publicar por separado los avances de cada actuación administrativa.",
+      "b": "Concertar las actuaciones entre las entidades, respetando sus competencias.",
+      "c": "Simplificar los formularios internos que usa cada una de las entidades.",
+      "d": "Centralizar las decisiones en la entidad que conoció primero del asunto."
+    },
+    "respuesta": "b",
+    "explicacion": "La coordinación exige concertar las actividades de las autoridades para cumplir sus funciones y reconocer los derechos, sin reasignar competencias.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 3.10"
+  },
+  {
+    "id": "pgn-cpaca-6",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Principios",
+    "pregunta": "Una irregularidad puramente formal, subsanable conforme al CPACA, impide llegar a una decisión de fondo. ¿Qué acción ilustra mejor el principio de eficacia?",
+    "opciones": {
+      "a": "Archivar el trámite y pedir una nueva solicitud para ordenar el expediente.",
+      "b": "Mantener la irregularidad y decidir de inmediato para reducir la espera.",
+      "c": "Sanear de oficio la irregularidad y continuar hacia la decisión de fondo.",
+      "d": "Trasladar el expediente a otra entidad para que decida sobre la solicitud."
+    },
+    "respuesta": "c",
+    "explicacion": "La eficacia busca que el procedimiento cumpla su finalidad. Exige remover obstáculos puramente formales y sanear las irregularidades cuando la ley lo permita.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 3.11"
+  },
+  {
+    "id": "pgn-cpaca-7",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Principios",
+    "pregunta": "Un procedimiento de oficio permanece inactivo, aunque no hay ningún acto pendiente de la persona interesada. ¿Qué principio se aplica de forma más directa al deber de impulsarlo sin demora injustificada?",
+    "opciones": {
+      "a": "Celeridad, por el impulso oportuno del trámite.",
+      "b": "Economía, por la optimización de los recursos.",
+      "c": "Publicidad, por la difusión de las decisiones.",
+      "d": "Participación, por la intervención ciudadana."
+    },
+    "respuesta": "a",
+    "explicacion": "La celeridad comprende el impulso oficioso y el cumplimiento diligente de los términos legales.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 3.13"
+  },
+  {
+    "id": "pgn-cpaca-8",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Recursos administrativos",
+    "pregunta": "Una persona quiere que la misma autoridad que expidió el acto definitivo aclare un punto de la decisión. ¿Qué recurso corresponde, como regla general?",
+    "opciones": {
+      "a": "Apelación ante el superior funcional inmediato.",
+      "b": "Apelación decidida por la autoridad que expidió el acto.",
+      "c": "Queja directa ante el superior de la autoridad.",
+      "d": "Reposición ante la autoridad que expidió el acto."
+    },
+    "respuesta": "d",
+    "explicacion": "La reposición la resuelve quien expidió el acto. Puede aclararlo, modificarlo, adicionarlo o revocarlo.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 74.1"
+  },
+  {
+    "id": "pgn-cpaca-9",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Recursos administrativos",
+    "pregunta": "Una dirección regional expide un acto definitivo apelable. La persona no quiere pedir reposición. ¿Cómo procede con la apelación?",
+    "opciones": {
+      "a": "La presenta ante el superior después de que se resuelva la reposición obligatoria.",
+      "b": "La presenta ante el superior inmediato para que resuelva sin intervención del emisor.",
+      "c": "La presenta ante quien decidió para que la resuelva su superior inmediato.",
+      "d": "La presenta ante quien decidió, que debe resolverla antes de elevarla al superior."
+    },
+    "respuesta": "c",
+    "explicacion": "En el régimen general, la apelación directa se presenta ante quien expidió el acto y la decide su superior inmediato administrativo o funcional. La reposición no es obligatoria.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 74.2 y 76"
+  },
+  {
+    "id": "pgn-cpaca-10",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Recursos administrativos",
+    "pregunta": "El alcalde expide, como jefe superior de la entidad territorial, un acto definitivo sometido al régimen general del CPACA. ¿Qué ocurre con la apelación?",
+    "opciones": {
+      "a": "Procede ante el personero si el acto afecta a un solo interesado.",
+      "b": "Procede ante el alcalde si se interpone junto con la reposición.",
+      "c": "Procede ante el gobernador como superior del nivel territorial.",
+      "d": "No procede por la calidad de la autoridad que tomó la decisión."
+    },
+    "respuesta": "d",
+    "explicacion": "El artículo 74 excluye la apelación contra actos de los representantes legales y jefes superiores de entidades y organismos territoriales.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 74.2"
+  },
+  {
+    "id": "pgn-cpaca-11",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Recursos administrativos",
+    "pregunta": "Se notifica el rechazo de una apelación. ¿Qué combinación identifica el recurso procedente, la autoridad y su término según el artículo 74?",
+    "opciones": {
+      "a": "Queja ante el superior, dentro de cinco días de la notificación.",
+      "b": "Queja ante el superior, dentro de diez días de la notificación.",
+      "c": "Queja ante quien negó, dentro de diez días de la notificación.",
+      "d": "Queja ante quien negó, dentro de cinco días de la notificación."
+    },
+    "respuesta": "a",
+    "explicacion": "La queja es facultativa y se interpone directamente ante el superior dentro de los cinco días siguientes a la notificación. Debe adjuntarse copia de la decisión que rechazó la apelación.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 74.3"
+  },
+  {
+    "id": "pgn-cpaca-12",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Recursos administrativos",
+    "pregunta": "Una dependencia expide un acto estrictamente preparatorio y ninguna norma expresa autoriza recurso. ¿Qué respuesta corresponde?",
+    "opciones": {
+      "a": "Procede apelación si el funcionario tiene superior.",
+      "b": "No procede recurso contra ese acto preparatorio.",
+      "c": "Procede reposición por haberse notificado el acto.",
+      "d": "Procede queja si se pide revisión del acto de trámite."
+    },
+    "respuesta": "b",
+    "explicacion": "Por regla general tampoco hay recurso contra los actos generales, de trámite o de ejecución. El artículo 75 admite excepciones cuando exista norma expresa.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 75"
+  },
+  {
+    "id": "pgn-cpaca-13",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Recursos administrativos",
+    "pregunta": "Se notifica por aviso un acto definitivo frente al que proceden reposición y apelación. En el régimen general, ¿cuál es el término para interponerlas por escrito?",
+    "opciones": {
+      "a": "Cinco días siguientes a la notificación por aviso.",
+      "b": "Diez días siguientes a la expedición de la decisión.",
+      "c": "Cinco días siguientes a la expedición de la decisión.",
+      "d": "Diez días siguientes a la notificación por aviso."
+    },
+    "respuesta": "d",
+    "explicacion": "El plazo de reposición y apelación es de diez días según el supuesto de notificación o publicación aplicable. Cinco días corresponde a la queja contra la decisión que rechaza la apelación.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 76"
+  },
+  {
+    "id": "pgn-cpaca-14",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Recursos administrativos",
+    "pregunta": "Se configura un acto presunto sobre una solicitud y el interesado aún no ha acudido al juez. ¿Qué regla temporal aplica a los recursos contra ese acto?",
+    "opciones": {
+      "a": "Deben interponerse en diez días a partir de configurarse el silencio.",
+      "b": "Pueden interponerse en cualquier tiempo, salvo que se acuda al juez.",
+      "c": "Solo pueden interponerse después de acudir ante el juez competente.",
+      "d": "Deben interponerse en cinco días a partir de configurarse el silencio."
+    },
+    "respuesta": "b",
+    "explicacion": "Para los actos presuntos el artículo 76 no aplica el término ordinario desde una notificación. Permite recurrir en cualquier tiempo salvo si ya se acudió al juez.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 76"
+  },
+  {
+    "id": "pgn-cpaca-15",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Recursos administrativos",
+    "pregunta": "Frente a un acto definitivo apelable, la autoridad competente se niega a recibir el escrito de apelación. ¿Qué vía contempla el artículo 76 para lograr que sea recibido y tramitado?",
+    "opciones": {
+      "a": "Presentar el escrito al procurador regional o al personero municipal.",
+      "b": "Presentar el escrito al defensor regional o al contralor municipal.",
+      "c": "Presentar el escrito al juez administrativo o al tribunal territorial.",
+      "d": "Presentar el escrito al alcalde municipal o al gobernador departamental."
+    },
+    "respuesta": "a",
+    "explicacion": "El procurador regional o el personero municipal pueden ordenar que se reciba y tramite el escrito y aplicar sanciones si hay lugar. La negativa a recibirlo no equivale al rechazo formal de una apelación.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 76"
+  },
+  {
+    "id": "pgn-cpaca-16",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Ministerio Público",
+    "pregunta": "El Ministerio Público no presentó la demanda. En un incidente de un proceso contencioso-administrativo detecta un riesgo para el patrimonio público. ¿En qué calidad puede intervenir?",
+    "opciones": {
+      "a": "Como autoridad judicial que resuelve el incidente de oficio.",
+      "b": "Como tercero que debe demostrar un perjuicio patrimonial propio.",
+      "c": "Como sujeto procesal especial, sin ser la parte demandante.",
+      "d": "Como apoderado de la entidad demandada que lo autorice."
+    },
+    "respuesta": "c",
+    "explicacion": "El Ministerio Público puede actuar como demandante o sujeto procesal especial e intervenir en procesos e incidentes para defender el orden jurídico, el patrimonio público y los derechos y garantías fundamentales.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 303, inciso primero"
+  },
+  {
+    "id": "pgn-cpaca-17",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Ministerio Público",
+    "pregunta": "En un proceso ejecutivo contencioso-administrativo, ¿qué decisiones señala el artículo 303 para notificación personal al Ministerio Público?",
+    "opciones": {
+      "a": "El mandamiento de pago, la sentencia y el primer auto de segunda instancia.",
+      "b": "La sentencia, la liquidación del crédito y el auto final de segunda instancia.",
+      "c": "El auto de medidas cautelares, la sentencia y el primer auto de primera instancia.",
+      "d": "El mandamiento de pago, el auto de pruebas y el último auto de segunda instancia."
+    },
+    "respuesta": "a",
+    "explicacion": "En los ejecutivos el artículo 303 enumera el mandamiento de pago, la sentencia y el primer auto de segunda instancia.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 303, inciso segundo"
+  },
+  {
+    "id": "pgn-cpaca-18",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Ministerio Público",
+    "pregunta": "Una demanda busca reparación patrimonial a cargo de una entidad pública. Hay indicios de dolo de un exservidor cuya conducta originó la demanda. ¿Qué puede hacer el Ministerio Público?",
+    "opciones": {
+      "a": "Declarar la responsabilidad patrimonial del exservidor.",
+      "b": "Solicitar que el exservidor sea vinculado al proceso.",
+      "c": "Vincular al exservidor al proceso por decisión propia.",
+      "d": "Sustituir a la entidad pública en su defensa judicial."
+    },
+    "respuesta": "b",
+    "explicacion": "El Ministerio Público puede solicitar la vinculación del servidor o exservidor por conducta dolosa o gravemente culposa en el supuesto descrito. Quien decide la solicitud es el juez.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 303.1"
+  },
+  {
+    "id": "pgn-cpaca-19",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Ministerio Público",
+    "pregunta": "Al intervenir en un proceso, el Ministerio Público encuentra razones para objetar la validez de un acto y de un contrato estatal. ¿Cuál atribución le reconoce el artículo 303?",
+    "opciones": {
+      "a": "Declarar la nulidad del acto y pedir la nulidad del contrato.",
+      "b": "Revocar el acto y suspender directamente el contrato estatal.",
+      "c": "Pedir la nulidad del acto y la nulidad absoluta del contrato.",
+      "d": "Anular el contrato y pedir la revocatoria directa del acto."
+    },
+    "respuesta": "c",
+    "explicacion": "El artículo 303 faculta al Ministerio Público para solicitar ambas declaraciones. No le atribuye la potestad jurisdiccional de anular por sí mismo.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 303.2 y 303.3"
+  },
+  {
+    "id": "pgn-cpaca-20",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Ministerio Público",
+    "pregunta": "Un juez imprueba mediante auto un acuerdo logrado en conciliación judicial. ¿Qué puede hacer el Ministerio Público frente a ese auto?",
+    "opciones": {
+      "a": "Cancelar la decisión y ordenar una nueva audiencia judicial.",
+      "b": "Abrir otra conciliación para dejar sin efectos el auto.",
+      "c": "Aprobar por su cuenta el acuerdo rechazado por el juez.",
+      "d": "Interponer el recurso que corresponda contra ese auto."
+    },
+    "respuesta": "d",
+    "explicacion": "La atribución de recurrir se refiere tanto a autos que aprueban como a los que imprueban acuerdos de conciliación judicial.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 303.4"
+  },
+  {
+    "id": "pgn-cpaca-21",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Principios",
+    "pregunta": "Una entidad rediseña su trámite para usar menos recursos y evitar trabajo duplicado sin disminuir la calidad ni la protección de los derechos. ¿Qué principio aplica de manera más directa?",
+    "opciones": {
+      "a": "Participación de las personas en el trámite.",
+      "b": "Economía en el uso del tiempo y los recursos.",
+      "c": "Imparcialidad frente a intereses personales.",
+      "d": "Publicidad de las decisiones de la autoridad."
+    },
+    "respuesta": "b",
+    "explicacion": "La economía exige usar los recursos con austeridad y eficiencia, sin reducir la calidad de la actuación ni la protección de derechos.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 3.12"
+  },
+  {
+    "id": "pgn-cpaca-22",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Recursos administrativos",
+    "pregunta": "Una persona pretende demandar un acto definitivo. El CPACA prevé apelación contra ese acto y se cumplen los supuestos para exigirla. ¿Cuál recurso es obligatorio para acceder a la jurisdicción?",
+    "opciones": {
+      "a": "Reposición y apelación en ese orden.",
+      "b": "Queja, aun si la apelación no fue rechazada.",
+      "c": "Reposición, aunque la apelación sea viable.",
+      "d": "Apelación, ya sea directa o subsidiaria."
+    },
+    "respuesta": "d",
+    "explicacion": "Cuando procede la apelación, el artículo 76 exige interponerla para acceder a la jurisdicción en el supuesto planteado. Puede interponerse directamente o como subsidiaria. La reposición y la queja son facultativas.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 76"
+  },
+  {
+    "id": "pgn-cpaca-23",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Ministerio Público",
+    "pregunta": "Además de intervenir en un proceso, ¿qué facultades especiales de carácter procesal reconoce el artículo 303 al Ministerio Público?",
+    "opciones": {
+      "a": "Interponer recursos extraordinarios y solicitar la revisión eventual de providencias.",
+      "b": "Ordenar de oficio la revisión eventual y elegir la sentencia que deberá dictar el juez.",
+      "c": "Modificar las providencias firmes y resolver la extensión de jurisprudencia a terceros.",
+      "d": "Decidir los recursos extraordinarios y llevar a cabo la revisión judicial de providencias."
+    },
+    "respuesta": "a",
+    "explicacion": "Puede interponer los recursos extraordinarios del Código y solicitar la extensión de jurisprudencia y la aplicación del mecanismo de revisión eventual. No le corresponde resolver esas solicitudes.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 303.5 y 303.6"
+  },
+  {
+    "id": "pgn-cpaca-24",
+    "tipo_pregunta": "juicio_situacional",
+    "categoria": "CPACA",
+    "tema": "Ministerio Público",
+    "pregunta": "En una conciliación prejudicial, el agente del Ministerio Público confirma que hay jurisprudencia unificada aplicable y la autoridad convocada se niega a conciliar. ¿Qué debe hacer el agente según el artículo 303?",
+    "opciones": {
+      "a": "Reanudar la audiencia para que el juez ordene acoger la propuesta de la parte convocante.",
+      "b": "Declarar concluida la audiencia para que el comité notifique que no habrá arreglo.",
+      "c": "Suspender la audiencia para que el comité de conciliación reconsidere su posición.",
+      "d": "Remitir el asunto al tribunal para que fije una fórmula obligatoria antes de reanudar."
+    },
+    "respuesta": "c",
+    "explicacion": "El parágrafo dispone suspender la audiencia para que el comité reconsidere, proponga una fórmula si corresponde o explique por qué considera inaplicable la jurisprudencia unificada.",
+    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "referencia": "Ley 1437 de 2011, art. 303, parágrafo"
+  }
+]
