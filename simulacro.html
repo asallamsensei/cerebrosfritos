@@ -801,6 +801,26 @@ function borrarProgresoGuardado(){
 }
 
 const ACCESOS = {
+  "cpaca1437": {
+    "estudiante": "Preparación profesional",
+    "titulo": "Procuraduría · CPACA · Ley 1437 de 2011",
+    "subtitulo": "Artículos 3, 74–76 y 303 · 24 preguntas originales de práctica",
+    "archivo": "data/simulacro_cpaca1437_24_preguntas.json",
+    "ordenAleatorio": true,
+    "modoExamen": true,
+    "minutos": 30,
+    "esCPACA1437": true
+  },
+  "cpaca1437_estudio": {
+    "estudiante": "Preparación profesional",
+    "titulo": "Procuraduría · CPACA · Ley 1437 de 2011 · Estudio",
+    "subtitulo": "Artículos 3, 74–76 y 303 · 24 preguntas originales de práctica",
+    "archivo": "data/simulacro_cpaca1437_24_preguntas.json",
+    "ordenAleatorio": true,
+    "modoExamen": false,
+    "esCPACA1437": true
+  },
+
   "preventiva132": {
     "estudiante": "Preparación profesional",
     "titulo": "Procuraduría · Función preventiva · Resolución 132 de 2014",
@@ -1325,6 +1345,21 @@ function configurarModo(){
       : "Modo estudio sin tiempo: responde y pulsa Comprobar para leer la explicación. ")
       + "Cada nuevo intento selecciona 10 preguntas de cada uno de los tres bancos y mezcla las 30. La distribución por temas varía. Recargar conserva la selección y el avance guardados; Reiniciar o Repetir simulacro genera una selección nueva. Práctica orientativa, no prueba oficial; el porcentaje de aciertos no equivale al puntaje oficial.";
   }
+  if(accesoActual?.esCPACA1437){
+    aviso.classList.remove("hidden");
+    aviso.innerText = (modoExamen
+      ? "Simulacro de 30 minutos. Puedes volver y cambiar tus respuestas antes de entregar. Las explicaciones aparecen al final. "
+      : "Estudio sin límite de tiempo. Pulsa Comprobar para leer la explicación. ")
+      + "Práctica no oficial: principios, recursos administrativos y atribuciones del Ministerio Público.";
+    if(!modoExamen && !modoRepaso){
+      const enlace = document.createElement("a");
+      enlace.href = "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249";
+      enlace.target = "_blank";
+      enlace.rel = "noopener noreferrer";
+      enlace.textContent = "Consultar el CPACA en el Gestor Normativo";
+      aviso.append(document.createTextNode(" "), enlace);
+    }
+  }
   if(accesoActual?.esPreventiva132){
     aviso.classList.remove("hidden");
     aviso.innerText = (modoExamen
@@ -1732,6 +1767,9 @@ function terminarSimulacro(tiempoAgotado = false){
     `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. ${mensaje} Este porcentaje es de práctica; no equivale al resultado global ni garantiza ingreso a la UNAM.`;
   if(accesoActual?.esPGN142){
     document.getElementById("mensajeFinal").innerText = `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. ${mensaje} Porcentaje de práctica, no puntaje oficial. El concurso pondera conocimientos 70%, comportamentales 20% y antecedentes 10%, con calificación estadística. Esta práctica no determina aprobación ni ingreso.`;
+  }
+  if(accesoActual?.esCPACA1437){
+    document.getElementById("mensajeFinal").innerText = `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. ${mensaje} Resultado de práctica, no puntaje oficial.`;
   }
   if(accesoActual?.esPreventiva132){
     document.getElementById("mensajeFinal").innerText = `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. ${mensaje} Este resultado corresponde solo a la práctica de los artículos 11 y 12, no a un puntaje oficial ni a una decisión del concurso.`;
