@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mapa público de los proyectos de Asallam Sensei y Dot: práctica de idiomas, libros, simulacros y herramientas.">
+<meta name="theme-color" content="#0b0d20">
+<title>Torre de control | Cerebros Fritos</title>
+<style>
+:root{color-scheme:dark;--fondo:#0b0d20;--panel:#201c2d;--panel2:#292336;--tinta:#faf5ff;--baja:#c5bcd5;--lila:#c8a7ff;--oro:#ffda77;--borde:#443953;--curva:20px}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:1rem/1.55 system-ui,sans-serif}a{color:inherit}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--oro);outline-offset:4px}h1,h2,h3,p{margin:0}h2{font-size:clamp(1.65rem,4vw,2.25rem);line-height:1.15}h3{font-size:1.25rem;line-height:1.22}.shell{max-width:1180px;margin:auto;padding:0 24px}.skip{position:absolute;left:1rem;top:.5rem;transform:translateY(-190%);background:var(--oro);color:#231830;padding:10px;z-index:2}.skip:focus{transform:none}.top{border-bottom:1px solid var(--borde)}.top .shell{display:flex;min-height:68px;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:10px}.marca{display:inline-flex;align-items:center;gap:10px;font-weight:800;text-decoration:none}.logo{display:grid;place-items:center;background:var(--lila);color:#211632;width:34px;height:34px;border-radius:10px}.pills{display:flex;gap:14px;flex-wrap:wrap}.pills a{color:var(--baja);text-decoration:none;font-size:.92rem}.pills a:hover{color:var(--oro)}
+.hero{padding:46px 0 38px;display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:24px}.eyebrow{font-size:.84rem;letter-spacing:.105em;text-transform:uppercase;font-weight:780;color:var(--oro);margin-bottom:10px}.hero h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.01;letter-spacing:-.06em;text-wrap:balance}.hero h1 span{color:var(--lila)}.lede{max-width:44ch;margin-top:16px;color:var(--baja);font-size:1.08rem}.hero-art{width:100%;max-width:350px;justify-self:end;display:block}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border:1px solid var(--borde);border-radius:10px;text-decoration:none;font-weight:680;background:var(--panel2);color:var(--tinta);gap:6px}.btn:hover{border-color:var(--lila)}.primary{background:var(--oro);color:#241937;border-color:transparent}.hero .btn{margin-top:20px}.rutas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.ruta{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}.ruta:hover{border-color:var(--lila)}.ruta small{display:block;color:var(--baja);font-size:.9rem}.ruta strong{display:block;color:var(--lila);margin-bottom:3px}.section{padding:42px 0 0;scroll-margin-top:1rem}.sub{color:var(--baja);margin-top:8px}.controls{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 10px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{min-height:44px;padding:7px 12px;background:transparent;border:1px solid var(--borde);border-radius:999px;color:var(--tinta)}.chip[aria-pressed=true]{color:#221433;background:var(--lila);border-color:var(--lila);font-weight:750}.search{display:grid;gap:4px;color:var(--baja);font-size:.9rem;min-width:min(100%,240px)}.search input{width:100%;padding:9px 12px;min-height:44px;border:1px solid var(--borde);border-radius:10px;background:var(--panel);color:var(--tinta)}.count{font-size:.9rem;color:var(--baja);margin:0 0 10px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{min-width:0;background:var(--panel);border:1px solid var(--borde);border-radius:var(--curva);padding:18px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px}.card:target{border-color:var(--oro)}.card-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.glyph{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-size:1.15rem;font-weight:760;background:#382b4b;color:var(--lila)}.tag{font-size:.83rem;color:var(--baja)}.estado{margin-left:auto;font-size:.8rem;border:1px solid var(--borde);background:#30263c;border-radius:999px;padding:3px 8px;color:var(--lila)}.estado.proto{background:#332a24;color:var(--oro)}.card p{color:var(--baja)}.card details{border-top:1px solid var(--borde);padding-top:8px}.card summary{cursor:pointer;color:var(--lila);min-height:32px}.card dl{margin:8px 0 0}.card dt{font-weight:750;color:var(--oro)}.card dd{margin:2px 0 9px;color:var(--baja)}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.actions .btn{font-size:.9rem}.copy{background:none}.empty{grid-column:1/-1;padding:18px;border:1px dashed var(--borde);border-radius:12px}.line{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}.line li{padding:14px 12px;border-top:2px solid var(--lila);background:var(--panel);border-radius:0 0 12px 12px}.line p{color:var(--baja);margin-top:5px}.line a{color:var(--lila)}.line small{display:block;color:var(--oro);margin-bottom:5px}.lab{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:16px}.lab article{background:var(--panel);border:1px solid var(--borde);padding:17px;border-radius:14px}.lab p{color:var(--baja);margin-top:6px}.toast{position:fixed;bottom:18px;right:18px;max-width:calc(100% - 36px);color:#231b31;background:var(--oro);padding:10px 14px;border-radius:10px;box-shadow:0 3px 12px #0007}.toast:empty{display:none}footer{margin-top:42px;border-top:1px solid var(--borde);padding:18px 0;color:var(--baja);font-size:.9rem}footer a{color:var(--lila)}[hidden]{display:none!important}
+@media(max-width:880px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.line{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:32px}}
+@media(max-width:610px){.shell{padding-inline:16px}.hero{grid-template-columns:1fr;gap:8px;padding-block:28px 24px}.hero-art{display:none}.cards,.rutas,.line,.lab{grid-template-columns:1fr}.search{width:100%}.section{padding-top:30px}.top .shell{gap:8px}.pills{gap:10px}.card{padding:15px}.lede{font-size:1rem}}
+
+:root{--panel:#141731;--panel2:#222447;--baja:#c7cbe6;--lila:#bcafff;--oro:#ffe07b;--borde:#3b4072;--cyan:#63f2ef;--rosa:#ff91d7;--azul:#97b7ff}
+body{background:radial-gradient(ellipse at 95% 7%,#241443 0%,transparent 40rem),radial-gradient(ellipse at 0% 23%,#082b3b 0%,transparent 42rem),var(--fondo)}
+.top{background:#101127}.logo{background:var(--cyan);color:#112338;box-shadow:0 0 20px #63f2ef42}
+.hero{position:relative}.hero h1 span{color:var(--cyan);text-shadow:0 0 32px #63f2ef51}.hero-art{filter:drop-shadow(0 0 22px #a68aff30)}
+.eyebrow{color:var(--rosa)}.primary{background:linear-gradient(105deg,var(--cyan),#a5b6ff);color:#101b33}
+.ruta{border-top:2px solid var(--cyan);background:linear-gradient(145deg,#172a46,var(--panel))}.ruta:nth-child(2){border-top-color:var(--rosa);background:linear-gradient(145deg,#312047,var(--panel))}.ruta:nth-child(3){border-top-color:var(--oro);background:linear-gradient(145deg,#30253e,var(--panel))}.ruta strong{color:var(--tinta)}
+.card{--acento:var(--cyan);border-top:2px solid var(--acento);background:linear-gradient(155deg,#1c2142,var(--panel) 72%)}.card[data-categoria=Libros]{--acento:var(--rosa)}.card[data-categoria=Simulacros]{--acento:var(--oro)}.card[data-categoria=Herramientas]{--acento:var(--azul)}.card[data-categoria=Difusión]{--acento:#ffaf96}.glyph{color:var(--acento);background:#24264e}.fecha{display:block;font-size:.86rem;color:var(--azul)!important}
+.chip[aria-pressed=true]{background:var(--cyan);border-color:var(--cyan);color:#0c2032}
+.search select{font:inherit;min-height:44px;padding:8px 12px;max-width:100%;border:1px solid var(--borde);border-radius:10px;background:var(--panel);color:var(--tinta)}select:focus-visible{outline:3px solid var(--oro);outline-offset:4px}
+.semana{padding:14px 0;border-top:1px solid var(--borde);margin:14px 0}.semana h3{color:var(--cyan)}.line{margin-top:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.line li{border-top-color:var(--azul)}.line a{display:block;margin-top:4px;font-weight:750;text-underline-offset:3px}
+.radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.radar-grid section{padding:17px;background:var(--panel);border:1px solid var(--borde);border-left:3px solid var(--oro);border-radius:12px}.radar-grid section:nth-child(2){border-left-color:var(--azul)}.radar-grid p{color:var(--baja);margin-top:6px}.radar-grid ul{margin:9px 0 0;padding-left:20px}.radar-grid li{margin-bottom:6px}
+.lab .idea{border-top:2px solid var(--rosa);background:linear-gradient(145deg,#241e45,var(--panel));min-width:0}.lab .idea h3{margin-top:5px}.idea .pista{margin:0;color:var(--rosa);font-size:.86rem;font-weight:700}.idea details{margin-top:8px}.idea summary{cursor:pointer;color:var(--cyan);min-height:32px}.idea dl{margin:0}.idea dt{font-weight:750}.idea dd{color:var(--baja);margin:3px 0 0}
+@media(max-width:610px){.radar-grid{grid-template-columns:1fr}.pills a{padding:4px 0}.card:target{border-color:var(--oro)}.hero h1{font-size:clamp(2.4rem,12vw,3.7rem)}}
+
+.lab.consultas{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lab .consulta{border-top-color:var(--oro);background:linear-gradient(145deg,#22294a,var(--panel));display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.consulta .pista{color:var(--oro)}.consulta .btn{margin-top:auto}.consulta .fecha{margin-top:1px}
+@media(max-width:610px){.lab.consultas{grid-template-columns:1fr}}
+.hero{grid-template-columns:minmax(0,1fr) minmax(300px,440px);align-items:center}
+.panel-senal{min-width:0;padding:16px 19px;border:1px solid #525282;border-radius:20px;background:linear-gradient(150deg,#202751,#10142d 65%);box-shadow:0 0 35px #6c5ce62b}
+.senal-titulo,.marcas{display:flex;gap:.4rem .8rem;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.senal-titulo span{font-size:.68rem;letter-spacing:.12em;color:var(--cyan)}
+#radar-grafico{position:relative;width:min(100%,300px);aspect-ratio:1;margin:4px auto 6px;border-radius:50%;background:linear-gradient(90deg,transparent 49.8%,#56618b 50%,transparent 50.3%),linear-gradient(transparent 49.8%,#56618b 50%,transparent 50.3%),radial-gradient(circle closest-side,#253d61 0 37%,#8091bd 37.4%,#263453 38% 66%,#687caa 66.6%,#202a50 67% 96%,#707cac 97%,#1a1d42 98%)}
+.blip{position:absolute;min-width:0;min-height:0;width:30px;height:30px;padding:0;transform:translate(-50%,-50%);background:transparent;border:1px solid transparent;border-radius:50%;display:grid;place-items:center;color:var(--acento)}
+.blip::before{content:'';width:11px;height:11px;border-radius:50%;background:currentColor;box-shadow:0 0 11px currentColor}
+.blip.preg::before{border:2px solid currentColor;background:transparent}
+.blip:hover,.blip[aria-pressed=true]{border-color:currentColor;background:#10152b;z-index:1}
+.pub{--acento:var(--cyan);color:var(--cyan)}.ent{--acento:var(--rosa);color:var(--rosa)}.rev{--acento:var(--oro);color:var(--oro)}.preg{--acento:var(--lila);color:var(--lila)}
+.senal-leyenda{font-size:.76rem;margin:0 0 8px}.marcas{justify-content:flex-start}
+.senal-filtros{display:grid;grid-template-columns:1fr 1.2fr;gap:8px}
+.senal-filtros label,.campo{display:grid;gap:3px;min-width:0;font-size:.83rem;color:var(--baja)}
+.senal-filtros select,.campo select,.campo input{color:var(--tinta);background:var(--panel);border:1px solid var(--borde);padding:7px;border-radius:8px;font:inherit;min-width:0;width:100%;min-height:40px}
+#detalle-senal{min-height:110px;margin-top:8px;border-top:1px solid var(--borde);padding-top:7px;font-size:.9rem}#detalle-senal a,.aud a{color:var(--cyan)}#detalle-senal p{margin-bottom:2px}
+.barra-foco{display:flex;align-items:end;gap:10px;flex-wrap:wrap;margin-top:12px}
+button:disabled{opacity:.56;cursor:default}
+.foco-card .pista{color:var(--cyan);font-size:.8rem}.campo{margin:.55rem 0}
+.aud dt{font-weight:750;margin-top:.6rem;color:var(--cyan)}.aud dd{margin:.1rem 0;color:var(--baja)}.aud:target{outline:2px solid var(--oro);scroll-margin-top:14px}
+#pausas .btn{min-height:30px;padding:1px 9px;font-size:.8rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.panel-senal{margin-top:12px}}
+@media(max-width:360px){.senal-filtros{grid-template-columns:1fr}}
+.respaldo{margin-top:14px;padding:12px 15px;background:var(--panel);border:1px solid var(--borde);border-radius:12px}.respaldo summary{cursor:pointer;font-weight:700;color:var(--cyan)}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="shell">
+<a class="marca" href="./" aria-label="Inicio de Cerebros Fritos"><span class="logo" aria-hidden="true">✦</span>Cerebros Fritos</a>
+<nav class="pills" aria-label="Secciones"><a href="#foco">Prioridades</a><a href="#mapa">Proyectos</a><a href="#hitos">Semanas</a><a href="#radar">Radar</a><a href="#auditorias">Auditorías</a><a href="#consultas">Consultas</a><a href="#laboratorio">Negocio</a></nav>
+</div></header>
+<main class="shell" id="contenido">
+<section class="hero" aria-labelledby="titulo"><div>
+<p class="eyebrow">Asallam Sensei × Dot</p>
+<h1 id="titulo">Torre de <span>control</span></h1>
+<p class="lede">Lo que construimos, las ideas que vale la pena probar y el próximo paso para cada proyecto.</p>
+<a class="btn primary" href="#mapa">Explorar proyectos <span aria-hidden="true">↓</span></a>
+</div>
+<div class="panel-senal">
+ <div class="senal-titulo"><strong>Radar de avances</strong><span>BITÁCORA</span></div>
+ <div id="radar-grafico" aria-label="Radar de hitos por semana"></div>
+ <p class="sub senal-leyenda">Centro: semana del corte · Anillo medio: anterior · Borde: más antiguas.</p>
+ <p class="senal-leyenda marcas"><span class="pub">● Publicación</span><span class="ent">● Entrega</span><span class="rev">● Revisión</span><span class="preg">○ Consulta</span></p>
+ <div class="senal-filtros"><label>Mostrar <select id="tipo-senal"><option value="avances">Avances</option><option value="todo">Avances y consultas</option><option value="Consulta">Solo consultas</option><option value="Revisión">Solo revisiones</option><option value="Publicado">Solo publicaciones</option><option value="Entrega o prueba">Solo entregas y pruebas</option></select></label>
+ <label>Ver detalle <select id="lista-senales"></select></label></div>
+ <div id="detalle-senal" aria-live="polite"></div>
+</div>
+</section>
+<nav class="rutas" aria-label="Por dónde empezar">
+<a class="ruta" href="#mapa" data-categoria="Idiomas"><strong>Quiero practicar ↗</strong><small>Ejercicios de japonés e inglés</small></a>
+<a class="ruta" href="#mapa" data-categoria="Simulacros"><strong>Me preparo para un examen ↗</strong><small>Simulacros y bancos de práctica</small></a>
+<a class="ruta" href="#hitos"><strong>¿Qué hicimos esta semana? ↗</strong><small>Avances por fecha</small></a>
+</nav>
+<section class="section" id="foco" aria-labelledby="titulo-foco">
+ <p class="eyebrow">Próxima acción</p><h2 id="titulo-foco">¿Qué hacemos ahora?</h2>
+ <p class="sub">Elige hasta tres proyectos. Define el próximo paso, quién lo toma y qué cuenta como terminado. Tus cambios se guardan solo en este navegador; no se publican ni se envían al chat.</p>
+ <div class="barra-foco"><label class="search">Proyecto <select id="selector-foco"></select></label><button class="btn" type="button" id="fijar">Fijar prioridad</button><button class="btn primary" type="button" id="copiar-foco">Pon a Dot al día</button></div>
+ <div class="lab" id="lista-foco"></div>
+ <details class="respaldo"><summary>Respaldo de prioridades</summary>
+ <p class="sub">Exporta un archivo para trasladar tus prioridades, pausas y notas a otro navegador o a la página en línea. Contiene lo que escribiste; guárdalo para ti. Importar no publica nada.</p>
+ <div class="barra-foco"><button class="btn" type="button" id="exportar">Exportar respaldo</button><button class="btn" type="button" id="importar">Importar respaldo</button><input id="archivo-respaldo" type="file" accept=".json,application/json" hidden></div>
+ </details>
+</section>
+<section class="section" id="mapa" aria-labelledby="titulo-mapa">
+<h2 id="titulo-mapa">Mapa de proyectos</h2><p class="sub">Filtra por tema. Abre «Qué hay y qué sigue» para ver los avances y un posible siguiente paso.</p>
+<div class="controls"><div class="chips" id="filtros" role="group" aria-label="Filtrar por tema"></div>
+<label class="search">Buscar proyectos<input id="buscar" type="search" placeholder="Ej. canciones o CPACA" autocomplete="off"></label></div>
+<p class="count" id="cantidad" role="status">Cargando proyectos…</p>
+<div id="tarjetas" class="cards"></div>
+<noscript><p>Activa JavaScript para filtrar los proyectos. Puedes abrir directamente la <a href="https://asallamsensei.com/japones.html">práctica de japonés</a> o los <a href="./simulacro.html">simulacros</a>.</p></noscript>
+</section>
+<section class="section" id="hitos" aria-labelledby="titulo-hitos">
+<p class="eyebrow">Registro · Hora de Colombia</p>
+<h2 id="titulo-hitos">Bitácora por semanas</h2>
+<p class="sub">Del lunes al domingo. Cada fecha corresponde al avance que se describe, no al inicio del proyecto.</p>
+<div class="controls"><label class="search">Semana <select id="semanas"><option value="">Todas las semanas</option></select></label><p class="count" id="cuenta-hitos" role="status"></p></div>
+<div id="linea"></div>
+</section>
+<section class="section" id="radar" aria-labelledby="titulo-radar">
+<p class="eyebrow">Seguimiento</p>
+<h2 id="titulo-radar">Radar de atención</h2>
+<p class="sub" id="corte"></p>
+<div class="radar-grid"><section><h3>Para revisar</h3><p>Catorce días o más sin un avance anotado.</p><ul id="antiguos"></ul></section><section><h3>Sin fecha registrada</h3><p>Falta documentar el último avance. No significa que el proyecto esté abandonado.</p><ul id="sin-fecha"></ul></section><section id="pausas"><h3>En pausa</h3><p>No aparecen como pendientes de revisión.</p><ul id="lista-pausa"></ul></section></div>
+</section>
+<section class="section" id="auditorias" aria-labelledby="titulo-aud">
+ <p class="eyebrow">Mantenimiento</p><h2 id="titulo-aud">Auditorías de tus páginas</h2>
+ <p class="sub">Resultados de revisiones anteriores. Una grabación disponible, una voz de respaldo y una prueba pendiente no son lo mismo.</p>
+ <div class="controls"><label class="search">Tipo <select id="tipo-aud"><option value="">Todas las revisiones</option><option value="Audio">Audio</option><option value="Datos">Datos</option></select></label><p class="count" id="cuenta-aud" role="status"></p></div>
+ <div id="lista-aud" class="lab"></div>
+</section>
+<section class="section" id="consultas" aria-labelledby="titulo-consultas">
+<p class="eyebrow">Conversaciones para retomar</p>
+<h2 id="titulo-consultas">Quedó en conversación</h2>
+<p class="sub">Preguntas que ya exploramos, pero que no quedaron convertidas en un proyecto nuevo en este registro. No son tareas pendientes ni prueba de que no hayas avanzado por tu cuenta.</p>
+<div class="controls"><label class="search">Buscar en consultas<input id="buscar-consulta" type="search" placeholder="Ej. tareas o diálogos" autocomplete="off"></label><p class="count" id="cuenta-consultas" role="status"></p></div>
+<div id="lista-consultas" class="lab consultas"></div>
+</section>
+<section class="section" id="laboratorio" aria-labelledby="titulo-lab">
+<p class="eyebrow">Ideas y experimentos</p>
+<h2 id="titulo-lab">Laboratorio de negocio</h2>
+<p class="sub">Una selección de las ideas que hemos conversado. Cada una viene con una prueba pequeña para decidir si vale la pena seguir.</p>
+<div class="controls"><label class="search">Tipo de idea <select id="tipo-idea"><option value="">Todas las ideas</option></select></label><p class="count" id="cuenta-ideas" role="status"></p></div>
+<div id="ideas" class="lab"></div>
+</section>
+</main>
+<footer><div class="shell">Mapa público de proyectos · <a href="https://asallamsensei.com/">Asallam Sensei</a><span id="version"></span></div></footer>
+<div id="aviso" class="toast" role="status"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const node=(tag,cl,txt)=>{const el=document.createElement(tag);if(cl)el.className=cl;if(txt)el.textContent=txt;return el};
+const dia=86400000, fecha=s=>new Date(s+"T00:00:00Z");
+const fmt=(s,op={dateStyle:"medium"})=>new Intl.DateTimeFormat("es-CO",{...op,timeZone:"UTC"}).format(fecha(s));
+const iso=d=>d.toISOString().slice(0,10);
+const lunes=s=>{const d=fecha(s);d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));return iso(d)};
+function semana(s){const th=new Date(+fecha(s)+3*dia),year=th.getUTCFullYear(),n=1+Math.floor((th-Date.UTC(year,0,1))/dia/7),end=iso(new Date(+fecha(s)+6*dia));return "Semana "+n+" · "+fmt(s,{day:"numeric",month:"short"})+" al "+fmt(end)}
+const normal=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('es');
+let proyectos=[], hitos=[], ideas=[], consultas=[], fechas=new Map(), tema='Todos', avisoTimeout;
+function aviso(texto){$('aviso').textContent=texto;clearTimeout(avisoTimeout);avisoTimeout=setTimeout(()=>$('aviso').textContent='',4200)}
+function enlace(destino){const a=node('a','btn',destino[0]+' ↗');a.href=destino[1];return a}
+async function copiarTexto(texto){
+ try{await navigator.clipboard.writeText(texto);aviso('Resumen copiado. Puedes pegarlo en el chat.')}
+ catch{window.prompt('Copia este resumen para retomarlo:',texto)}
+}
+function copiar(p){
+ return copiarTexto('Retomemos '+p.titulo+'. '+p.listo+' Siguiente paso propuesto: '+p.paso+(p.enlace?' Página: '+p.enlace[1]:''));
+}
+function tarjeta(p){
+ const div=node('article','card');div.id=p.id;div.dataset.categoria=p.categoria;
+ const head=node('div','card-head'),glyph=node('span','glyph',p.icono);glyph.setAttribute('aria-hidden','true');
+ head.append(glyph,node('span','tag',p.categoria),node('span','estado'+(p.estado!=='Disponible'?' proto':''),p.estado));
+ const det=node('details'),dl=node('dl');
+ dl.append(node('dt',null,'Qué hay'),node('dd',null,p.listo),node('dt',null,'Siguiente paso propuesto'),node('dd',null,p.paso));
+ det.append(node('summary',null,'Qué hay y qué sigue'),dl);
+ const acciones=node('div','actions');if(p.enlace)acciones.append(enlace(p.enlace));if(p.alternativo)acciones.append(enlace(p.alternativo));
+ const btn=node('button','btn copy','Copiar resumen');btn.type='button';btn.setAttribute('aria-label','Copiar resumen de '+p.titulo);btn.onclick=()=>copiar(p);acciones.append(btn);
+ acciones.append(boton(local.pausas.includes(p.id)?'Reanudar':'Pausar',()=>alternarPausa(p.id)));
+ const f=fechas.get(p.id);
+ div.append(head,node('h3',null,p.titulo),node('p',null,p.resumen),node('p','fecha',f?'Último avance anotado: '+fmt(f):'Sin fecha de avance registrada'),det,acciones);return div;
+}
+function mostrar(){
+ const q=normal($('buscar').value.trim()).split(/\s+/).filter(Boolean);
+ const xs=proyectos.filter(p=>(tema==='Todos'||p.categoria===tema)&&q.every(x=>normal([p.titulo,p.categoria,p.resumen,p.listo,p.paso,p.estado].join(' ')).includes(x)));
+ $('cantidad').textContent=xs.length===1?'1 proyecto':xs.length+' proyectos';
+ $('tarjetas').replaceChildren(...(xs.length?xs.map(tarjeta):[node('p','empty','No encontré proyectos con esos filtros. Prueba otra palabra o elige «Todos».')]));
+ for(const b of $('filtros').children)b.setAttribute('aria-pressed',String(b.dataset.tema===tema));
+}
+function saltar(id){const target=proyectos.find(p=>p.id===id);if(!target)return;const ya=document.getElementById(id);if(!ya){tema='Todos';$('buscar').value='';mostrar()}document.getElementById(id)?.querySelector('details')?.setAttribute('open','')}
+function linkProyecto(id,texto){
+ const a=node('a',null,texto);a.href='#'+id;a.onclick=()=>saltar(id);return a;
+}
+function opcion(sel,val,nom){const o=node('option',null,nom);o.value=val;$(sel).append(o);}
+function bitacora(){
+ const sel=$('semanas').value, hs=hitos.filter(h=>!sel||lunes(h.fecha)===sel);
+ $('cuenta-hitos').textContent=hs.length+' '+(hs.length===1?'avance':'avances');
+ const grupos=new Map();
+ for(const h of hs){const s=lunes(h.fecha);if(!grupos.has(s))grupos.set(s,[]);grupos.get(s).push(h);}
+ $('linea').replaceChildren(...[...grupos].map(([s,list])=>{
+  const grupo=node('section','semana'),ol=node('ol','line');
+  for(const h of list){
+   const li=node('li'),t=node('time','fecha',fmt(h.fecha));t.dateTime=h.fecha;
+   li.append(t,enlaceHito(h,h.titulo),node('p',null,h.texto));ol.append(li);
+  }
+  grupo.append(node('h3',null,semana(s)),ol);return grupo;
+ }));
+}
+function hoyColombia(ahora=new Date()){
+ const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Bogota',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(ahora);
+ const leer=k=>parts.find(p=>p.type===k).value;
+ return leer('year')+'-'+leer('month')+'-'+leer('day');
+}
+function radar(){
+ const corte=hoyColombia();
+ $('corte').textContent='Días contados hasta el '+fmt(corte)+' (Colombia). El gráfico conserva el corte del '+fmt(corteCatalogo)+'. Sin novedades anotadas no significa que no hayas trabajado en el proyecto.';
+ const viejos=proyectos.filter(p=>fechas.has(p.id)&&!local.pausas.includes(p.id)).map(p=>[p,(fecha(corte)-fecha(fechas.get(p.id)))/dia]).filter(([,n])=>n>=14).sort((a,b)=>b[1]-a[1]);
+ const perdidos=proyectos.filter(p=>!fechas.has(p.id)&&!local.pausas.includes(p.id));
+ const pausados=proyectos.filter(p=>local.pausas.includes(p.id));
+ $('pausas').hidden=!pausados.length;$('lista-pausa').replaceChildren(...pausados.map(p=>{const li=node('li');li.append(linkProyecto(p.id,p.titulo),' ',boton('Reanudar',()=>alternarPausa(p.id)));return li}));
+ const item=(p,t)=>{const li=node('li');li.append(linkProyecto(p.id,p.titulo));if(t)li.append(node('small','fecha',t));return li};
+ $('antiguos').replaceChildren(...(viejos.length?viejos.map(([p,n])=>item(p,n+' días · '+fmt(fechas.get(p.id)))):[node('li',null,'Ninguno en este corte.')]));
+ $('sin-fecha').replaceChildren(...(perdidos.length?perdidos.map(p=>item(p)):[node('li',null,'Todos tienen fecha registrada.')]));
+}
+function verIdeas(){
+ const tipo=$('tipo-idea').value, xs=ideas.filter(x=>!tipo||x.tipo===tipo);
+ $('cuenta-ideas').textContent=xs.length+' '+(xs.length===1?'idea':'ideas');
+ $('ideas').replaceChildren(...xs.map(x=>{
+  const a=node('article','idea'), details=node('details'), d=node('dl');
+  d.append(node('dt',null,'Primera prueba'),node('dd',null,x.prueba));
+  details.append(node('summary',null,'Cómo probarla'),d);
+  a.append(node('p','pista',x.tipo+' · '+x.estado),node('h3',null,x.titulo),node('p',null,x.base));
+  if(x.origen)a.append(node('p','fecha','Conversada el '+fmt(x.origen)));
+  a.append(details);if(x.proyecto)a.append(linkProyecto(x.proyecto,"Ver proyecto y avances"));return a;
+ }));
+}
+function verConsultas(){
+ const q=normal($('buscar-consulta').value.trim()).split(/\s+/).filter(Boolean);
+ const xs=consultas.filter(c=>q.every(t=>normal([c.pregunta,c.tema,c.quedo,c.primer].join(' ')).includes(t)));
+ $('cuenta-consultas').textContent=xs.length+' '+(xs.length===1?'consulta':'consultas');
+ $('lista-consultas').replaceChildren(...(xs.length?xs.map(c=>{
+  const a=node('article','idea consulta'), d=node('details'), dl=node('dl');
+  const t=node('time','fecha',fmt(c.fecha));t.dateTime=c.fecha;
+  const b=node('button','btn copy','Copiar para retomar');b.type='button';b.setAttribute('aria-label','Copiar consulta: '+c.pregunta);
+  b.onclick=()=>copiarTexto('Retomemos esta consulta: '+c.pregunta+' Lo último que conversamos: '+c.quedo+' Primer paso posible: '+c.primer);
+  dl.append(node('dt',null,'Primer paso posible'),node('dd',null,c.primer));d.append(node('summary',null,'Si quiero retomarla'),dl);
+  a.append(node('p','pista',c.tema+' · Sin seguimiento registrado'),node('h3',null,c.pregunta),t,node('p',null,c.quedo),d,b);return a;
+ }):[node('p','empty','No encontré consultas con esa búsqueda.')]));
+}
+const claveLocal='asallam-torre-foco-v1';
+const tipos={'Publicado':'pub','Entrega o prueba':'ent','Revisión':'rev','Consulta':'preg'};
+let auditorias=[], corteCatalogo='', senales=[], local={foco:[],pausas:[],reservas:[]};
+function boton(t,fn){const b=node('button','btn copy',t);b.type='button';b.onclick=fn;return b}
+const responsables=['Asallam','Dot','Ambos','Por decidir'];
+function fichaValida(x,ids){
+ return x&&ids.has(x.id)&&typeof x.paso==='string'&&x.paso.length<=240&&responsables.includes(x.dueno)&&typeof x.terminado==='string'&&x.terminado.length<=180&&typeof x.decision==='string'&&x.decision.length<=200;
+}
+function normalizarLocal(d){
+ const ids=new Set(proyectos.map(p=>p.id)), vistos=new Set();
+ const pausas=Array.isArray(d.pausas)?[...new Set(d.pausas.filter(id=>ids.has(id)))]:[];
+ const limpiar=x=>({id:x.id,paso:String(x.paso||'').slice(0,240),dueno:responsables.includes(x.dueno)?x.dueno:'Por decidir',terminado:String(x.terminado||'').slice(0,180),decision:String(x.decision||'').slice(0,200)});
+ const fichas=(xs)=>Array.isArray(xs)?xs.filter(x=>x&&ids.has(x.id)).map(limpiar):[];
+ const guardar=x=>!vistos.has(x.id)&&vistos.add(x.id);
+ const origen=fichas(d.foco);
+ const foco=origen.filter(x=>!pausas.includes(x.id)).slice(0,3).filter(guardar);
+ return {foco,pausas,reservas:[...origen.filter(x=>pausas.includes(x.id)),...fichas(d.reservas)].filter(guardar)};
+}
+function leerLocal(){
+ try{local=normalizarLocal(JSON.parse(localStorage.getItem(claveLocal)||'{}'))}catch{}
+}
+function codificarRespaldo(){return JSON.stringify({formato:'asallam-torre-prioridades',version:1,datos:local},null,2)}
+function decodificarRespaldo(texto){
+ if(typeof texto!=='string'||texto.length>100000)throw Error('Tamaño');
+ const x=JSON.parse(texto), d=x?.datos,ids=new Set(proyectos.map(p=>p.id));
+ if(x?.formato!=='asallam-torre-prioridades'||x.version!==1||!d||!Array.isArray(d.foco)||!Array.isArray(d.pausas)||!Array.isArray(d.reservas)||d.foco.length>3||d.pausas.length>ids.size||d.foco.length+d.reservas.length>ids.size)throw Error('Formato');
+ const fichas=[...d.foco,...d.reservas], idsFichas=new Set(fichas.map(f=>f?.id)), idsPausa=new Set(d.pausas);
+ if(idsFichas.size!==fichas.length||idsPausa.size!==d.pausas.length||!d.pausas.every(id=>ids.has(id))||!fichas.every(f=>fichaValida(f,ids))||d.foco.some(f=>idsPausa.has(f.id)))throw Error('Contenido');
+ return normalizarLocal(d);
+}
+function exportarRespaldo(){
+ const u=URL.createObjectURL(new Blob([codificarRespaldo()],{type:'application/json'})), a=node('a');
+ a.href=u;a.download='Torre_de_control_prioridades_'+hoyColombia()+'.json';
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);
+ aviso('Respaldo descargado. Guárdalo para importarlo cuando lo necesites.');
+}
+async function importarRespaldo(){
+ const input=$('archivo-respaldo'), archivo=input.files?.[0];input.value='';
+ if(!archivo)return;
+ let datos;
+ try{if(archivo.size>100000)throw Error('Tamaño');datos=decodificarRespaldo(await archivo.text())}
+ catch{aviso('No se pudo importar: el archivo no es un respaldo compatible de la Torre. No se cambió nada.');return}
+ const resumen='El respaldo trae '+datos.foco.length+' prioridades activas, '+datos.pausas.length+' proyectos en pausa y '+datos.reservas.length+' prioridades guardadas fuera de la lista activa.';
+ if(!window.confirm(resumen+'\n\n¿Reemplazar tus prioridades, pausas y notas de este navegador? Si quieres conservarlas, cancela y expórtalas primero.'))return;
+ local=datos;
+ const guardado=guardarLocal();actualizarFoco();
+ if(guardado)aviso('Respaldo importado en este navegador.');
+}
+function guardarLocal(){
+ try{localStorage.setItem(claveLocal,JSON.stringify(local));return true}
+ catch{aviso('El navegador no permite guardar. Los cambios duran solo mientras esta pestaña esté abierta.');return false}
+}
+function actualizarFoco(){verFoco();mostrar();radar()}
+function alternarPausa(id){
+ const pausa=!local.pausas.includes(id);
+ let avisoLocal;
+ if(pausa){
+  const ficha=local.foco.find(x=>x.id===id);
+  if(ficha)local.reservas.push(ficha);
+  local.pausas.push(id);local.foco=local.foco.filter(x=>x.id!==id);
+  avisoLocal=ficha?'Proyecto en pausa. Se conservaron la prioridad y tus notas.':'Proyecto en pausa.';
+ }else{
+  local.pausas=local.pausas.filter(x=>x!==id);
+  const ficha=local.reservas.find(x=>x.id===id);
+  if(ficha&&local.foco.length<3){local.foco.push(ficha);local.reservas=local.reservas.filter(x=>x.id!==id);avisoLocal='Proyecto reanudado con sus notas.'}
+  else avisoLocal=ficha?'Proyecto reanudado. Tus notas siguen guardadas: fíjalo cuando haya espacio.':'Proyecto reanudado.';
+ }
+ const guardado=guardarLocal();actualizarFoco();
+ if(guardado)aviso(avisoLocal);
+}
+function fijar(){
+ const id=$('selector-foco').value,p=proyectos.find(x=>x.id===id);
+ if(!p||local.pausas.includes(id)||local.foco.some(x=>x.id===id)||local.foco.length>=3)return;
+ const ficha=local.reservas.find(x=>x.id===id);local.reservas=local.reservas.filter(x=>x.id!==id);
+ local.foco.push(ficha||{id,paso:p.paso,dueno:'Por decidir',terminado:'',decision:''});guardarLocal();verFoco();
+ $('lista-foco').children[$('lista-foco').children.length-1]?.querySelector('input')?.focus();
+}
+function verFoco(){
+ const sel=$('selector-foco'), anterior=sel.value;
+ const elegibles=proyectos.filter(p=>!local.pausas.includes(p.id)&&!local.foco.some(x=>x.id===p.id));
+ sel.replaceChildren();for(const p of elegibles)opcion('selector-foco',p.id,p.titulo);
+ if(elegibles.some(p=>p.id===anterior))sel.value=anterior;
+ sel.disabled=local.foco.length>=3||!elegibles.length;$('fijar').disabled=sel.disabled;
+ $('copiar-foco').disabled=!local.foco.length;
+ $('lista-foco').replaceChildren(...(local.foco.length?local.foco.map((x,i)=>{
+  const p=proyectos.find(a=>a.id===x.id), a=node('article','foco-card');
+  a.append(node('p','pista','Prioridad '+(i+1)),node('h3',null,p.titulo));
+  for(const [titulo,k] of [['Próximo paso','paso'],['Le toca a','dueno'],['Listo cuando…','terminado'],['Última decisión (opcional)','decision']]){
+   const etiqueta=node('label','campo',titulo), campo=node(k==='dueno'?'select':'input');
+   if(k==='dueno')for(const v of ['Por decidir','Asallam','Dot','Ambos']){const o=node('option',null,v);o.value=v;campo.append(o)}
+   else{campo.type='text';campo.maxLength=k==='paso'?240:k==='decision'?200:180;if(k==='terminado')campo.placeholder='Ej. Se verifica en celular';}
+   campo.value=x[k];campo.addEventListener(k==='dueno'?'change':'input',()=>{x[k]=campo.value;guardarLocal()});
+   etiqueta.append(campo);a.append(etiqueta);
+  }
+  a.append(boton('Quitar prioridad',()=>{local.foco=local.foco.filter(f=>f.id!==x.id);guardarLocal();verFoco()}));return a;
+ }):[node('p','empty','Aún no has fijado prioridades. Puedes elegir arriba un proyecto para retomar.')]));
+}
+function copiarFoco(){
+ if(!local.foco.length)return;
+ const partes=local.foco.map((x,i)=>{
+  const p=proyectos.find(a=>a.id===x.id),h=hitos.find(a=>a.proyecto===x.id);
+  return (i+1)+'. '+p.titulo+'\nÚltimo registro: '+(h?fmt(h.fecha)+' · '+h.titulo:'Sin fecha registrada')+'\nSiguiente paso: '+(x.paso.trim()||'Por definir')+'\nLe toca a: '+x.dueno+'\nListo cuando: '+(x.terminado.trim()||'Por definir')+(x.decision.trim()?'\nÚltima decisión: '+x.decision.trim():'')+(p.enlace?'\nEnlace: '+p.enlace[1]:'');
+ });
+ return copiarTexto('Contexto para retomar la Torre de control (corte '+fmt(corteCatalogo)+').\n\n'+partes.join('\n\n'));
+}
+function enlaceHito(h,label){
+ if(h.auditoria){const a=node('a',null,label);a.href='#'+h.auditoria;a.onclick=()=>{$('tipo-aud').value='';verAuditorias()};return a}
+ if(h.proyecto)return linkProyecto(h.proyecto,label);
+ const a=node('a',null,label);a.href='#consultas';return a;
+}
+function prepararSenales(){
+ senales=[...hitos,...consultas.map(c=>({fecha:c.fecha,titulo:c.pregunta,texto:c.quedo,tipo:'Consulta'}))].filter(h=>h.fecha).sort((a,b)=>b.fecha.localeCompare(a.fecha));
+ const grupos=[[],[],[]];
+ for(const h of senales){const n=(fecha(lunes(corteCatalogo))-fecha(lunes(h.fecha)))/dia;
+  h.anillo=n<=0?0:n===7?1:2;grupos[h.anillo].push(h);
+ }
+ grupos.forEach((g,r)=>g.forEach((h,i)=>{
+  const ang=2*Math.PI*i/g.length-Math.PI/2+r*.43, radio=[15,29,43][r];
+  h.x=50+radio*Math.cos(ang);h.y=50+radio*Math.sin(ang);h.numero=senales.indexOf(h);
+ }));
+}
+function verSenales(){
+ const filtro=$('tipo-senal').value||'avances',sel=$('lista-senales'), previo=sel.value;
+ const xs=senales.filter(h=>filtro==='todo'||(filtro==='avances'?h.tipo!=='Consulta':h.tipo===filtro));
+ sel.replaceChildren();
+ for(const h of xs)opcion('lista-senales',String(h.numero),fmt(h.fecha)+' · '+h.titulo);
+ sel.disabled=!xs.length;
+ if(xs.some(h=>String(h.numero)===previo))sel.value=previo;
+ else if(xs.length)sel.value=String(xs[0].numero);
+ $('radar-grafico').replaceChildren(...xs.map(h=>{
+  const b=boton('',()=>{sel.value=String(h.numero);detalleSenal()});b.className='blip '+tipos[h.tipo];
+  b.style.left=h.x+'%';b.style.top=h.y+'%';b.dataset.numero=h.numero;b.title=h.titulo;
+  b.setAttribute('aria-label',h.titulo+' · '+fmt(h.fecha)+' · '+h.tipo);return b;
+ }));
+ detalleSenal();
+}
+function detalleSenal(){
+ const h=senales.find(x=>String(x.numero)===$('lista-senales').value),d=$('detalle-senal');
+ for(const b of $('radar-grafico').children)b.setAttribute('aria-pressed',String(!!h&&Number(b.dataset.numero)===h.numero));
+ if(!h){d.replaceChildren(node('p',null,'No hay registros fechados para este filtro.'));return}
+ d.replaceChildren(node('p','fecha',fmt(h.fecha)+' · '+h.tipo),node('strong',null,h.titulo),node('p',null,h.texto),enlaceHito(h,h.tipo==='Consulta'?'Ver consultas':'Ir al registro'));
+}
+function verAuditorias(){
+ const tipo=$('tipo-aud').value, xs=auditorias.filter(a=>!tipo||a.tipo.startsWith(tipo));
+ $('cuenta-aud').textContent=xs.length+' '+(xs.length===1?'revisión':'revisiones');
+ $('lista-aud').replaceChildren(...xs.map(x=>{
+  const a=node('article','idea aud');a.id=x.id;
+  const dl=node('dl');for(const [etiqueta,k] of [['Alcance','alcance'],['MP3','mp3'],['Voz del navegador','voz'],['Por comprobar','pendiente']])if(x[k])dl.append(node('dt',null,etiqueta),node('dd',null,x[k]));
+  a.append(node('p','pista',x.tipo+' · '+x.estado),node('h3',null,x.titulo),node('p','fecha',fmt(x.fecha)),dl);
+  if(x.enlace)a.append(enlace(x.enlace));return a;
+ }));
+}
+function conectarControles(){
+ $('fijar').onclick=fijar;$('copiar-foco').onclick=copiarFoco;verFoco();
+ $('exportar').onclick=exportarRespaldo;$('importar').onclick=()=>$('archivo-respaldo').click();
+ $('archivo-respaldo').addEventListener('change',importarRespaldo);
+ window.addEventListener('focus',radar);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)radar()});
+ $('tipo-aud').addEventListener('change',verAuditorias);verAuditorias();
+ $('tipo-senal').addEventListener('change',verSenales);$('lista-senales').addEventListener('change',detalleSenal);prepararSenales();verSenales();
+}
+
+async function cargar(){
+ try{
+ const r=await fetch('./data/dot-proyectos.json');if(!r.ok)throw new Error(r.status);const d=await r.json();
+ corteCatalogo=d.actualizado;proyectos=d.proyectos;ideas=d.ideas;auditorias=d.auditorias.slice().sort((a,b)=>b.fecha.localeCompare(a.fecha));consultas=d.consultas.slice().sort((a,b)=>b.fecha.localeCompare(a.fecha));hitos=d.hitos.slice().sort((a,b)=>b.fecha.localeCompare(a.fecha));
+ for(const h of hitos)if(!fechas.has(h.proyecto))fechas.set(h.proyecto,h.fecha);
+ for(const s of new Set(hitos.map(h=>lunes(h.fecha))))opcion('semanas',s,semana(s));
+ $('semanas').addEventListener('change',bitacora);
+ for(const t of new Set(ideas.map(x=>x.tipo)))opcion('tipo-idea',t,t);
+ $('tipo-idea').addEventListener('change',verIdeas);bitacora();verIdeas();$('buscar-consulta').addEventListener('input',verConsultas);verConsultas();
+ for(const t of ['Todos',...new Set(proyectos.map(p=>p.categoria))]){
+  const b=node('button','chip',t);b.type='button';b.dataset.tema=t;b.onclick=()=>{tema=t;mostrar()};
+  $('filtros').append(b);
+ }
+ for(const a of document.querySelectorAll('[data-categoria]'))a.onclick=()=>{tema=a.dataset.categoria;$('buscar').value='';mostrar()};
+ $('buscar').addEventListener('input',mostrar);
+ $('version').textContent=' · Actualizado el '+new Intl.DateTimeFormat('es-CO',{dateStyle:'long',timeZone:'UTC'}).format(new Date(d.actualizado+'T00:00:00Z'));
+ leerLocal();mostrar();radar();conectarControles();
+ if(location.hash.length>1){const h=location.hash.slice(1);saltar(h);document.getElementById(h)?.scrollIntoView()}
+ }catch{$('cantidad').textContent='El mapa no se pudo cargar. Recarga la página para volver a intentarlo.'}
+}
+cargar();
+</script>
+</body>
+</html>
