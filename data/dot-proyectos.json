@@ -1,0 +1,511 @@
+{
+  "actualizado": "2026-11-27",
+  "proyectos": [
+    {
+      "id": "canciones",
+      "icono": "♫",
+      "categoria": "Idiomas",
+      "estado": "Disponible",
+      "titulo": "Japonés con canciones",
+      "resumen": "Entrena el oído con openings, endings y canciones japonesas.",
+      "listo": "Fichas para ubicar palabras en el audio y una app para practicar vocabulario.",
+      "paso": "Probar en clase una segunda ficha de la misma canción con palabras diferentes.",
+      "enlace": [
+        "Practicar canciones y series",
+        "https://asallamsensei.com/vocabulario_series_y_anime.html"
+      ]
+    },
+    {
+      "id": "japones",
+      "icono": "あ",
+      "categoria": "Idiomas",
+      "estado": "Disponible",
+      "titulo": "Ruta de japonés",
+      "resumen": "Pasa de reconocer kana a leer kanji y practicar para el JLPT.",
+      "listo": "Ejercicios de kana, kanji y vocabulario, con modos de práctica y repaso.",
+      "paso": "Armar una ruta de repaso que vaya de kana a vocabulario N5.",
+      "enlace": [
+        "Explorar japonés",
+        "https://asallamsensei.com/japones.html"
+      ]
+    },
+    {
+      "id": "turista",
+      "icono": "旅",
+      "categoria": "Idiomas",
+      "estado": "Disponible",
+      "titulo": "Japonés para turistas",
+      "resumen": "Practica situaciones de viaje y reconoce kanji útiles al moverte por Japón.",
+      "listo": "Lecciones por situación y ejercicios para reconocer vocabulario.",
+      "paso": "Probar una minirruta con tres paradas: estación, restaurante y hotel.",
+      "enlace": [
+        "Practicar japonés de viaje",
+        "https://asallamsensei.com/turista.html"
+      ]
+    },
+    {
+      "id": "ingles",
+      "icono": "Ab",
+      "categoria": "Idiomas",
+      "estado": "Disponible",
+      "titulo": "Inglés en contexto",
+      "resumen": "Aprende palabras en un ejercicio y úsalas en oraciones en otro.",
+      "listo": "Apps de vocabulario y oraciones separadas para entrenar ambas habilidades. También hay una propuesta de ampliación en una vista previa local, no publicada.",
+      "paso": "Organizar un bloque piloto de vocabulario y oraciones sobre un mismo tema.",
+      "enlace": [
+        "Practicar vocabulario",
+        "https://asallamsensei.com/ingles.html"
+      ],
+      "alternativo": [
+        "Practicar oraciones",
+        "https://asallamsensei.com/sentences.html"
+      ]
+    },
+    {
+      "id": "portugues",
+      "icono": "Pt",
+      "categoria": "Idiomas",
+      "estado": "Disponible",
+      "titulo": "Portugués para practicar",
+      "resumen": "Repasa palabras por tema y practica recordarlas, reconocerlas y escribirlas.",
+      "listo": "Vocabulario organizado en bloques con actividades de práctica.",
+      "paso": "Elegir un bloque del curso y convertirlo en un repaso de cinco minutos.",
+      "enlace": [
+        "Practicar portugués",
+        "https://asallamsensei.com/portugues.html"
+      ]
+    },
+    {
+      "id": "proverbios",
+      "icono": "本",
+      "categoria": "Libros",
+      "estado": "Disponible",
+      "titulo": "Proverbios japoneses",
+      "resumen": "Lee proverbios, practica su escritura y llévalos a un hábito cotidiano.",
+      "listo": "Libro interactivo con glosario, caligrafía y hojas de hábito. El contenido está separado de la página para poder ampliarlo.",
+      "paso": "Añadir un proverbio al catálogo sin tener que rehacer el diseño.",
+      "enlace": [
+        "Abrir el libro",
+        "https://asallamsensei.com/proverbios.html"
+      ]
+    },
+    {
+      "id": "procuraduria",
+      "icono": "§",
+      "categoria": "Simulacros",
+      "estado": "Disponible",
+      "titulo": "Procuraduría",
+      "resumen": "Distingue principios, recursos administrativos y funciones del Ministerio Público.",
+      "listo": "Simulacro CPACA con 24 preguntas. El modo estudio explica las respuestas y el modo prueba permite practicar con tiempo.",
+      "paso": "Preparar un repaso de casos que ayude a distinguir reposición, apelación y queja.",
+      "enlace": [
+        "Abrir la plataforma",
+        "https://cerebrosfritos.com/simulacro.html?v=cpaca"
+      ]
+    },
+    {
+      "id": "unam",
+      "icono": "U",
+      "categoria": "Simulacros",
+      "estado": "Disponible",
+      "titulo": "UNAM Área 4",
+      "resumen": "Prepárate para Humanidades y de las Artes con preguntas por materia.",
+      "listo": "Modo examen y modo estudio. Puedes practicar una materia, revisar resultados y volver a los errores.",
+      "paso": "Usar el resultado por materia para escoger qué repasar antes de repetir un examen.",
+      "enlace": [
+        "Abrir el simulacro",
+        "https://cerebrosfritos.com/unam-area4.html"
+      ]
+    },
+    {
+      "id": "saber11",
+      "icono": "11",
+      "categoria": "Simulacros",
+      "estado": "Prototipo",
+      "titulo": "Saber 11",
+      "resumen": "Practica por competencias, con énfasis en el razonamiento detrás de cada respuesta.",
+      "listo": "Prototipo del simulacro y banco de práctica con recursos matemáticos reutilizables.",
+      "paso": "Probar con estudiantes una sección y detectar qué explicaciones necesitan ejemplos."
+    },
+    {
+      "id": "habitos",
+      "icono": "✓",
+      "categoria": "Herramientas",
+      "estado": "Entregado localmente",
+      "titulo": "Hábitos y calendarios",
+      "resumen": "Organiza cada hábito con su calendario y materiales relacionados.",
+      "listo": "Paquete local con calendarios, horarios y páginas relacionadas por hábito. Se entregó para probarlo en el equipo, no como app web.",
+      "paso": "Probar el flujo completo con un hábito de 30 días."
+    },
+    {
+      "id": "tarjetitas",
+      "icono": "✦",
+      "categoria": "Herramientas",
+      "estado": "Prototipo",
+      "titulo": "Tarjetitas de palabras",
+      "resumen": "Una palabra japonesa por tarjeta, con variaciones de fondo, personajes y formato.",
+      "listo": "Generador con traducción y número editables. La exportación en tres tamaños se preparó y probó en una vista previa.",
+      "paso": "Elegir una palabra y comparar cómo se lee la misma tarjeta en publicación y en historia."
+    },
+    {
+      "id": "arcoiris",
+      "icono": "◈",
+      "categoria": "Libros",
+      "estado": "Material",
+      "titulo": "La chica de cabello arcoíris",
+      "resumen": "Cuento de Asallam Sensei en PDF y en versión interactiva en línea.",
+      "listo": "Piezas para presentar el cuento en redes y explicar sus dos formatos.",
+      "paso": "Mostrar una escena y proponer una pequeña actividad de lectura."
+    },
+    {
+      "id": "publicidad",
+      "icono": "↗",
+      "categoria": "Difusión",
+      "estado": "Material",
+      "titulo": "Publicidad de cursos y materiales",
+      "resumen": "Piezas con estética anime, crayón e híbrida para contar qué se aprende.",
+      "listo": "Tandas de imágenes con textos para libros, cursos y simulacros.",
+      "paso": "Comparar una pieza que enseñe una palabra con otra que muestre la actividad completa."
+    }
+  ],
+  "hitos": [
+    {
+      "fecha": "2026-10-26",
+      "titulo": "Nueva portada de japonés",
+      "texto": "Se publicó el mapa de práctica con una ruta más visible.",
+      "proyecto": "japones",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-10-31",
+      "titulo": "Sentences en línea",
+      "texto": "Se verificaron las actividades de práctica, escritura y exploración.",
+      "proyecto": "ingles",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-11-12",
+      "titulo": "Revisión del catálogo de turismo",
+      "texto": "El vocabulario de turista se incluyó en la comprobación de los JSON publicados.",
+      "proyecto": "turista",
+      "tipo": "Revisión"
+    },
+    {
+      "fecha": "2026-11-17",
+      "titulo": "Repasar errores en UNAM",
+      "texto": "Se publicó el repaso de preguntas incorrectas al finalizar el examen.",
+      "proyecto": "unam",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-11-19",
+      "titulo": "Portugués por bloques",
+      "texto": "Se verificó la publicación de vocabulario, escritura, dictado y repaso.",
+      "proyecto": "portugues",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-11-20",
+      "titulo": "Exportación de tarjetitas",
+      "texto": "Se probó preparar la misma tarjeta en tres tamaños; el hito corresponde a la vista previa.",
+      "proyecto": "tarjetitas",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-11-21",
+      "titulo": "Proverbios con datos separados",
+      "texto": "El libro web empezó a cargar su contenido de un JSON editable.",
+      "proyecto": "proverbios",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-11-20",
+      "titulo": "Prototipo de Saber 11",
+      "texto": "Se entregó el prototipo con preguntas, modo estudio y recursos matemáticos.",
+      "proyecto": "saber11",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-11-21",
+      "titulo": "Presentación de Arcoíris",
+      "texto": "Se entregaron materiales de difusión para el cuento de Asallam Sensei.",
+      "proyecto": "arcoiris",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-11-21",
+      "titulo": "Tandas de publicidad",
+      "texto": "Se entregaron piezas de libros y Saber 11, y variantes anime, crayón e híbridas.",
+      "proyecto": "publicidad",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-11-27",
+      "titulo": "Fichas de anime agrupadas",
+      "texto": "Se reunieron 236 fichas nuevas con sus textos en cuatro tandas.",
+      "proyecto": "canciones",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-11-27",
+      "titulo": "Nuevo bloque CPACA",
+      "texto": "Se publicó el simulacro con estudio guiado y prueba cronometrada.",
+      "proyecto": "procuraduria",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-11-16",
+      "titulo": "Hábitos pasa de idea a paquete local",
+      "texto": "Se entregó el organizador de hábitos con calendario, horarios y páginas relacionadas. No implica que esté instalado.",
+      "proyecto": "habitos",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-11-22",
+      "titulo": "Vista previa de ampliación de inglés",
+      "texto": "Se entregó una propuesta local con 206 expresiones y 103 oraciones adicionales. La versión pública no cambió.",
+      "proyecto": "ingles",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-11-24",
+      "titulo": "Auditoría · Japonés para turistas",
+      "texto": "324 MP3 distintos descargados y decodificados para las 335 entradas que deben sonar.",
+      "tipo": "Revisión",
+      "auditoria": "turista-audio",
+      "proyecto": "turista"
+    },
+    {
+      "fecha": "2026-11-12",
+      "titulo": "Auditoría · Kana",
+      "texto": "Se trasladaron y publicaron 36 archivos. Los 25 que buscaba Kana se encontraron en la ruta correcta y coincidían con los originales.",
+      "tipo": "Revisión",
+      "auditoria": "kana-audio",
+      "proyecto": "japones"
+    },
+    {
+      "fecha": "2026-11-18",
+      "titulo": "Auditoría · Oraciones en japonés",
+      "texto": "Las 66 oraciones originales conservaron sus MP3. Quiz y Emparejar buscan la grabación antes de usar voz sintética.",
+      "tipo": "Revisión",
+      "auditoria": "oraciones-audio",
+      "proyecto": "japones"
+    },
+    {
+      "fecha": "2026-11-19",
+      "titulo": "Auditoría · Portugués a tu ritmo",
+      "texto": "Se mantuvieron los nombres previstos para los MP3. La prueba de la página no verificó cuántas grabaciones estaban disponibles.",
+      "tipo": "Revisión",
+      "auditoria": "portugues-audio",
+      "proyecto": "portugues"
+    },
+    {
+      "fecha": "2026-11-12",
+      "titulo": "Auditoría · Proverbios, Inglés y Chino",
+      "texto": "Se encontraron MP3 con diferencias de nombre o mayúsculas: nueve de Proverbios y casos en Inglés, English Memory y Chino.",
+      "tipo": "Revisión",
+      "auditoria": "rutas-audio"
+    },
+    {
+      "fecha": "2026-11-12",
+      "titulo": "Auditoría · Catálogos de idiomas",
+      "texto": "Se abrieron 43 JSON y se comprobó que coincidían con los publicados. También se señalaron lecturas y etiquetas para revisar.",
+      "tipo": "Revisión",
+      "auditoria": "json-idiomas"
+    }
+  ],
+  "ideas": [
+    {
+      "titulo": "Una clase, cinco piezas",
+      "tipo": "Educación",
+      "estado": "Idea",
+      "origen": "2026-11-20",
+      "base": "Una lección puede convertirse en cartilla, audio, quiz, tarjetita y pie para redes.",
+      "prueba": "Producir las cinco versiones de una sola clase y ver cuáles sí reutilizas."
+    },
+    {
+      "titulo": "Paquetes de japonés con canciones",
+      "tipo": "Educación",
+      "estado": "Idea",
+      "origen": null,
+      "base": "Fichas por género o época, con una muestra de escucha y práctica web.",
+      "prueba": "Armar una muestra de tres fichas retro con una meta de aprendizaje concreta."
+    },
+    {
+      "titulo": "Clínica de preguntas",
+      "tipo": "Educación",
+      "estado": "Idea",
+      "origen": "2026-11-20",
+      "base": "Revisión de simulacros para detectar distractores débiles, duplicados y patrones de respuestas.",
+      "prueba": "Tomar 20 preguntas y entregar una muestra del antes y después."
+    },
+    {
+      "titulo": "Productor de tus lives",
+      "tipo": "Difusión",
+      "estado": "Material preparado",
+      "origen": "2026-11-20",
+      "base": "Diez guiones preparados. La idea incluye actividades en vivo y un repaso posterior.",
+      "prueba": "Elegir un guion y probarlo en una sesión corta."
+    },
+    {
+      "titulo": "Arcoíris como puerta de entrada",
+      "tipo": "Difusión",
+      "estado": "Idea",
+      "origen": "2026-11-20",
+      "base": "Usar una muestra del cuento para que alguien lo conozca antes de decidir si quiere leerlo entero.",
+      "prueba": "Acompañar una frase del cuento con una actividad de un minuto."
+    },
+    {
+      "titulo": "Publicidad que aprende",
+      "tipo": "Difusión",
+      "estado": "Idea",
+      "origen": "2026-11-20",
+      "base": "Comparar qué imagen y mensaje llevan a más personas a preguntar por una clase.",
+      "prueba": "Publicar dos variantes con el mismo texto y cambiar únicamente la imagen."
+    },
+    {
+      "titulo": "Experiencias para convenciones de anime",
+      "tipo": "Fuera del aula",
+      "estado": "Idea",
+      "origen": "2026-11-20",
+      "base": "Ofrecer a organizadores un juego de doblaje, sonidos u onomatopeyas para su programación.",
+      "prueba": "Diseñar una demostración de diez minutos y probarla con un grupo pequeño."
+    },
+    {
+      "titulo": "Ciencia después de las seis",
+      "tipo": "Fuera del aula",
+      "estado": "Idea",
+      "origen": "2026-11-20",
+      "base": "Una noche de experimentos para adultos que pone a prueba la intuición.",
+      "prueba": "Preparar tres experimentos y ensayar un acto de quince minutos."
+    },
+    {
+      "titulo": "¿Por qué se rompió?",
+      "tipo": "Fuera del aula",
+      "estado": "Idea",
+      "origen": "2026-11-20",
+      "base": "Investigar por qué falla un objeto común y convertir el caso en video y actividad escolar.",
+      "prueba": "Hacer un episodio piloto con una falla fácil de reproducir."
+    },
+    {
+      "titulo": "Saber 11 de idea a prototipo",
+      "tipo": "Educación",
+      "estado": "Prototipo entregado",
+      "origen": "2026-11-20",
+      "base": "La idea pasó del inventario de posibles simulacros a un paquete local con 254 preguntas por intento. No está publicado ni se presenta como oferta comercial.",
+      "prueba": "Hacer una sesión piloto y anotar qué explicaciones necesitan un ejemplo más.",
+      "proyecto": "saber11"
+    }
+  ],
+  "consultas": [
+    {
+      "fecha": "2026-11-25",
+      "tema": "Escucha",
+      "pregunta": "¿Podemos hacer fichas con pedacitos de diálogos de anime?",
+      "quedo": "Conversamos sobre usar subtítulos japoneses por episodio y verificar un fragmento contra el audio. Se dejó para afinar después.",
+      "primer": "Elegir una escena breve de una fuente apta para la actividad y definir una tarea de escucha sin reproducir el diálogo completo."
+    },
+    {
+      "fecha": "2026-11-25",
+      "tema": "Materiales",
+      "pregunta": "¿Qué materiales de escucha sirven además de las canciones?",
+      "quedo": "Salieron ideas como avisos de estación, escenas de tienda y manga corto. No quedó elegida una para prototipar.",
+      "primer": "Probar un aviso original de estación con una sola decisión: en qué andén esperar."
+    },
+    {
+      "fecha": "2026-11-23",
+      "tema": "Tareas",
+      "pregunta": "¿Qué tareas para hacer en casa podemos dar además de las fichas?",
+      "quedo": "Quedaron ideas como buscar una palabra en un segundo contexto. Se priorizó continuar con las fichas de siempre antes de implementar variantes.",
+      "primer": "Tomar cinco palabras de una ficha existente y probar un ejercicio de «segunda aparición» con audio propio."
+    },
+    {
+      "fecha": "2026-11-20",
+      "tema": "Proyectos futuros",
+      "pregunta": "¿Qué proyecto grande valdría la pena iniciar?",
+      "quedo": "Se conversaron varias opciones, como una academia digital o una plataforma reutilizable de simulacros. No quedó seleccionada una de esas propuestas como proyecto nuevo.",
+      "primer": "Comparar dos ideas por el material que ya existe y la prueba más pequeña que permitiría decidir entre ellas."
+    }
+  ],
+  "auditorias": [
+    {
+      "id": "turista-audio",
+      "fecha": "2026-11-24",
+      "titulo": "Japonés para turistas",
+      "proyecto": "turista",
+      "tipo": "Audio y funcionamiento",
+      "estado": "Hallazgos sin cambios",
+      "mp3": "324 MP3 distintos descargados y decodificados para las 335 entradas que deben sonar.",
+      "voz": "Respaldo ante un fallo; ninguna de esas entradas dependía del sintetizador por falta de MP3. Los 60 kanjis vitales no llevan lectura ni pronunciación.",
+      "pendiente": "Ajustar cuándo se reproduce el japonés y cortar el audio al cambiar de actividad. La auditoría no corrigió ese comportamiento ni evaluó cada pronunciación.",
+      "enlace": [
+        "Abrir Turista",
+        "https://asallamsensei.com/turista.html"
+      ]
+    },
+    {
+      "id": "kana-audio",
+      "fecha": "2026-11-12",
+      "titulo": "Kana",
+      "proyecto": "japones",
+      "tipo": "Audio",
+      "estado": "Corrección publicada",
+      "mp3": "Se trasladaron y publicaron 36 archivos. Los 25 que buscaba Kana se encontraron en la ruta correcta y coincidían con los originales.",
+      "voz": "No medido en esta revisión.",
+      "pendiente": "La comprobación fue de rutas y archivos; queda verificar reproducción y pronunciación en los ejercicios.",
+      "enlace": [
+        "Abrir Kana",
+        "https://asallamsensei.com/kana.html"
+      ]
+    },
+    {
+      "id": "oraciones-audio",
+      "fecha": "2026-11-18",
+      "titulo": "Oraciones en japonés",
+      "proyecto": "japones",
+      "tipo": "Audio y funcionamiento",
+      "estado": "Corrección publicada",
+      "mp3": "Las 66 oraciones originales conservaron sus MP3. Quiz y Emparejar buscan la grabación antes de usar voz sintética.",
+      "voz": "Las 1.276 oraciones añadidas se anunciaron con voz japonesa del navegador.",
+      "pendiente": "No se hizo un recuento exhaustivo de MP3 de palabras en esta entrega.",
+      "enlace": [
+        "Abrir Oraciones",
+        "https://asallamsensei.com/oraciones.html"
+      ]
+    },
+    {
+      "id": "portugues-audio",
+      "fecha": "2026-11-19",
+      "titulo": "Portugués a tu ritmo",
+      "proyecto": "portugues",
+      "tipo": "Audio y funcionamiento",
+      "estado": "Ajustes publicados",
+      "mp3": "Se mantuvieron los nombres previstos para los MP3. La prueba de la página no verificó cuántas grabaciones estaban disponibles.",
+      "voz": "Se mantuvo la voz del navegador como respaldo. Mix usa texto si no hay audio.",
+      "pendiente": "Probar en celular con MP3 reales y distinguir qué entradas usan grabación o voz de respaldo.",
+      "enlace": [
+        "Abrir Portugués",
+        "https://asallamsensei.com/portugues.html"
+      ]
+    },
+    {
+      "id": "rutas-audio",
+      "fecha": "2026-11-12",
+      "titulo": "Proverbios, Inglés y Chino",
+      "tipo": "Audio",
+      "estado": "Corrección preparada",
+      "mp3": "Se encontraron MP3 con diferencias de nombre o mayúsculas: nueve de Proverbios y casos en Inglés, English Memory y Chino.",
+      "voz": "No medido en esta revisión.",
+      "pendiente": "Confirmar cuáles cambios de rutas quedaron publicados y probarlos en sus páginas. La reparación publicada de Kana se registra aparte."
+    },
+    {
+      "id": "json-idiomas",
+      "fecha": "2026-11-12",
+      "titulo": "Catálogos de idiomas",
+      "tipo": "Datos",
+      "estado": "Revisión sin cambios",
+      "alcance": "Se abrieron 43 JSON y se comprobó que coincidían con los publicados. También se señalaron lecturas y etiquetas para revisar.",
+      "pendiente": "No valida cada traducción ni la cobertura de MP3. Revisar por bloques antes de aplicar cambios."
+    }
+  ]
+}
