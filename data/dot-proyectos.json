@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-11-28",
   "proyectos": [
     {
       "id": "canciones",
@@ -8,8 +8,8 @@
       "estado": "Disponible",
       "titulo": "Japonés con canciones",
       "resumen": "Entrena el oído con openings, endings y canciones japonesas.",
-      "listo": "Fichas para ubicar palabras en el audio y una app para practicar vocabulario.",
-      "paso": "Probar en clase una segunda ficha de la misma canción con palabras diferentes.",
+      "listo": "Fichas en Word de anime, city pop, J-pop y enka. La tanda #455–539 ofrece vocabulario distinto para canciones ya trabajadas y distingue escucha de repaso temático. También hay plantillas de escucha, trazos de kanji y completar, para trabajar por separado del catálogo Word.",
+      "paso": "Probar en clase dos fichas de la misma canción con vocabulario distinto y comparar qué expresiones reconocen.",
       "enlace": [
         "Practicar canciones y series",
         "https://asallamsensei.com/vocabulario_series_y_anime.html"
@@ -90,6 +90,20 @@
       ]
     },
     {
+      "id": "simulacro-jlpt",
+      "icono": "級",
+      "categoria": "Simulacros",
+      "estado": "Disponible",
+      "titulo": "Simulacro JLPT N5, N4 y N3",
+      "resumen": "Practica vocabulario, gramática, lectura y escucha con un banco distinto para cada nivel.",
+      "listo": "762 preguntas en total entre los tres bancos. Tiene modo estudio y modo examen, resultados por habilidad, repaso de errores y descarga del resultado. La escucha usa grabaciones de voz sintética.",
+      "paso": "Hacer un intento completo y usar el resultado por habilidad para elegir el siguiente repaso.",
+      "enlace": [
+        "Abrir el simulacro JLPT",
+        "https://asallamsensei.com/simulacro-jlpt.html"
+      ]
+    },
+    {
       "id": "procuraduria",
       "icono": "§",
       "categoria": "Simulacros",
@@ -141,11 +155,15 @@
       "id": "tarjetitas",
       "icono": "✦",
       "categoria": "Herramientas",
-      "estado": "Prototipo",
-      "titulo": "Tarjetitas de palabras",
-      "resumen": "Una palabra japonesa por tarjeta, con variaciones de fondo, personajes y formato.",
-      "listo": "Generador con traducción y número editables. La exportación en tres tamaños se preparó y probó en una vista previa.",
-      "paso": "Elegir una palabra y comparar cómo se lee la misma tarjeta en publicación y en historia."
+      "estado": "Disponible",
+      "titulo": "Tarjetitas de japonés",
+      "resumen": "Genera tarjetas de palabras, frases y kanji, con fondos de crayón y personajes chibi.",
+      "listo": "Publicado con 837 entradas, 100 fondos y 240 personajes. Busca por japonés, romaji o español, personaliza el diseño y genera hasta 100 tarjetas por lote. Cada ZIP incluye recetas para recuperar el diseño por código.",
+      "paso": "Elegir un rango, revisar la muestra del lote y descargar en los formatos que necesites.",
+      "enlace": [
+        "Abrir Tarjetitas",
+        "https://asallamsensei.com/tarjetitas.html"
+      ]
     },
     {
       "id": "arcoiris",
@@ -207,9 +225,9 @@
     {
       "fecha": "2026-11-20",
       "titulo": "Exportación de tarjetitas",
-      "texto": "Se probó preparar la misma tarjeta en tres tamaños; el hito corresponde a la vista previa.",
+      "texto": "Se publicó la descarga de la misma tarjeta en un ZIP con tres tamaños: 1:1, 3:4 y 9:16.",
       "proyecto": "tarjetitas",
-      "tipo": "Entrega o prueba"
+      "tipo": "Publicado"
     },
     {
       "fecha": "2026-11-21",
@@ -242,7 +260,7 @@
     {
       "fecha": "2026-11-27",
       "titulo": "Fichas de anime agrupadas",
-      "texto": "Se reunieron 236 fichas nuevas con sus textos en cuatro tandas.",
+      "texto": "Se reunieron 236 fichas de anime en Word, de la #219 a la #454, con sus textos en cuatro ZIP.",
       "proyecto": "canciones",
       "tipo": "Entrega o prueba"
     },
@@ -312,6 +330,49 @@
       "texto": "Se abrieron 43 JSON y se comprobó que coincidían con los publicados. También se señalaron lecturas y etiquetas para revisar.",
       "tipo": "Revisión",
       "auditoria": "json-idiomas"
+    },
+    {
+      "fecha": "2026-11-09",
+      "titulo": "Simulacro JLPT de tres niveles",
+      "texto": "Se publicaron los bancos de N5, N4 y N3, con selección variable y modos estudio y examen.",
+      "proyecto": "simulacro-jlpt",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-11-11",
+      "titulo": "Revisión persistente del simulacro JLPT",
+      "texto": "Se corrigió el cierre de cada bloque y quedó disponible la revisión de intentos finalizados.",
+      "proyecto": "simulacro-jlpt",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-11-28",
+      "titulo": "Fichas de anime con vocabulario alternativo",
+      "texto": "Se entregaron 85 fichas Word, #455 a #539, para volver a trabajar canciones conocidas con otras palabras. Cuatro son de escucha y 81 de repaso temático.",
+      "proyecto": "canciones",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-11-28",
+      "titulo": "Tarjetitas: búsqueda, lotes y recetas",
+      "texto": "Se publicaron el buscador, la personalización de fondo y personajes, la muestra de tres tarjetas y los lotes de hasta 100 por rango. Los ZIP permiten recuperar diseños por código. Hay cuatro formatos fijos y uno a medida.",
+      "proyecto": "tarjetitas",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-11-28",
+      "titulo": "Tarjetitas: 100 fondos y 240 personajes",
+      "texto": "Se ampliaron los fondos vivos de crayón y el elenco chibi. Cada personaje se calibró visualmente sin deformar ni editar los PNG. Se afinó el tamaño del romaji y el español, y las aclaraciones entre paréntesis pasan a otro renglón.",
+      "proyecto": "tarjetitas",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-11-28",
+      "titulo": "Auditoría · Tarjetitas",
+      "texto": "Se probaron 1.200 composiciones de personajes en cinco geometrías, la recuperación por receta y la descarga en tres tamaños en la página publicada.",
+      "proyecto": "tarjetitas",
+      "tipo": "Revisión",
+      "auditoria": "tarjetitas-exportacion"
     }
   ],
   "ideas": [
@@ -506,6 +567,20 @@
       "estado": "Revisión sin cambios",
       "alcance": "Se abrieron 43 JSON y se comprobó que coincidían con los publicados. También se señalaron lecturas y etiquetas para revisar.",
       "pendiente": "No valida cada traducción ni la cobertura de MP3. Revisar por bloques antes de aplicar cambios."
+    },
+    {
+      "id": "tarjetitas-exportacion",
+      "fecha": "2026-11-28",
+      "titulo": "Tarjetitas de japonés",
+      "proyecto": "tarjetitas",
+      "tipo": "Diseño y exportación",
+      "estado": "Ajustes publicados y verificados",
+      "alcance": "Se probaron 1.200 combinaciones con los 240 personajes en cinco geometrías: sin deformaciones ni invasión de los bloques de texto en la prueba. Se verificó la recuperación de una receta y un ZIP real con tres PNG en sus dimensiones correctas.",
+      "pendiente": "Probar en un celular físico un lote de 100 tarjetas exportadas en varios tamaños a la vez.",
+      "enlace": [
+        "Abrir Tarjetitas",
+        "https://asallamsensei.com/tarjetitas.html"
+      ]
     }
   ]
 }
