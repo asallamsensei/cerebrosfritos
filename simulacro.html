@@ -801,6 +801,30 @@ function borrarProgresoGuardado(){
 }
 
 const ACCESOS = {
+
+  "constitucion": {
+    "estudiante": "Preparación profesional",
+    "titulo": "Procuraduría · Constitución Política",
+    "subtitulo": "3PU-17 · Arts. 118, 209, 275–278 y 79–80 · 30 preguntas",
+    "archivo": "data/simulacro_constitucion_30_preguntas.json",
+    "ordenAleatorio": true,
+    "modoExamen": true,
+    "minutos": 45,
+    "esPGN142": true,
+    "esConstitucion": true
+  },
+  "constitucion_estudio": {
+    "estudiante": "Preparación profesional",
+    "titulo": "Procuraduría · Constitución Política · Estudio",
+    "subtitulo": "3PU-17 · Arts. 118, 209, 275–278 y 79–80 · 30 preguntas",
+    "archivo": "data/simulacro_constitucion_30_preguntas.json",
+    "ordenAleatorio": true,
+    "modoExamen": false,
+    "minutos": 45,
+    "esPGN142": true,
+    "esConstitucion": true
+  },
+  
   "cpaca1437": {
     "estudiante": "Preparación profesional",
     "titulo": "Procuraduría · CPACA · Ley 1437 de 2011",
@@ -1375,6 +1399,14 @@ function configurarModo(){
       aviso.append(document.createTextNode(" "), enlace);
     }
   }
+
+  if(accesoActual?.esConstitucion){
+    aviso.classList.remove("hidden");
+    aviso.innerText = modoExamen
+      ? "Simulacro constitucional de 45 minutos. 30 preguntas. Las explicaciones aparecen al entregar."
+      : "Modo estudio sin límite de tiempo. Pulsa Comprobar para leer la explicación.";
+  }
+  
   if(modoRepaso){
     aviso.classList.remove("hidden");
     aviso.innerText = "Repaso de fallos sin tiempo: solo incluye respuestas incorrectas, no preguntas omitidas. Al elegir una opción verás inmediatamente la respuesta correcta y su explicación. Léelas antes de avanzar. Tu resultado inicial no se modifica.";
@@ -1774,6 +1806,12 @@ function terminarSimulacro(tiempoAgotado = false){
   if(accesoActual?.esPreventiva132){
     document.getElementById("mensajeFinal").innerText = `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. ${mensaje} Este resultado corresponde solo a la práctica de los artículos 11 y 12, no a un puntaje oficial ni a una decisión del concurso.`;
   }
+
+  if(accesoActual?.esConstitucion){
+    document.getElementById("mensajeFinal").innerText =
+      `${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. Resultado de práctica constitucional.`;
+  }
+  
   if(modoRepaso){
     document.getElementById("mensajeFinal").innerText = `Repaso completado: ${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores. Este resultado corresponde solo a esta ronda y no cambia tu resultado inicial. ${s.errores ? "Puedes volver a practicar los errores de esta ronda." : "Has resuelto correctamente todos los fallos de esta ronda."}`;
   }
