@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-03",
   "proyectos": [
     {
       "id": "canciones",
@@ -8,8 +8,8 @@
       "estado": "Disponible",
       "titulo": "Japonés con canciones",
       "resumen": "Entrena el oído con openings, endings y canciones japonesas.",
-      "listo": "Fichas en Word de anime, city pop, J-pop y enka. La tanda #455–539 ofrece vocabulario distinto para canciones ya trabajadas y distingue escucha de repaso temático. También hay plantillas de escucha, trazos de kanji y completar, para trabajar por separado del catálogo Word.",
-      "paso": "Probar en clase dos fichas de la misma canción con vocabulario distinto y comparar qué expresiones reconocen.",
+      "listo": "Catálogo completo de 883 fichas, con HTML y PDF, más el índice y el compilado de enlaces. Incluye anime, city pop, J-pop y enka.",
+      "paso": "Tanda cerrada. Para usar el catálogo, elegir un género o una época y preparar una muestra de clase.",
       "enlace": [
         "Practicar canciones y series",
         "https://asallamsensei.com/vocabulario_series_y_anime.html"
@@ -36,8 +36,8 @@
       "estado": "Disponible",
       "titulo": "Japonés para turistas",
       "resumen": "Practica situaciones de viaje y reconoce kanji útiles al moverte por Japón.",
-      "listo": "Lecciones por situación y ejercicios para reconocer vocabulario.",
-      "paso": "Probar una minirruta con tres paradas: estación, restaurante y hotel.",
+      "listo": "Vocabulario y situaciones de viaje en línea. La auditoría encontró grabaciones para las entradas previstas; las mejoras pendientes son de funcionamiento.",
+      "paso": "Revisar el audio de Emparejar al cambiar de actividad y comprobar que guardar en otra pestaña no reinicie la sesión.",
       "enlace": [
         "Practicar japonés de viaje",
         "https://asallamsensei.com/turista.html"
@@ -50,8 +50,8 @@
       "estado": "Disponible",
       "titulo": "Inglés en contexto",
       "resumen": "Aprende palabras en un ejercicio y úsalas en oraciones en otro.",
-      "listo": "Apps de vocabulario y oraciones separadas para entrenar ambas habilidades. También hay una propuesta de ampliación en una vista previa local, no publicada.",
-      "paso": "Organizar un bloque piloto de vocabulario y oraciones sobre un mismo tema.",
+      "listo": "Vocabulario y oraciones en línea. En Emparejar, la pronunciación de las parejas acertadas entra en cola y termina antes de avanzar; al finalizar aparece un código de la sesión.",
+      "paso": "Usar el modo publicado. La prueba adicional de restauración de Sentences queda como verificación aparte.",
       "enlace": [
         "Practicar vocabulario",
         "https://asallamsensei.com/ingles.html"
@@ -80,13 +80,13 @@
       "icono": "本",
       "categoria": "Libros",
       "estado": "Disponible",
-      "titulo": "Proverbios japoneses",
-      "resumen": "Lee proverbios, practica su escritura y llévalos a un hábito cotidiano.",
-      "listo": "Libro interactivo con glosario, caligrafía y hojas de hábito. El contenido está separado de la página para poder ampliarlo.",
-      "paso": "Añadir un proverbio al catálogo sin tener que rehacer el diseño.",
+      "titulo": "Desapendéjate · Proverbios japoneses",
+      "resumen": "Segunda edición de diciembre de 2026: 31 proverbios para escuchar, entender y practicar.",
+      "listo": "Libro web con 31 audios, vocabulario y caligrafía, juego de escucha, buscador e impresión. PDF final de 104 páginas y hoja independiente de hábitos.",
+      "paso": "Edición cerrada. Si se prepara una tirada impresa, hacer una prueba física de una hoja de caligrafía y otra de hábitos.",
       "enlace": [
-        "Abrir el libro",
-        "https://asallamsensei.com/proverbios.html"
+        "Abrir la segunda edición",
+        "https://asallamsensei.com/proverbios.html?ver=25525fb#indice-1"
       ]
     },
     {
@@ -96,11 +96,15 @@
       "estado": "Disponible",
       "titulo": "Simulacro JLPT N5, N4 y N3",
       "resumen": "Practica vocabulario, gramática, lectura y escucha con un banco distinto para cada nivel.",
-      "listo": "762 preguntas en total entre los tres bancos. Tiene modo estudio y modo examen, resultados por habilidad, repaso de errores y descarga del resultado. La escucha usa grabaciones de voz sintética.",
-      "paso": "Hacer un intento completo y usar el resultado por habilidad para elegir el siguiente repaso.",
+      "listo": "1.524 preguntas: 402 de N5, 510 de N4 y 612 de N3. Estudio, examen, solo escucha y repaso de errores. Las correcciones conocidas de los enunciados ya están incorporadas.",
+      "paso": "Usar el banco para practicar. Como control puntual, escuchar dos grabaciones renovadas de N5; no hace falta rehacer el banco.",
       "enlace": [
         "Abrir el simulacro JLPT",
         "https://asallamsensei.com/simulacro-jlpt.html"
+      ],
+      "alternativo": [
+        "Practicar solo escucha N3",
+        "https://asallamsensei.com/simulacro-jlpt.html#n3_listening"
       ]
     },
     {
@@ -109,12 +113,12 @@
       "categoria": "Simulacros",
       "estado": "Disponible",
       "titulo": "Procuraduría",
-      "resumen": "Distingue principios, recursos administrativos y funciones del Ministerio Público.",
-      "listo": "Simulacro CPACA con 24 preguntas. El modo estudio explica las respuestas y el modo prueba permite practicar con tiempo.",
-      "paso": "Preparar un repaso de casos que ayude a distinguir reposición, apelación y queja.",
+      "resumen": "Practica CPACA y Constitución y ambiente en un mismo simulador.",
+      "listo": "CPACA publicado. Constitución y ambiente integrado con 30 preguntas; se verificaron el temporizador del modo examen y las explicaciones del modo estudio.",
+      "paso": "Usar el simulacro ya publicado; repasar los temas donde haya más errores.",
       "enlace": [
-        "Abrir la plataforma",
-        "https://cerebrosfritos.com/simulacro.html?v=cpaca"
+        "Abrir simulacros de Procuraduría",
+        "https://cerebrosfritos.com/simulacro.html"
       ]
     },
     {
@@ -182,8 +186,28 @@
       "estado": "Material",
       "titulo": "Publicidad de cursos y materiales",
       "resumen": "Piezas con estética anime, crayón e híbrida para contar qué se aprende.",
-      "listo": "Tandas de imágenes con textos para libros, cursos y simulacros.",
-      "paso": "Comparar una pieza que enseñe una palabra con otra que muestre la actividad completa."
+      "listo": "Material para cursos, simulacros y libros. La tanda de piezas para la segunda edición de Desapendéjate se cerró y entregó; no hay generación pendiente.",
+      "paso": "Escoger dos diseños de la tanda y comparar cuál comunica mejor el libro. No es necesario generar más piezas para hacer esa prueba."
+    },
+    {
+      "id": "nhk-leccion-4",
+      "icono": "文",
+      "categoria": "Idiomas",
+      "estado": "Por verificar",
+      "titulo": "NHK Easy Japanese · Lección 4",
+      "resumen": "Ficha de apoyo para seguir el diálogo y el video de la lección.",
+      "listo": "El trabajo de la lección 4 tiene versiones Word y PDF por cotejar.",
+      "paso": "Cruzar con las lecciones 1–3, conservar solo repeticiones con otra función y confirmar que kane y kin estén en fichas distintas."
+    },
+    {
+      "id": "cerebros-fritos-studio",
+      "icono": "▦",
+      "categoria": "Herramientas",
+      "estado": "Idea",
+      "titulo": "Cerebros Fritos Studio",
+      "resumen": "Generador modular para convertir listas de palabras en actividades didácticas.",
+      "listo": "Concepto definido: empezar por crucigramas y sopas de letras. No hay una primera versión publicada.",
+      "paso": "Definir un formato común de palabras y pistas. Probar una guía real antes de sumar más tipos de actividad."
     }
   ],
   "hitos": [
@@ -373,6 +397,55 @@
       "proyecto": "tarjetitas",
       "tipo": "Revisión",
       "auditoria": "tarjetitas-exportacion"
+    },
+    {
+      "fecha": "2026-11-29",
+      "titulo": "JLPT Lab amplía sus tres bancos",
+      "texto": "El total subió a 1.524 preguntas. Quedaron disponibles los modos de solo escucha.",
+      "proyecto": "simulacro-jlpt",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-01",
+      "titulo": "Emparejar de Inglés con cola de pronunciación",
+      "texto": "El tablero no avanza hasta que terminan los audios de las parejas acertadas.",
+      "proyecto": "ingles",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-02",
+      "titulo": "Catálogo de 883 fichas completado",
+      "texto": "Se completó la entrega con HTML, PDF, índice y compilado de enlaces.",
+      "proyecto": "canciones",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-03",
+      "titulo": "Desapendéjate · Segunda edición",
+      "texto": "Publicada con 31 proverbios. El PDF final conserva sus 104 páginas y la nota de edición debajo del índice.",
+      "proyecto": "proverbios",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-03",
+      "titulo": "Constitución y ambiente verificado",
+      "texto": "El nuevo banco de 30 preguntas abre desde el simulador; se comprobaron examen y estudio.",
+      "proyecto": "procuraduria",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-03",
+      "titulo": "Tanda de publicidad de Desapendéjate cerrada",
+      "texto": "Los materiales quedaron entregados. La siguiente fase es elegir y probar piezas, si se decide difundir el libro.",
+      "proyecto": "publicidad",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-03",
+      "titulo": "Correcciones de JLPT cotejadas",
+      "texto": "Las correcciones de enunciados ya están en el banco actual. Queda solo la escucha puntual de dos grabaciones renovadas.",
+      "proyecto": "simulacro-jlpt",
+      "tipo": "Revisión"
     }
   ],
   "ideas": [
@@ -456,6 +529,23 @@
       "base": "La idea pasó del inventario de posibles simulacros a un paquete local con 254 preguntas por intento. No está publicado ni se presenta como oferta comercial.",
       "prueba": "Hacer una sesión piloto y anotar qué explicaciones necesitan un ejemplo más.",
       "proyecto": "saber11"
+    },
+    {
+      "titulo": "Una guía convertida en juego",
+      "tipo": "Educación",
+      "estado": "Idea por probar",
+      "origen": "2026-11-18",
+      "base": "Transformar una guía real en una actividad de práctica que el docente pueda mostrar y reutilizar.",
+      "prueba": "Hacer una demostración con una guía y pedirle a un docente que la use antes de ampliar el prototipo."
+    },
+    {
+      "titulo": "Generador modular de actividades",
+      "tipo": "Educación",
+      "estado": "Idea por probar",
+      "origen": "2026-12-03",
+      "base": "Cerebros Fritos Studio podría reutilizar una sola lista de palabras para producir formatos distintos.",
+      "prueba": "Probar crucigrama y sopa de letras con el mismo vocabulario y comprobar si ahorran tiempo de preparación.",
+      "proyecto": "cerebros-fritos-studio"
     }
   ],
   "consultas": [
@@ -498,7 +588,7 @@
       "estado": "Hallazgos sin cambios",
       "mp3": "324 MP3 distintos descargados y decodificados para las 335 entradas que deben sonar.",
       "voz": "Respaldo ante un fallo; ninguna de esas entradas dependía del sintetizador por falta de MP3. Los 60 kanjis vitales no llevan lectura ni pronunciación.",
-      "pendiente": "Ajustar cuándo se reproduce el japonés y cortar el audio al cambiar de actividad. La auditoría no corrigió ese comportamiento ni evaluó cada pronunciación.",
+      "pendiente": "Ajustar el audio de Emparejar al cambiar de actividad y comprobar el guardado entre pestañas. La auditoría no corrigió esos comportamientos ni evaluó cada pronunciación.",
       "enlace": [
         "Abrir Turista",
         "https://asallamsensei.com/turista.html"
@@ -554,10 +644,10 @@
       "fecha": "2026-11-12",
       "titulo": "Proverbios, Inglés y Chino",
       "tipo": "Audio",
-      "estado": "Corrección preparada",
+      "estado": "Cierre parcial: Proverbios corregido",
       "mp3": "Se encontraron MP3 con diferencias de nombre o mayúsculas: nueve de Proverbios y casos en Inglés, English Memory y Chino.",
       "voz": "No medido en esta revisión.",
-      "pendiente": "Confirmar cuáles cambios de rutas quedaron publicados y probarlos en sus páginas. La reparación publicada de Kana se registra aparte."
+      "pendiente": "Las nueve rutas de Proverbios ya se corrigieron y se comprobó que arrancan sus 31 audios actuales. Queda por cotejar en sus páginas el estado de los casos de Inglés, English Memory y Chino."
     },
     {
       "id": "json-idiomas",
@@ -581,6 +671,20 @@
         "Abrir Tarjetitas",
         "https://asallamsensei.com/tarjetitas.html"
       ]
+    }
+  ],
+  "retomar": [
+    {
+      "id": "turista",
+      "motivo": "Primer arreglo del sitio: audio y continuidad de la sesión."
+    },
+    {
+      "id": "nhk-leccion-4",
+      "motivo": "Revisión editorial corta del Word y el PDF."
+    },
+    {
+      "id": "cerebros-fritos-studio",
+      "motivo": "Idea para prototipar después, empezando con una única guía."
     }
   ]
 }

@@ -54,6 +54,11 @@ button:disabled{opacity:.56;cursor:default}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.panel-senal{margin-top:12px}}
 @media(max-width:360px){.senal-filtros{grid-template-columns:1fr}}
 .respaldo{margin-top:14px;padding:12px 15px;background:var(--panel);border:1px solid var(--borde);border-radius:12px}.respaldo summary{cursor:pointer;font-weight:700;color:var(--cyan)}
+.sugerencias-corte{margin:16px 0;padding:14px 16px;border:1px solid var(--borde);border-left:3px solid var(--cyan);border-radius:12px;background:var(--panel)}
+.sugerencias-corte h3{font-size:1.05rem;color:var(--cyan)}
+.sugerencias-corte ul{margin:6px 0 0;padding-left:1.15rem;color:var(--baja)}
+.sugerencias-corte li+li{margin-top:4px}
+.sugerencias-corte a{color:var(--tinta);font-weight:650}
 </style>
 </head>
 <body>
@@ -87,7 +92,8 @@ button:disabled{opacity:.56;cursor:default}
 <section class="section" id="foco" aria-labelledby="titulo-foco">
  <p class="eyebrow">Próxima acción</p><h2 id="titulo-foco">¿Qué hacemos ahora?</h2>
  <p class="sub">Elige hasta tres proyectos. Define el próximo paso, quién lo toma y qué cuenta como terminado. Tus cambios se guardan solo en este navegador; no se publican ni se envían al chat.</p>
- <div class="barra-foco"><label class="search">Proyecto <select id="selector-foco"></select></label><button class="btn" type="button" id="fijar">Fijar prioridad</button><button class="btn primary" type="button" id="copiar-foco">Pon a Dot al día</button></div>
+ <aside class="sugerencias-corte" id="sugerencias-corte" aria-label="Sugerencias para retomar" hidden><h3>Qué conviene retomar</h3><ul id="lista-sugerencias"></ul></aside>
+<div class="barra-foco"><label class="search">Proyecto <select id="selector-foco"></select></label><button class="btn" type="button" id="fijar">Fijar prioridad</button><button class="btn primary" type="button" id="copiar-foco">Pon a Dot al día</button></div>
  <div class="lab" id="lista-foco"></div>
  <details class="respaldo"><summary>Respaldo de prioridades</summary>
  <p class="sub">Exporta un archivo para trasladar tus prioridades, pausas y notas a otro navegador o a la página en línea. Contiene lo que escribiste; guárdalo para ti. Importar no publica nada.</p>
@@ -402,7 +408,7 @@ function conectarControles(){
 
 async function cargar(){
  try{
- const r=await fetch('./data/dot-proyectos.json');if(!r.ok)throw new Error(r.status);const d=await r.json();
+ const r=await fetch('./data/dot-proyectos.json?v=20261203');if(!r.ok)throw new Error(r.status);const d=await r.json();
  corteCatalogo=d.actualizado;proyectos=d.proyectos;ideas=d.ideas;auditorias=d.auditorias.slice().sort((a,b)=>b.fecha.localeCompare(a.fecha));consultas=d.consultas.slice().sort((a,b)=>b.fecha.localeCompare(a.fecha));hitos=d.hitos.slice().sort((a,b)=>b.fecha.localeCompare(a.fecha));
  for(const h of hitos)if(!fechas.has(h.proyecto))fechas.set(h.proyecto,h.fecha);
  for(const s of new Set(hitos.map(h=>lunes(h.fecha))))opcion('semanas',s,semana(s));
@@ -416,6 +422,9 @@ async function cargar(){
  for(const a of document.querySelectorAll('[data-categoria]'))a.onclick=()=>{tema=a.dataset.categoria;$('buscar').value='';mostrar()};
  $('buscar').addEventListener('input',mostrar);
  $('version').textContent=' · Actualizado el '+new Intl.DateTimeFormat('es-CO',{dateStyle:'long',timeZone:'UTC'}).format(new Date(d.actualizado+'T00:00:00Z'));
+ const sugerencias=(d.retomar||[]).filter(s=>proyectos.some(p=>p.id===s.id));
+ $('sugerencias-corte').hidden=!sugerencias.length;
+ $('lista-sugerencias').replaceChildren(...sugerencias.map(s=>{const li=node('li'),p=proyectos.find(x=>x.id===s.id);li.append(linkProyecto(p.id,p.titulo),document.createTextNode(' · '+s.motivo));return li}));
  leerLocal();mostrar();radar();conectarControles();
  if(location.hash.length>1){const h=location.hash.slice(1);saltar(h);document.getElementById(h)?.scrollIntoView()}
  }catch{$('cantidad').textContent='El mapa no se pudo cargar. Recarga la página para volver a intentarlo.'}
