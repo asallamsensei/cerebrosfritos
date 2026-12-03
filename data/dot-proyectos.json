@@ -203,11 +203,11 @@
       "id": "cerebros-fritos-studio",
       "icono": "▦",
       "categoria": "Herramientas",
-      "estado": "Idea",
+      "estado": "Prototipo",
       "titulo": "Cerebros Fritos Studio",
       "resumen": "Generador modular para convertir listas de palabras en actividades didácticas.",
-      "listo": "Concepto definido: empezar por crucigramas y sopas de letras. No hay una primera versión publicada.",
-      "paso": "Definir un formato común de palabras y pistas. Probar una guía real antes de sumar más tipos de actividad."
+      "listo": "Prototipo local v0.1.0 entregado. Genera seis tipos de actividades y exporta a HTML. La prueba en Linux Mint sigue pendiente.",
+      "paso": "Abrir la versión existente en Linux Mint y generar un crucigrama y una sopa de letras con la misma lista de vocabulario."
     }
   ],
   "hitos": [
@@ -446,6 +446,13 @@
       "texto": "Las correcciones de enunciados ya están en el banco actual. Queda solo la escucha puntual de dos grabaciones renovadas.",
       "proyecto": "simulacro-jlpt",
       "tipo": "Revisión"
+    },
+    {
+      "fecha": "2026-12-02",
+      "titulo": "Cerebros Fritos Studio · prototipo inicial",
+      "texto": "Se entregó la versión local v0.1.0. Queda probarla en Linux Mint con material de una clase.",
+      "proyecto": "cerebros-fritos-studio",
+      "tipo": "Entrega o prueba"
     }
   ],
   "ideas": [
@@ -541,10 +548,10 @@
     {
       "titulo": "Generador modular de actividades",
       "tipo": "Educación",
-      "estado": "Idea por probar",
+      "estado": "Prototipo por probar",
       "origen": "2026-12-03",
-      "base": "Cerebros Fritos Studio podría reutilizar una sola lista de palabras para producir formatos distintos.",
-      "prueba": "Probar crucigrama y sopa de letras con el mismo vocabulario y comprobar si ahorran tiempo de preparación.",
+      "base": "El prototipo de Cerebros Fritos Studio reutiliza una lista de vocabulario para generar distintos formatos.",
+      "prueba": "Abrir el prototipo en Linux Mint. Generar ambas actividades con una lista real, comprobar las soluciones e imprimir una muestra.",
       "proyecto": "cerebros-fritos-studio"
     }
   ],
@@ -684,7 +691,7 @@
     },
     {
       "id": "cerebros-fritos-studio",
-      "motivo": "Idea para prototipar después, empezando con una única guía."
+      "motivo": "Probar el prototipo existente con una lista real de clase."
     }
   ]
 }
