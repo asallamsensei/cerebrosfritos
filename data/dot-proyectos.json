@@ -193,11 +193,11 @@
       "id": "nhk-leccion-4",
       "icono": "文",
       "categoria": "Idiomas",
-      "estado": "Por verificar",
+      "estado": "Material",
       "titulo": "NHK Easy Japanese · Lección 4",
       "resumen": "Ficha de apoyo para seguir el diálogo y el video de la lección.",
-      "listo": "El trabajo de la lección 4 tiene versiones Word y PDF por cotejar.",
-      "paso": "Cruzar con las lecciones 1–3, conservar solo repeticiones con otra función y confirmar que kane y kin estén en fichas distintas."
+      "listo": "Word y PDF finales entregados: 18 fichas en dos páginas. Kane («dinero») y kin («oro») quedaron en fichas distintas.",
+      "paso": "Lección 4 cerrada. Las fichas no repiten contenido de las lecciones 1–3 con la misma función."
     },
     {
       "id": "cerebros-fritos-studio",
@@ -453,6 +453,13 @@
       "texto": "Se entregó la versión local v0.1.0. Queda probarla en Linux Mint con material de una clase.",
       "proyecto": "cerebros-fritos-studio",
       "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-01",
+      "titulo": "NHK Easy Japanese · Lección 4 entregada",
+      "texto": "Word y PDF con 18 fichas. Kane («dinero») y kin («oro») aparecen por separado.",
+      "proyecto": "nhk-leccion-4",
+      "tipo": "Entrega o prueba"
     }
   ],
   "ideas": [
@@ -684,10 +691,6 @@
     {
       "id": "turista",
       "motivo": "Primer arreglo del sitio: audio y continuidad de la sesión."
-    },
-    {
-      "id": "nhk-leccion-4",
-      "motivo": "Revisión editorial corta del Word y el PDF."
     },
     {
       "id": "cerebros-fritos-studio",
