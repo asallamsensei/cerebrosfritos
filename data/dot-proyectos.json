@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "proyectos": [
     {
       "id": "canciones",
       "icono": "♫",
       "categoria": "Idiomas",
       "estado": "Disponible",
-      "titulo": "Japonés con canciones",
-      "resumen": "Entrena el oído con openings, endings y canciones japonesas.",
-      "listo": "Catálogo completo de 883 fichas, con HTML y PDF, más el índice y el compilado de enlaces. Incluye anime, city pop, J-pop y enka.",
+      "titulo": "Idiomas con canciones",
+      "resumen": "Practica con canciones japonesas, chinas, coreanas e inglesas.",
+      "listo": "Catálogo entregado: 1.050 fichas en HTML y PDF con índice. Incluye 873 en japonés y 177 en mandarín, coreano e inglés.",
       "paso": "Tanda cerrada. Para usar el catálogo, elegir un género o una época y preparar una muestra de clase.",
       "enlace": [
         "Practicar canciones y series",
@@ -36,8 +36,8 @@
       "estado": "Disponible",
       "titulo": "Japonés para turistas",
       "resumen": "Practica situaciones de viaje y reconoce kanji útiles al moverte por Japón.",
-      "listo": "Vocabulario y situaciones de viaje en línea. La auditoría encontró grabaciones para las entradas previstas; las mejoras pendientes son de funcionamiento.",
-      "paso": "Revisar el audio de Emparejar al cambiar de actividad y comprobar que guardar en otra pestaña no reinicie la sesión.",
+      "listo": "Audio de Emparejar y continuidad entre pestañas corregidos. Ya se puede repasar los errores.",
+      "paso": "La versión actual está aprobada. Más adelante: ampliar vocabulario y frases de viaje. La voz de Vocabulario Extra se revisará por separado.",
       "enlace": [
         "Practicar japonés de viaje",
         "https://asallamsensei.com/turista.html"
@@ -96,7 +96,7 @@
       "estado": "Disponible",
       "titulo": "Simulacro JLPT N5, N4 y N3",
       "resumen": "Practica vocabulario, gramática, lectura y escucha con un banco distinto para cada nivel.",
-      "listo": "1.524 preguntas: 402 de N5, 510 de N4 y 612 de N3. Estudio, examen, solo escucha y repaso de errores. Las correcciones conocidas de los enunciados ya están incorporadas.",
+      "listo": "1.524 preguntas: 402 de N5, 510 de N4 y 612 de N3. Estudio, examen, solo escucha y repaso de errores. Las correcciones conocidas de los enunciados ya están incorporadas. La fuente japonesa ya está integrada para que los kanji no dependan de una fuente china del dispositivo.",
       "paso": "Usar el banco para practicar. Como control puntual, escuchar dos grabaciones renovadas de N5; no hace falta rehacer el banco.",
       "enlace": [
         "Abrir el simulacro JLPT",
@@ -460,6 +460,27 @@
       "texto": "Word y PDF con 18 fichas. Kane («dinero») y kin («oro») aparecen por separado.",
       "proyecto": "nhk-leccion-4",
       "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-04",
+      "titulo": "Catálogo de 1.050 fichas entregado",
+      "texto": "Se completó la entrega editorial en HTML y PDF, con índice general.",
+      "proyecto": "canciones",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-04",
+      "titulo": "Turista: audio y progreso corregidos",
+      "texto": "Emparejar respeta la cola de audio y cambiar de pestaña no reinicia el ejercicio. Quedó disponible el repaso de errores.",
+      "proyecto": "turista",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-04",
+      "titulo": "Fuente japonesa en el simulacro JLPT",
+      "texto": "Se verificaron los kanji en el texto, los enunciados y las opciones, sin cambiar las preguntas ni los audios.",
+      "proyecto": "simulacro-jlpt",
+      "tipo": "Publicado"
     }
   ],
   "ideas": [
@@ -599,10 +620,10 @@
       "titulo": "Japonés para turistas",
       "proyecto": "turista",
       "tipo": "Audio y funcionamiento",
-      "estado": "Hallazgos sin cambios",
+      "estado": "Mejoras publicadas el 4 de diciembre",
       "mp3": "324 MP3 distintos descargados y decodificados para las 335 entradas que deben sonar.",
       "voz": "Respaldo ante un fallo; ninguna de esas entradas dependía del sintetizador por falta de MP3. Los 60 kanjis vitales no llevan lectura ni pronunciación.",
-      "pendiente": "Ajustar el audio de Emparejar al cambiar de actividad y comprobar el guardado entre pestañas. La auditoría no corrigió esos comportamientos ni evaluó cada pronunciación.",
+      "pendiente": "Se publicaron los ajustes de audio y continuidad entre pestañas. La revisión original comprobó los archivos, no cada pronunciación.",
       "enlace": [
         "Abrir Turista",
         "https://asallamsensei.com/turista.html"
@@ -689,12 +710,12 @@
   ],
   "retomar": [
     {
-      "id": "turista",
-      "motivo": "Primer arreglo del sitio: audio y continuidad de la sesión."
-    },
-    {
       "id": "cerebros-fritos-studio",
       "motivo": "Probar el prototipo existente con una lista real de clase."
+    },
+    {
+      "id": "turista",
+      "motivo": "Más adelante: ampliar vocabulario y frases. No quedan pendientes los arreglos de audio y continuidad de la sesión."
     }
   ]
 }
