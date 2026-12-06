@@ -21,7 +21,7 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos generales",
     "tema": "Petición: protección urgente",
-    "pregunta": "Una solicitud acredita peligro inminente para la vida de su destinatario. La autoridad competente propone esperar el turno ordinario de respuesta. ¿Qué exige la regla especial?",
+    "pregunta": "Una persona solicita protección y aporta evidencia de una amenaza contra su seguridad personal que pone su vida en peligro inminente. La autoridad competente propone esperar el turno ordinario de respuesta. ¿Qué exige la regla especial?",
     "opciones": {
       "a": "Esperar el vencimiento ordinario para reunir toda la información posible.",
       "b": "Adoptar medidas urgentes para conjurar el peligro y continuar el trámite.",
@@ -29,7 +29,7 @@
       "d": "Enviar un acuse de recibo prioritario y conservar el turno para decidir."
     },
     "respuesta": "b",
-    "explicacion": "El artículo 20 exige medidas inmediatas ante peligro inminente para la vida o integridad, sin abandonar el trámite de la petición. Prioridad no significa conceder toda pretensión; tampoco se satisface con un acuse de recibo.",
+    "explicacion": "El inciso segundo del artículo 20 ordena adoptar de inmediato las medidas urgentes necesarias cuando, por razones de salud o seguridad personal, peligra inminentemente la vida o la integridad del destinatario de la medida solicitada. Esto no reemplaza el trámite de la petición ni obliga a conceder todas sus pretensiones.",
     "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65334",
     "referencia_normativa": "Ley 1755 de 2015, art. 20."
   },
@@ -57,13 +57,13 @@
     "tema": "Alcance de conceptos de consulta",
     "pregunta": "Una autoridad responde una consulta general sobre interpretación normativa. No existe disposición especial que haga obligatorio el concepto. Un equipo pretende tratarlo como una orden ejecutable. ¿Qué debe aclararse?",
     "opciones": {
-      "a": "El concepto modifica la norma si está firmado por la máxima autoridad.",
-      "b": "El concepto equivale a una sentencia para todos los casos semejantes.",
+      "a": "Vincula a las oficinas del organismo por provenir de su máxima autoridad.",
+      "b": "Obliga a quien elevó la consulta hasta que reciba una interpretación distinta.",
       "c": "El concepto orienta, pero por regla general no obliga a su ejecución.",
-      "d": "El concepto crea obligaciones por el solo hecho de haberse solicitado."
+      "d": "Puede ejecutarse frente a terceros si la autoridad lo comunica como su criterio."
     },
     "respuesta": "c",
-    "explicacion": "El artículo 28 distingue la respuesta a una consulta de una decisión obligatoria. Sin norma especial, ese concepto no es de obligatorio cumplimiento o ejecución: no modifica leyes, no es una sentencia ni crea automáticamente obligaciones.",
+    "explicacion": "El artículo 28 distingue la respuesta a una consulta de una decisión obligatoria. Sin norma especial, el concepto no es de obligatorio cumplimiento o ejecución por razón de su autor, destinatario o forma de comunicación.",
     "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65334",
     "referencia_normativa": "Ley 1755 de 2015, art. 28."
   },
@@ -177,12 +177,12 @@
     "pregunta": "Una visita requiere autorización de ingreso y transporte confirmado. La autorización tarda cuatro días hábiles y el transporte puede reservarse en paralelo. ¿Qué diseño evita una dependencia incumplida?",
     "opciones": {
       "a": "Programar la visita tras la autorización y coordinar el transporte en paralelo.",
-      "b": "Programar la visita antes de la autorización para aprovechar la disponibilidad.",
-      "c": "Reservar el transporte después de la visita para confirmar el gasto realmente.",
-      "d": "Usar la reserva del transporte como sustituto de la autorización para ingresar."
+      "b": "Hacer la visita cuando haya vehículo aunque siga en trámite el permiso.",
+      "c": "Esperar el permiso y fijar fecha sin prever el tiempo de reserva.",
+      "d": "Reservar primero y fijar la visita según el trámite que concluya antes."
     },
     "respuesta": "a",
-    "explicacion": "Una dependencia necesaria debe completarse antes de la actividad que condiciona. Las tareas independientes pueden avanzarse en paralelo. Ni la reserva del vehículo autoriza el ingreso ni una fecha ambiciosa elimina la restricción. Es una aplicación de planeación, no un plazo normativo.",
+    "explicacion": "El permiso y el transporte confirmado son requisitos para realizar la visita. Se puede reservar el transporte mientras se tramita la autorización, siempre que la visita quede después de la obtención del permiso y se confirme el vehículo. Esperar para empezar todas las tareas reduce margen; usar el menor plazo ignora una dependencia.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/portal/media/file/modulo_calidad/mapa_proceso/2534_Manual%20de%20Funciones%20V9%20de%202026.pdf",
     "referencia_normativa": "Perfil del cargo: formulación de proyectos y organización del trabajo."
   },
@@ -244,9 +244,9 @@
     "tema": "Desarrollo sostenible: dimensión intergeneracional",
     "pregunta": "Un proyecto ofrece empleo inmediato, pero su evaluación omite el agotamiento irreversible del recurso que sostendría a la población futura. ¿Qué omisión afecta el análisis de desarrollo sostenible?",
     "opciones": {
-      "a": "No tomar la rentabilidad inmediata como criterio suficiente para aprobarlo.",
-      "b": "No tratar los empleos creados como sustituto del recurso que se va agotando.",
-      "c": "No separar los costos ambientales para que no alteren la evaluación económica.",
+      "a": "No cuantificar por separado el empleo y los ingresos que genera la actividad inicial.",
+      "b": "No distinguir el beneficio inmediato de los costos operativos de corto plazo.",
+      "c": "No comparar la rentabilidad del proyecto con la de otras inversiones del municipio.",
       "d": "No integrar el bienestar actual con la disponibilidad para generaciones futuras."
     },
     "respuesta": "d",
@@ -278,10 +278,10 @@
     "tema": "Audiencia ambiental: alcance de la decisión",
     "pregunta": "En una audiencia pública ambiental se exponen estudios contrapuestos. Un asistente propone decidir la licencia mediante votación de los presentes. ¿Cómo debe entenderse la audiencia?",
     "opciones": {
-      "a": "Transfiere la competencia decisoria a la mayoría de asistentes acreditados.",
-      "b": "Sustituye la evaluación técnica cuando participan expertos de ambas partes.",
+      "a": "Permite decidir en la audiencia y formalizar el resultado luego.",
+      "b": "Agota la evaluación de impactos si ya se discutieron en la audiencia.",
       "c": "Aporta intervenciones y pruebas para la decisión motivada de la autoridad.",
-      "d": "Obliga a aprobar el proyecto si la asistencia favorable supera a la contraria."
+      "d": "Vincula a la autoridad si la posición mayoritaria se sustentó a tiempo."
     },
     "respuesta": "c",
     "explicacion": "La audiencia informa la decisión y conserva la competencia de la autoridad. No es una votación que sustituya la evaluación ni una autorización por mayoría. Las intervenciones y pruebas deben considerarse en la motivación.",
@@ -295,10 +295,10 @@
     "tema": "Audiencia ambiental durante la ejecución",
     "pregunta": "Una obra licenciada está en ejecución y presenta violación manifiesta de requisitos exigidos para otorgar la licencia. Se descarta solicitar audiencia pública porque el permiso ya fue expedido. ¿Qué debe precisarse?",
     "opciones": {
-      "a": "La audiencia solo se permite antes de expedir por primera vez la licencia.",
+      "a": "Permite audiencia solo si el titular pide modificar la licencia.",
       "b": "La ley permite audiencia durante la ejecución en la situación descrita.",
-      "c": "La audiencia solo puede solicitarse después del cierre definitivo de la obra.",
-      "d": "La audiencia sustituye por sí misma el acto que imponga una sanción ambiental."
+      "c": "Admite seguimiento, pero difiere la audiencia hasta renovar el permiso.",
+      "d": "Exige formular cargos antes de solicitar la audiencia en ejecución."
     },
     "respuesta": "b",
     "explicacion": "El artículo 72 permite audiencia durante la ejecución ante violación manifiesta de requisitos o normas ambientales. No debe confundirse esa participación con la imposición automática de una sanción ni limitarse a la etapa anterior al permiso.",
@@ -313,9 +313,9 @@
     "pregunta": "Un diagnóstico describe el Sistema Nacional Ambiental como una sola oficina del Ministerio y excluye organizaciones comunitarias e instituciones de investigación. ¿Qué corrección es necesaria?",
     "opciones": {
       "a": "Reconocer un sistema de normas, recursos, actores públicos y actores sociales.",
-      "b": "Reconocer únicamente a las oficinas que tienen competencia para sancionar.",
-      "c": "Incluir solo entidades nacionales que dependen jerárquicamente del Ministerio.",
-      "d": "Incluir empresas privadas solo cuando tengan funciones públicas de policía."
+      "b": "Reconocer entidades públicas y excluir organizaciones comunitarias sin funciones de autoridad.",
+      "c": "Incluir autoridades y universidades públicas, dejando fuera las iniciativas privadas.",
+      "d": "Incluir organizaciones sociales únicamente cuando administren fondos ambientales."
     },
     "respuesta": "a",
     "explicacion": "El SINA articula orientaciones, normas, actividades, recursos e instituciones. Incluye organizaciones comunitarias y entidades de investigación, no únicamente autoridades sancionadoras ni dependencias ministeriales. Integrarlo no confiere a cada actor competencia de policía.",
@@ -329,10 +329,10 @@
     "tema": "Restitución: independencia del retorno",
     "pregunta": "Una beneficiaria no desea retornar físicamente de inmediato a su predio. Un servidor propone negar por ese solo hecho su derecho a restitución. ¿Qué principio debe aplicarse?",
     "opciones": {
-      "a": "El derecho solo se conserva si la beneficiaria se instala antes del fallo.",
+      "a": "Diferir el análisis del derecho hasta verificar el retorno material de la beneficiaria.",
       "b": "El derecho a restitución no depende de hacer efectivo el retorno físico.",
-      "c": "La ausencia de retorno equivale a renuncia automática a la restitución.",
-      "d": "La residencia en otro lugar impone vender el predio para poder reclamar."
+      "c": "Condicionar la restitución a un compromiso de ocupar el predio una vez registrado.",
+      "d": "Tramitar solo compensación por haber optado por no regresar inmediatamente."
     },
     "respuesta": "b",
     "explicacion": "El principio de independencia separa el derecho a restitución del retorno efectivo. No retornar no constituye por sí mismo renuncia ni exige vender. Deben evaluarse los demás requisitos del caso, sin añadir una residencia obligatoria.",
@@ -369,7 +369,7 @@
       "d": "Tener por concedida la restitución sin valorar la prueba del contradictor."
     },
     "respuesta": "c",
-    "explicacion": "El artículo 78 prevé la inversión de la carga cuando se cumplen los presupuestos descritos, con excepción para opositores también desplazados o despojados del mismo predio. No significa sentencia automática ni eliminación de la contradicción.",
+    "explicacion": "El artículo 78 traslada la carga con prueba sumaria de la propiedad, posesión u ocupación y reconocimiento como desplazado en el proceso judicial; a falta de esa vía, basta prueba sumaria del despojo. La excepción comprende a quienes también hayan sido reconocidos como desplazados o despojados del mismo predio. La inversión no da lugar a una sentencia automática.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1448_2011.htm",
     "referencia_normativa": "Ley 1448 de 2011, art. 78."
   },
@@ -388,7 +388,7 @@
     "respuesta": "b",
     "explicacion": "La reforma de 2024 incluye expresamente a víctimas en el exterior independientemente de su estatus migratorio, refugio, asilo o protección internacional. Subsiste la verificación de los hechos y requisitos legales: vivir fuera no reconoce ni excluye automáticamente la condición.",
     "fuente_conceptual": "https://www.unidadvictimas.gov.co/wp-content/uploads/Documentos/ley/Ley_2421_2024.pdf",
-    "referencia_normativa": "Ley 2421 de 2024, art. 3: modificación del art. 3 de la Ley 1448."
+    "referencia_normativa": "Ley 1448 de 2011, arts. 3 y 68A (Ley 2421 de 2024, arts. 3 y 26, respectivamente)."
   },
   {
     "id": 24,
@@ -448,13 +448,13 @@
     "tema": "Investigación · B",
     "pregunta": "Se repiten devoluciones de conceptos por causas desconocidas. Te piden diseñar con el equipo un estudio que sirva para mejorar el proceso. ¿Qué propuesta es más sólida?",
     "opciones": {
-      "a": "Reunir solo los casos exitosos y convertir sus rasgos en la explicación general.",
-      "b": "Aplicar la primera solución sugerida y buscar después datos que la justifiquen.",
-      "c": "Atribuir el problema al área con más devoluciones sin examinar sus tipos de casos.",
+      "a": "Examinar los casos exitosos para explicar las fallas sin revisar devoluciones.",
+      "b": "Aplicar una mejora piloto y usar solo los casos posteriores para estimar el cambio logrado.",
+      "c": "Comparar las áreas por volumen de devoluciones sin diferenciar tipos de casos.",
       "d": "Definir variables, revisar una muestra pertinente y probar mejoras con el equipo."
     },
     "respuesta": "d",
-    "explicacion": "Investigar implica diseñar una indagación conjunta capaz de explicar el problema y orientar mejoras. Seleccionar únicamente éxitos, confirmar una solución elegida o ignorar diferencias de casos introduce sesgos y debilita el diagnóstico.",
+    "explicacion": "El nivel B implica diseñar con otros un estudio que oriente mejoras. Para explicar las devoluciones se necesitan casos pertinentes, variables comparables y una prueba de cambios; omitir los casos devueltos, prescindir de una línea de comparación o usar recuentos brutos no basta.",
     "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf",
     "referencia_normativa": "Diccionario PGN: investigación, nivel B."
   },
@@ -465,10 +465,10 @@
     "tema": "Pensamiento conceptual · A",
     "pregunta": "El equipo recibe muchas alertas con nombres distintos, pero sospechas que responden a tres mecanismos recurrentes. ¿Qué producto facilita una intervención consistente?",
     "opciones": {
-      "a": "Un listado cronológico que preserve todas las alertas sin establecer relaciones.",
+      "a": "Sistematizar la cronología y asignar actuaciones por fecha sin relacionar los mecanismos.",
       "b": "Una tipología explicada con criterios, límites y rutas de actuación para cada grupo.",
-      "c": "Una categoría única para aplicar la misma medida a todas las alertas recibidas.",
-      "d": "Un glosario de términos que deje a cada analista decidir cómo clasificar los casos."
+      "c": "Construir una tipología y usar para todas las categorías el mismo criterio de intervención.",
+      "d": "Crear un glosario común y dejar a cada analista definir los límites de sus categorías."
     },
     "respuesta": "b",
     "explicacion": "El pensamiento conceptual A transforma información compleja en un esquema explicativo útil y directrices claras. La tipología debe tener sustento y límites, no forzar casos distintos en una sola categoría. Un listado o glosario por sí solo no organiza la intervención.",
@@ -482,10 +482,10 @@
     "tema": "Orientación a resultados · A",
     "pregunta": "Un plan logró todas sus reuniones, pero las verificaciones muestran que no redujo el problema buscado. ¿Qué decisión expresa mejor orientación a resultados?",
     "opciones": {
-      "a": "Declarar cumplido el resultado porque se ejecutaron todas las reuniones previstas.",
+      "a": "Mantener las reuniones y reforzar su registro para verificar el cumplimiento del plan original.",
       "b": "Revisar causas y ajustar las acciones con metas de efecto y seguimiento verificable.",
-      "c": "Aumentar el número de reuniones sin analizar por qué las anteriores no funcionaron.",
-      "d": "Redefinir el objetivo como reuniones realizadas para que coincida con lo alcanzado."
+      "c": "Aumentar las reuniones y medir asistencia sin identificar qué explica la falta de efecto.",
+      "d": "Ajustar el procedimiento de las reuniones y evaluar su calidad como único indicador de éxito."
     },
     "respuesta": "b",
     "explicacion": "La orientación a resultados exige lograr cambios, no confundir actividades con efectos. Revisar causas y ajustar acciones permite responder al desempeño observado. Cambiar retrospectivamente el objetivo o multiplicar actividades sin diagnóstico no demuestra logro.",

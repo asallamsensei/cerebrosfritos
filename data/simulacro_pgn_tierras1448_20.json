@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Restablecimiento de la propiedad",
+    "pregunta": "La sentencia reconoce a una víctima como propietaria de una parcela. La familia ya recibió las llaves y firmó el acta de entrega. En el seguimiento aún figura otro titular en el folio. ¿Qué falta para restablecer el derecho de propiedad?",
+    "opciones": {
+      "a": "Protocolizar el acta de entrega ante notaría y anexarla al expediente.",
+      "b": "Actualizar el nombre del contribuyente en el sistema del impuesto predial.",
+      "c": "Inscribir la medida de restitución en el folio de matrícula inmobiliaria.",
+      "d": "Actualizar la descripción de la parcela en el inventario catastral."
+    },
+    "respuesta": "c",
+    "explicacion": "La entrega material no sustituye el restablecimiento jurídico de la propiedad: el artículo 72 exige que la medida se registre en el folio del inmueble. Ni el catastro ni un acta de entrega cumplen esa función.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 72."
+  },
+  {
+    "id": 2,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Restitución por equivalente",
+    "pregunta": "El terreno original quedó físicamente inutilizable. El equipo identificó en otro lugar un terreno con condiciones semejantes, que aún no ha discutido con la familia. ¿Cuál es el paso que corresponde antes de optar por dinero?",
+    "opciones": {
+      "a": "Consultar a la familia y ofrecer la alternativa de restitución por equivalente.",
+      "b": "Disponerse a pagar la compensación y reservar el terreno para otra familia.",
+      "c": "Adjudicar la alternativa disponible y consultar a la familia después del traslado.",
+      "d": "Diferir la decisión hasta que pueda entregarse de nuevo el predio original."
+    },
+    "respuesta": "a",
+    "explicacion": "Si no se puede restituir el inmueble, se examina primero la restitución equivalente y se consulta a la persona afectada. El pago es subsidiario: procede cuando no es posible ninguna forma de restitución.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 72."
+  },
+  {
+    "id": 3,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Adjudicación de un baldío explotado",
+    "pregunta": "Una agricultora explotaba un baldío adjudicable cuando debió salir por amenazas. El expediente acredita que durante el abandono se cumplieron las condiciones de adjudicación aplicables al caso. ¿Qué medida responde a su situación?",
+    "opciones": {
+      "a": "Restablecer una propiedad preexistente mediante rectificación de un folio a su nombre.",
+      "b": "Declarar la adquisición por prescripción como si se tratara de propiedad privada.",
+      "c": "Reconocer únicamente el uso anterior y reemplazar la adjudicación por un permiso.",
+      "d": "Adjudicar el derecho de propiedad sobre el baldío a favor de la agricultora."
+    },
+    "respuesta": "d",
+    "explicacion": "Cuando se cumplen las condiciones del artículo 72, corresponde adjudicar el dominio del baldío a quien lo explotaba. No se trata de devolver una propiedad ya inscrita a su nombre ni de adquirir el baldío por prescripción.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 72."
+  },
+  {
+    "id": 4,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Abandono forzado sin transferencia",
+    "pregunta": "Una familia salió de su finca por amenazas ligadas al conflicto. Durante años no pudo cultivarla ni administrarla, y perdió todo contacto directo con ella. El folio no cambió y no se acreditó que alguien la hubiera privado arbitrariamente de su derecho. ¿Qué figura describen los hechos acreditados?",
+    "opciones": {
+      "a": "Despojo por acto administrativo, aunque nadie haya expedido una decisión sobre la finca.",
+      "b": "Abandono forzado, por la salida impuesta y la imposibilidad de administrar el predio.",
+      "c": "Despojo por negocio jurídico, pues no cultivar equivale a transferir la posesión.",
+      "d": "Salida voluntaria, porque el folio siguió a nombre de la familia."
+    },
+    "respuesta": "b",
+    "explicacion": "El traslado forzado impidió a la familia administrar y explotar el predio y mantener contacto directo con él. Ello configura abandono forzado sin que se requiera una transferencia del dominio ni acreditar una privación arbitraria por otra persona.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 74."
+  },
+  {
+    "id": 5,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Despojo a través de una escritura",
+    "pregunta": "Un comerciante se aprovechó de la violencia en la vereda para coaccionar a una propietaria a firmar la venta. La escritura se registró. ¿Qué lectura debe incorporarse al análisis de restitución?",
+    "opciones": {
+      "a": "La escritura convierte la salida en abandono incluso si produjo una privación arbitraria.",
+      "b": "El registro excluye examinar el despojo hasta que exista un fallo penal condenatorio.",
+      "c": "La compraventa puede ser el medio del despojo pese a haberse formalizado e inscrito.",
+      "d": "El despojo solo puede examinarse si el comprador entró materialmente a la finca."
+    },
+    "respuesta": "c",
+    "explicacion": "El despojo puede materializarse mediante un negocio jurídico que aprovecha la violencia para privar arbitrariamente de la tierra. La formalización registral de la venta no descarta ese análisis.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 74."
+  },
+  {
+    "id": 6,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Prescripción a favor del poseedor",
+    "pregunta": "Un poseedor salió del predio por desplazamiento forzado dentro del período de la ley. En la restitución se verifica que, aplicando la regla especial, ya completó el plazo legal de posesión. ¿Qué recomendación resulta adecuada?",
+    "opciones": {
+      "a": "Reiniciar el cómputo desde la fecha de regreso y reservar la pertenencia para más adelante.",
+      "b": "Mantener el cómputo y considerar la pertenencia en el mismo proceso.",
+      "c": "Reconocer la propiedad automáticamente con la constancia de que hubo desplazamiento.",
+      "d": "Sumar el tiempo de ocupación de terceros para cumplir el plazo de su propia posesión."
+    },
+    "respuesta": "b",
+    "explicacion": "El desplazamiento forzado en el período legal no interrumpe el término de prescripción en perjuicio del poseedor. Si se completó el plazo, puede plantearse la declaración de pertenencia en el mismo proceso; no opera automáticamente.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 74."
+  },
+  {
+    "id": 7,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Independencia de la responsabilidad penal",
+    "pregunta": "Una familia aporta pruebas de que un tercero la privó de su predio aprovechando la violencia. La investigación penal no ha identificado al autor de las amenazas. ¿Qué enfoque debe seguir quien prepara el concepto de restitución?",
+    "opciones": {
+      "a": "Valorar los elementos del despojo sin condicionar el análisis a una condena penal.",
+      "b": "Aplazar el análisis del despojo hasta que se identifique y condene al autor.",
+      "c": "Examinar la privación solamente como abandono mientras no se formule acusación.",
+      "d": "Sustituir el examen de la privación por la decisión que adopte la autoridad disciplinaria."
+    },
+    "respuesta": "a",
+    "explicacion": "La calificación del despojo es independiente de la responsabilidad penal, civil, administrativa o disciplinaria de quienes participaron en los hechos. Deben valorarse la privación y su conexión con la violencia.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 74."
+  },
+  {
+    "id": 8,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Titularidad del poseedor sin escritura",
+    "pregunta": "Lucía ejercía posesión sobre un predio privado cuando fue desplazada por hechos vinculados al conflicto en 2006. No tenía escritura inscrita. ¿Qué debe decir el informe sobre su posibilidad de pedir restitución?",
+    "opciones": {
+      "a": "Puede pedirla solo si obtiene previamente el reconocimiento notarial de un título.",
+      "b": "Puede acudir por esta vía si demuestra que el terreno privado era en realidad baldío.",
+      "c": "Debe limitarse a reclamar perjuicios porque la titularidad exige matrícula a su nombre.",
+      "d": "Puede solicitarla si acredita la posesión y los demás presupuestos del régimen."
+    },
+    "respuesta": "d",
+    "explicacion": "El artículo 75 incluye a propietarios, poseedores y explotadores de baldíos cuya propiedad se pretende adquirir por adjudicación. Para el poseedor de un predio privado, la falta de escritura no es por sí sola excluyente.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 75."
+  },
+  {
+    "id": 9,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Fecha especial para restitución",
+    "pregunta": "Un propietario acredita que el único despojo de la finca ocurrió el 27 de diciembre de 1990. No alega abandono ni un hecho de despojo distinto dentro del período legal. ¿Cómo se analiza ese requisito temporal para la acción especial?",
+    "opciones": {
+      "a": "El hecho queda fuera del período, que para restitución empieza el 1 de enero de 1991.",
+      "b": "El hecho entra si la solicitud se presenta antes de que termine la vigencia de la ley.",
+      "c": "El hecho entra porque la fecha general de 1985 también gobierna este requisito.",
+      "d": "El hecho entra desde que se registra formalmente la declaración de la persona afectada."
+    },
+    "respuesta": "a",
+    "explicacion": "Para esta acción sobre tierras rige el artículo 75, que comienza el 1 de enero de 1991. La fecha general del régimen de víctimas y la fecha de presentación no sustituyen el momento del despojo alegado.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 75."
+  },
+  {
+    "id": 10,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Radicación, registro y acción judicial",
+    "pregunta": "Una propietaria tiene constancia en el Registro Único de Víctimas y copia de la solicitud que radicó ante la Unidad de Restitución. No hay aún decisión que inscriba el predio en el registro de tierras. Según la regla general, ¿qué hito falta para iniciar la acción especial?",
+    "opciones": {
+      "a": "Obtener una declaración adicional ante el Ministerio Público sobre el mismo desplazamiento.",
+      "b": "Actualizar el certificado de matrícula para que conste el vínculo previo con la finca.",
+      "c": "Contar con la inscripción del predio en el registro de tierras despojadas y abandonadas.",
+      "d": "Esperar a que el juez ordinario reconozca la calidad de víctima en otro proceso."
+    },
+    "respuesta": "c",
+    "explicacion": "El artículo 76 mantiene la inscripción del predio en el registro de tierras como requisito de procedibilidad. No se confunde con el Registro Único de Víctimas ni con el comprobante de haber radicado la solicitud.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 76. Texto modificado por la Ley 2421 de 2024, art. 29."
+  },
+  {
+    "id": 11,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Identificación predial sin ingreso seguro",
+    "pregunta": "Por razones de seguridad un equipo no puede ingresar al predio para hacer georreferenciación en campo. La Unidad considera métodos complementarios que permitan identificarlo con precisión. ¿Qué respuesta es compatible con la reforma de 2024?",
+    "opciones": {
+      "a": "Mantener el trámite suspendido hasta que el equipo pueda practicar la medición en el predio.",
+      "b": "Inscribir directamente con solo el nombre de la vereda, sin estudio de identificación.",
+      "c": "Encargar al juez la delimitación del terreno para sustituir el estudio administrativo.",
+      "d": "Evaluar métodos alternativos que habiliten excepcionalmente el inicio del estudio administrativo."
+    },
+    "respuesta": "d",
+    "explicacion": "La reforma prevé métodos distintos de la georreferenciación donde la seguridad impide el ingreso, para que excepcionalmente pueda adelantarse la microfocalización e iniciarse la actuación administrativa. Identificar el predio sigue siendo necesario; la inclusión no es automática.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 76, parágrafo 3. Texto modificado por la Ley 2421 de 2024, art. 29."
+  },
+  {
+    "id": 12,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Comunicación al ocupante en la fase administrativa",
+    "pregunta": "Al estudiar la solicitud de inscripción de una finca, la Unidad confirma que otra persona la ocupa actualmente. Ese ocupante dice tener documentos sobre su llegada al predio. ¿Cuál es el paso que corresponde en esta fase?",
+    "opciones": {
+      "a": "Diferir toda comunicación hasta que un magistrado asuma el proceso judicial.",
+      "b": "Comunicar el trámite al ocupante para que pueda aportar los documentos pertinentes.",
+      "c": "Solicitar al ocupante que primero obtenga personería judicial de opositor.",
+      "d": "Incorporar su nombre al expediente y admitir sus documentos solo tras resolver la inscripción."
+    },
+    "respuesta": "b",
+    "explicacion": "La Unidad debe comunicar el trámite al propietario, poseedor u ocupante presente en el predio para que pueda aportar documentos sobre su vínculo con el inmueble y su buena fe. La comunicación administrativa no equivale al reconocimiento judicial de un opositor.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 76. Texto modificado por la Ley 2421 de 2024, art. 29."
+  },
+  {
+    "id": 13,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Varios abandonos sobre el mismo predio",
+    "pregunta": "La Unidad acredita que dos familias sufrieron abandonos en momentos distintos respecto del mismo predio. Un equipo sugiere limitar el registro a la primera familia para evitar expedientes paralelos. ¿Qué tratamiento dispone la ley?",
+    "opciones": {
+      "a": "Inscribir una sola familia y remitir a la otra al programa de compensación administrativa.",
+      "b": "Inscribir a cada afectado y tramitar las pretensiones en un solo proceso.",
+      "c": "Hacer una inscripción conjunta y abrir un proceso judicial distinto para cada familia.",
+      "d": "Inscribir individualmente y promover procesos separados según la fecha de cada abandono."
+    },
+    "respuesta": "b",
+    "explicacion": "La ley combina individualización registral y tramitación conjunta: los afectados se inscriben individualmente y sus solicitudes de restitución o compensación relativas al mismo predio se ventilan en un mismo proceso.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 76. Texto modificado por la Ley 2421 de 2024, art. 29."
+  },
+  {
+    "id": 14,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Opositor reconocido antes de sentencia",
+    "pregunta": "El juez civil especializado ya practicó pruebas. En el expediente reconoció personería a un opositor. El proyecto que recibe la delegada propone que el juez dicte sentencia y remita el asunto en apelación. ¿Cuál es la ruta correcta?",
+    "opciones": {
+      "a": "El juez dicta el primer fallo y la sala especializada lo revisa si se presenta apelación.",
+      "b": "El juez concluye con sentencia y el tribunal conoce siempre en grado de consulta.",
+      "c": "La Unidad reasume el expediente para decidir sobre las pruebas de la oposición.",
+      "d": "El juez tramita hasta antes del fallo y remite al tribunal especializado para sentencia."
+    },
+    "respuesta": "d",
+    "explicacion": "Con oposición reconocida, el juez especializado conduce el trámite hasta antes de la sentencia. Falla en única instancia la Sala Civil especializada del Tribunal Superior; no se le remite como apelación.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 79."
+  },
+  {
+    "id": 15,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Sin opositores reconocidos",
+    "pregunta": "Se presentó un escrito de inconformidad, pero el juez no reconoció personería a ningún opositor. La etapa probatoria terminó. ¿Quién debe fallar en única instancia en ese escenario?",
+    "opciones": {
+      "a": "El magistrado especializado, porque basta que se radique un escrito de inconformidad.",
+      "b": "El juez civil municipal, porque no se configuró formalmente una oposición.",
+      "c": "El juez civil del circuito especializado en restitución, sin remisión por oposición.",
+      "d": "El tribunal ordinario de segunda instancia, porque terminó la etapa probatoria."
+    },
+    "respuesta": "c",
+    "explicacion": "La regla de competencia depende de que exista un opositor reconocido, no de la mera radicación de un escrito. Si no se reconoce ninguno, el juez civil del circuito especializado conoce y falla en única instancia.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 79."
+  },
+  {
+    "id": 16,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Consulta de fallo desfavorable",
+    "pregunta": "El juez civil del circuito especializado niega la restitución en un caso sin opositores reconocidos. La familia no interpone ningún recurso. ¿Qué trámite corresponde frente a ese fallo?",
+    "opciones": {
+      "a": "Remitir el fallo en consulta ante la sala especializada del tribunal.",
+      "b": "Archivar definitivamente el expediente por no haberse presentado apelación.",
+      "c": "Someter la negativa a revisión administrativa ante la Unidad de Restitución.",
+      "d": "Enviar el caso a otro juez del circuito para que dicte sentencia sustitutiva."
+    },
+    "respuesta": "a",
+    "explicacion": "La ley ordena la consulta de la sentencia que no decreta la restitución a favor del despojado. Esa revisión por el tribunal procede por mandato legal, no porque la familia apele.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 79."
+  },
+  {
+    "id": 17,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Recepción donde no hay juez especializado",
+    "pregunta": "Una familia presenta su demanda ante un juez civil municipal de un lugar que no tiene juez civil del circuito especializado en restitución. El predio está inscrito en el registro de tierras. ¿Qué debe hacer el despacho receptor?",
+    "opciones": {
+      "a": "Rechazarla para que la familia la radique físicamente en la sede especializada.",
+      "b": "Asumir el caso hasta sentencia por ser el único juzgado del municipio.",
+      "c": "Decidir de manera preliminar quién puede oponerse antes de enviarla al tribunal.",
+      "d": "Recibir la demanda y remitirla al funcionario competente dentro de los dos días siguientes."
+    },
+    "respuesta": "d",
+    "explicacion": "La falta de juez especializado en el lugar no obliga a la familia a desplazarse para presentar la demanda. El juez receptor no adquiere competencia para fallar: debe remitirla al funcionario competente en el plazo previsto.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 79, parágrafo 2."
+  },
+  {
+    "id": 18,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Convivencia cuando ocurrieron las amenazas",
+    "pregunta": "Marta convivía con la propietaria de la finca como compañera permanente cuando ocurrieron las amenazas que llevaron al abandono. Años después se separaron. Marta no figura en la matrícula. ¿Qué se examina para establecer su legitimación por ese vínculo?",
+    "opciones": {
+      "a": "Si continuaba la convivencia al momento de radicar la demanda de restitución.",
+      "b": "Si convivían cuando ocurrieron los hechos o amenazas que motivaron el abandono.",
+      "c": "Si puede aportar escritura pública inscrita a nombre de las dos compañeras.",
+      "d": "Si ambas convivían todavía en la fecha en que se inscribió el predio en el registro."
+    },
+    "respuesta": "b",
+    "explicacion": "La legitimación de la compañera permanente se refiere a la convivencia cuando ocurrieron los hechos o las amenazas que llevaron al abandono. No depende de que ambas fueran cotitulares ni de que la relación continuara al solicitar la restitución.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 81."
+  },
+  {
+    "id": 19,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Llamado a suceder a una persona desaparecida",
+    "pregunta": "Una poseedora desapareció después del despojo y su hijo adulto acredita que está llamado a sucederla conforme al Código Civil. El hijo no convivía con ella ni dependía económicamente de ella. La oficina duda porque no hay certificado de defunción. ¿Qué orientación es correcta?",
+    "opciones": {
+      "a": "El llamado a suceder puede iniciar la acción en caso de desaparición.",
+      "b": "La desaparición impide la acción hasta que se aporte un certificado de defunción.",
+      "c": "La acción corresponde exclusivamente a quien convivía como pareja con la víctima.",
+      "d": "Su hijo solo puede actuar si ya estaba inscrito como propietario al tiempo del despojo."
+    },
+    "respuesta": "a",
+    "explicacion": "Ante fallecimiento o desaparición, pueden iniciar la acción quienes estén llamados a suceder según el Código Civil. En supuestos especiales, como la minoría de edad o la convivencia con dependencia económica, actúa la Unidad. Esos supuestos no están presentes en el caso.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 81."
+  },
+  {
+    "id": 20,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Actuación a favor de un sucesor menor",
+    "pregunta": "El único llamado a suceder a una persona fallecida tras el despojo es su hija de doce años. El caso está listo para llevarse ante el juez. ¿Qué actuación prevé específicamente la Ley 1448 para este supuesto?",
+    "opciones": {
+      "a": "Exigir autorización judicial para que la niña presente sola la demanda.",
+      "b": "Encargar al juez receptor de presentar la pretensión por la niña.",
+      "c": "Hacer que la Unidad de Restitución actúe en nombre de la hija y a su favor.",
+      "d": "Encargar a la Unidad para las Víctimas la representación en restitución."
+    },
+    "respuesta": "c",
+    "explicacion": "Cuando el llamado a suceder es menor de edad, la Ley 1448 encomienda la actuación en su nombre y a su favor a la Unidad de Restitución de Tierras. No es necesario que espere hasta cumplir dieciocho años.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/ley_1448_2011.htm",
+    "referencia_normativa": "Ley 1448 de 2011, art. 81."
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Carbón: límite incluido",
+    "pregunta": "Dos informes describen una explotación nueva de carbón. Uno da la extracción anual de carbón: 800.000 t/año. El otro da la cantidad de estéril removido. ¿Qué decisión corresponde para la licencia?",
+    "opciones": {
+      "a": "La CAR decide: solo pasa a la ANLA cuando supera el umbral.",
+      "b": "La CAR decide hasta que se demuestre que el estéril supera el carbón.",
+      "c": "La ANLA decide: la explotación de carbón alcanza el umbral nacional.",
+      "d": "La ANLA decide únicamente si se suma el estéril al volumen explotado."
+    },
+    "respuesta": "c",
+    "explicacion": "El umbral nacional para explotación proyectada de carbón es de 800.000 t/año o más. No se calcula con la remoción total de útil y estéril reservada a otra categoría.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 2.a"
+  },
+  {
+    "id": 2,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Carbón: producción por debajo del umbral",
+    "pregunta": "Una mina nueva de carbón proyecta extraer 790.000 toneladas anuales de mineral después de una fase inicial de 650.000. En la etapa mayor removerá además 1.200.000 toneladas de estéril. Está en una sola jurisdicción regional y no hay otro supuesto especial. ¿Qué combinación de autoridad y criterio debe quedar en el informe?",
+    "opciones": {
+      "a": "La ANLA, porque el estéril supera por sí solo las 800.000 toneladas anuales.",
+      "b": "La autoridad regional, porque la extracción proyectada no alcanza el umbral.",
+      "c": "La ANLA, porque corresponde sumar carbón y estéril en todas las explotaciones.",
+      "d": "La autoridad regional, porque solo procede evaluar la fase inicial de extracción."
+    },
+    "respuesta": "b",
+    "explicacion": "En carbón se compara la explotación del mineral con 800.000 t/año, no la suma de mineral y estéril. Con 790.000 t/año se mantiene la competencia regional.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.3, num. 1.a"
+  },
+  {
+    "id": 3,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Arcilla: unidades correctas",
+    "pregunta": "Un informe presenta una futura explotación de arcilla con producción de 600.000 toneladas al año. Un compañero quiere usar el umbral en metros cúbicos de otros materiales de construcción. ¿Qué conclusión procede?",
+    "opciones": {
+      "a": "La ANLA decide al alcanzarse el umbral anual en toneladas para arcillas.",
+      "b": "La CAR decide porque se exige exceder las 600.000 toneladas anuales.",
+      "c": "Falta convertir a volumen anual y contrastarlo con el límite para otros materiales.",
+      "d": "El criterio aplicable es la suma de la arcilla y los estériles retirados por año."
+    },
+    "respuesta": "a",
+    "explicacion": "La regla específica para arcillas usa toneladas producidas al año y asigna competencia a la ANLA a partir de 600.000, inclusive.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 2.b"
+  },
+  {
+    "id": 4,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Materiales de construcción no arcillosos",
+    "pregunta": "Una cantera de un material de construcción distinto de la arcilla proyecta 249.000 m³/año de mineral. Un informe incluye además 90.000 m³/año de material de descarte. ¿Qué criterio define la competencia?",
+    "opciones": {
+      "a": "La ANLA decide: siempre deben sumarse el producto minero y el descarte.",
+      "b": "La ANLA decide: las canteras aplican el umbral de remoción de los metales.",
+      "c": "Hace falta convertir la producción a toneladas y aplicar el umbral de arcilla.",
+      "d": "La CAR decide: solo la producción de mineral se contrasta con 250.000 m³/año."
+    },
+    "respuesta": "d",
+    "explicacion": "Para otros materiales de construcción se compara la producción proyectada de mineral, no el total removido, con 250.000 m³/año. Debajo de ese valor decide la autoridad regional.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.3, num. 1.b"
+  },
+  {
+    "id": 5,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Mineral industrial no metálico",
+    "pregunta": "En un proyecto que la documentación clasifica como explotación de mineral industrial no metálico distinto de la arcilla, la producción es de 250.000 m³/año exactos. ¿A qué autoridad corresponde la licencia?",
+    "opciones": {
+      "a": "A la ANLA, porque el umbral de producción de esta categoría es inclusivo.",
+      "b": "A la CAR, porque la cifra equivale al umbral pero no lo supera.",
+      "c": "A la ANLA, solo si el volumen equivale a 600.000 toneladas de mineral.",
+      "d": "A la autoridad minera, porque el proyecto extrae un mineral industrial."
+    },
+    "respuesta": "a",
+    "explicacion": "El umbral nacional en esta categoría es mayor o igual a 250.000 m³ de producción anual de mineral. Las 600.000 t/año son la referencia específica de arcillas.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 2.b"
+  },
+  {
+    "id": 6,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Metales: sumar útil y estéril",
+    "pregunta": "Un proyecto de explotación de cobre proyecta remover 650.000 t/año útiles y 1.350.000 t/año de estéril. ¿Qué recomendación debe registrar un informe de competencia?",
+    "opciones": {
+      "a": "Remitir a la CAR, porque el cobre útil no llega por sí solo al umbral.",
+      "b": "Remitir a la ANLA: la masa total de material removido es de 2.000.000 t/año.",
+      "c": "Remitir a la CAR, porque el estéril tampoco alcanza por sí solo el umbral.",
+      "d": "Remitir a la ANLA solo si la comercialización supera dos millones de toneladas."
+    },
+    "respuesta": "b",
+    "explicacion": "En minerales metálicos se suma material útil y estéril. El total es exactamente 2.000.000 t/año y el límite de competencia de la ANLA incluye la igualdad.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 2.c"
+  },
+  {
+    "id": 7,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Piedras preciosas: remoción total",
+    "pregunta": "Un proyecto de esmeraldas estima remover 1.400.000 t/año de material útil y estéril, sumados. No hay otro supuesto especial y la explotación se ubica en una jurisdicción regional. ¿Cuál conclusión es correcta?",
+    "opciones": {
+      "a": "Decide la ANLA, pues el millón de toneladas es el límite de todas las categorías.",
+      "b": "Decide la ANLA, pues la clasificación como piedra preciosa excluye el tramo regional.",
+      "c": "Decide la autoridad minera, pues el volumen total afecta solo el expediente del título.",
+      "d": "Decide la autoridad regional, pues la remoción anual total es inferior a dos millones."
+    },
+    "respuesta": "d",
+    "explicacion": "Las piedras preciosas se estudian junto con los minerales metálicos y las piedras semipreciosas, con umbral nacional de remoción total de 2.000.000 t/año.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.3, num. 1.c"
+  },
+  {
+    "id": 8,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Minería: categoría residual",
+    "pregunta": "La autoridad ya clasificó una explotación en el literal «otros minerales y materiales» y la proyección de explotación de mineral es de 1.000.000 t/año exactas. ¿Qué regla aplica?",
+    "opciones": {
+      "a": "La CAR conserva el caso hasta que se exceda un millón de toneladas anuales.",
+      "b": "La CAR conserva el caso hasta dos millones de toneladas, como en metales.",
+      "c": "La ANLA asume: el umbral incluye un millón de toneladas anuales.",
+      "d": "La ANLA asume solo al convertir el mineral a 250.000 m³ anuales."
+    },
+    "respuesta": "c",
+    "explicacion": "El literal d asigna a la ANLA la explotación proyectada de un millón de toneladas anuales o más para la categoría residual.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 2.d"
+  },
+  {
+    "id": 9,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Energía térmica: límite inferior regional",
+    "pregunta": "Una central térmica a gas natural de 10 MW instalados se construirá dentro de una sola jurisdicción; no incluye un proyecto aparte de transporte ni de explotación de hidrocarburos. ¿Quién decide la licencia de la central?",
+    "opciones": {
+      "a": "La autoridad regional: diez megavatios están incluidos en el tramo regional térmico.",
+      "b": "La ANLA: la central usa gas natural aunque no explote ni transporte hidrocarburos.",
+      "c": "La autoridad regional a partir de once megavatios; a diez no se activa el supuesto.",
+      "d": "La autoridad energética: toda central por debajo de cien megavatios sale del licenciamiento."
+    },
+    "respuesta": "a",
+    "explicacion": "Para centrales distintas de las hidroeléctricas, el tramo regional ordinario incluye 10 MW y excluye 100 MW. Que la fuente de combustible sea gas no convierte a la central en explotación de hidrocarburos.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.3, num. 4.a"
+  },
+  {
+    "id": 10,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Energía térmica: capacidad instalada",
+    "pregunta": "Una central térmica tiene 100 MW instalados, aunque su primera etapa comercial entregará 92 MW por limitaciones de despacho. ¿Quién decide la licencia de la central proyectada?",
+    "opciones": {
+      "a": "La autoridad regional, porque el despacho inicial proyecta menos de cien megavatios.",
+      "b": "La autoridad regional, porque cien megavatios no superan el límite de la ANLA.",
+      "c": "La ANLA solo si el despacho promedio llega a cien megavatios medidos.",
+      "d": "La ANLA decide, pues el límite de cien megavatios se mide por capacidad instalada."
+    },
+    "respuesta": "d",
+    "explicacion": "Se utiliza la capacidad instalada y no el despacho de la primera etapa. La competencia nacional para centrales generadoras de energía eléctrica comprende 100 MW o más.",
+    "fuente_conceptual": "https://www.minenergia.gov.co/documents/14842/Decreto1186_de_2025.pdf",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 4.1, modificado por Decreto 1186 de 2025, art. 2"
+  },
+  {
+    "id": 11,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Hidroeléctrica conectada: regla diferente",
+    "pregunta": "Una central hidroeléctrica de 8 MW operará conectada al sistema interconectado. No hay presa ni obra adicional que active otro supuesto. ¿Cuál conclusión corresponde?",
+    "opciones": {
+      "a": "Ninguna autoridad licencia porque el piso de diez megavatios aplica a todas las centrales.",
+      "b": "La ANLA conoce porque la conexión al sistema interconectado nacional define la competencia.",
+      "c": "La autoridad regional conoce porque es hidroeléctrica menor de 100 MW y no opera en ZNI.",
+      "d": "Ninguna autoridad licencia porque toda hidroeléctrica hasta diez megavatios está exceptuada."
+    },
+    "respuesta": "c",
+    "explicacion": "El literal c no fija el piso de 10 MW del literal a. Su excepción exige que la pequeña central de hasta 10 MW esté destinada a una Zona No Interconectada (ZNI).",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.3, num. 4.c"
+  },
+  {
+    "id": 12,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Pequeña hidroeléctrica en ZNI",
+    "pregunta": "Se planea una pequeña hidroeléctrica de 10 MW destinada exclusivamente a una Zona No Interconectada. Se ha descartado cualquier otro supuesto licenciante. ¿Qué se afirma con precisión sobre la central?",
+    "opciones": {
+      "a": "La autoridad regional licencia porque la excepción cubre solo potencias inferiores a diez megavatios.",
+      "b": "Está exceptuada del supuesto regional de licencia para hidroeléctricas de ese literal.",
+      "c": "La ANLA licencia porque todo proyecto eléctrico fuera del sistema es de su competencia.",
+      "d": "El supuesto regional se activa por el mismo piso de las centrales no hidroeléctricas."
+    },
+    "respuesta": "b",
+    "explicacion": "La excepción del literal c comprende pequeñas hidroeléctricas destinadas a ZNI con capacidad igual o inferior a 10 MW. No equivale a dispensar otros permisos ambientales que sean aplicables.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.3, num. 4.c"
+  },
+  {
+    "id": 13,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Red nacional: exactamente 220 kV",
+    "pregunta": "El expediente describe una línea nueva del Sistema de Transmisión Nacional y sus subestaciones proyectadas para operar a 220 kV. No es un activo incluido en un trámite optimizado de generación. ¿Quién decide?",
+    "opciones": {
+      "a": "La ANLA, porque la línea del STN alcanza el mínimo de tensión nacional.",
+      "b": "La autoridad regional, porque la ANLA solo conoce por encima de ese mínimo.",
+      "c": "La autoridad regional, porque la tensión se mide sin considerar las subestaciones.",
+      "d": "La ANLA solo si la red interconecta más de una jurisdicción ambiental."
+    },
+    "respuesta": "a",
+    "explicacion": "La regla ordinaria asigna a la ANLA el tendido del STN a partir de 220 kV, incluidos sus conjuntos de líneas y subestaciones. kV mide tensión, no potencia instalada.",
+    "fuente_conceptual": "https://www.minenergia.gov.co/documents/14842/Decreto1186_de_2025.pdf",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 4.3, modificado por Decreto 1186 de 2025, art. 2"
+  },
+  {
+    "id": 14,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Red regional: tramo de tensión",
+    "pregunta": "Una línea independiente del Sistema de Transmisión Regional, con módulos de conexión, operará a 115 kV dentro de una única jurisdicción. ¿Quién conoce la licencia?",
+    "opciones": {
+      "a": "La ANLA, porque el piso nacional de transmisión comienza en cincuenta kilovoltios.",
+      "b": "La ANLA, porque la sola inclusión de módulos de conexión nacionaliza el trámite.",
+      "c": "La autoridad regional, porque una línea de 115 kV cae en el tramo previsto para el STR.",
+      "d": "La autoridad regional solo si no se construye infraestructura de conexión o subestación."
+    },
+    "respuesta": "c",
+    "explicacion": "La regla regional abarca las líneas del STR entre 50 kV y menos de 220 kV con sus módulos o subestaciones. Una línea a 115 kV cae dentro del intervalo.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.3, num. 4.b"
+  },
+  {
+    "id": 15,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Fuentes alternativas: umbral ordinario vigente",
+    "pregunta": "Se radica una solicitud nueva, no sujeta a transición, para generación con fuente alternativa virtualmente contaminante de 50 MW instalados. Se usa el trámite ordinario. ¿Quién tiene competencia?",
+    "opciones": {
+      "a": "La CAR, porque se aplica a toda fuente alternativa el umbral general de cien megavatios.",
+      "b": "La ANLA, porque el umbral ordinario vigente incluye los cincuenta megavatios instalados.",
+      "c": "La CAR, porque el tramo nacional comienza después de cincuenta megavatios exactos.",
+      "d": "La ANLA únicamente si el interesado elige un procedimiento optimizado para renovables."
+    },
+    "respuesta": "b",
+    "explicacion": "La modificación introducida en 2024 y conservada en la redacción de 2025 sitúa en la ANLA el trámite ordinario de esta categoría desde 50 MW instalados, inclusive.",
+    "fuente_conceptual": "https://www.minenergia.gov.co/documents/14842/Decreto1186_de_2025.pdf",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 4.2, modificado por Decreto 1186 de 2025, art. 2"
+  },
+  {
+    "id": 16,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Energía solar y eólica: trámite optimizado",
+    "pregunta": "Dos titulares, uno solar y otro eólico, proyectan 30 MW cada uno. Ambos acreditan los criterios de inclusión y optan por la licencia con diseño optimizado prevista para su tecnología. ¿Dónde la solicitan?",
+    "opciones": {
+      "a": "Ante la CAR ambos; los regímenes optimizados conservan el umbral nacional ordinario.",
+      "b": "Ante la ANLA el solar y ante la CAR el eólico, aunque califique para LAEólica.",
+      "c": "Ante la CAR el solar y ante la ANLA el eólico, por diferencia de tecnología.",
+      "d": "Ante la ANLA ambos; tanto la licencia solar como la eólica optimizadas se tramitan allí."
+    },
+    "respuesta": "d",
+    "explicacion": "El numeral 4 distingue los procedimientos LASolar y LAEólica de los supuestos ordinarios. En ambos trámites optimizados decididos por la ANLA, 30 MW está dentro del intervalo elegible, si se cumplen los demás criterios.",
+    "fuente_conceptual": "https://www.minenergia.gov.co/documents/14842/Decreto1186_de_2025.pdf",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 4.4–5; 2.2.2.10.1 y 2.2.2.11.1; Decreto 1186 de 2025, art. 2"
+  },
+  {
+    "id": 17,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Hidrocarburos: perforación exploratoria",
+    "pregunta": "Una compañía solicita licencia para perforar pozos exploratorios en un área declarada de interés por fuera de campos de producción existentes. ¿Qué autoridad ambiental decide?",
+    "opciones": {
+      "a": "La CAR, mientras los pozos no entren en una etapa de producción comercial.",
+      "b": "La CAR, por no existir un umbral de toneladas anuales en la solicitud.",
+      "c": "La autoridad de hidrocarburos, porque el área de interés es un dato sectorial.",
+      "d": "La ANLA, por tratarse de perforación exploratoria fuera de campos existentes."
+    },
+    "respuesta": "d",
+    "explicacion": "La perforación exploratoria fuera de campos de producción existentes es un supuesto específico de competencia de la ANLA. No exige alcanzar una producción anual.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 1.b"
+  },
+  {
+    "id": 18,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Hidrocarburos: diámetro y excepción",
+    "pregunta": "Se proyecta una línea nueva de conducción de hidrocarburo líquido por fuera de campos de explotación. Tiene exactamente seis pulgadas de diámetro y no es una red de distribución de gas. ¿Quién decide?",
+    "opciones": {
+      "a": "La CAR, porque seis pulgadas son el máximo incluido en la competencia regional.",
+      "b": "La ANLA decide: seis pulgadas ya cumplen el diámetro mínimo nacional.",
+      "c": "La CAR, porque toda conducción por fuera de un campo se tramita regionalmente.",
+      "d": "La ANLA únicamente si la línea conduce gas natural para usuarios domiciliarios."
+    },
+    "respuesta": "b",
+    "explicacion": "El mínimo de seis pulgadas es inclusivo para las líneas de conducción de hidrocarburos por fuera del campo. Se excluye de ese supuesto la distribución de gas natural domiciliaria, comercial o industrial, que no es este caso.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 1.d"
+  },
+  {
+    "id": 19,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Embalse: igualdad en el tramo regional",
+    "pregunta": "Un embalse independiente de una central eléctrica tendrá una capacidad exacta de 200 millones de m³ de agua y está dentro de una sola jurisdicción regional. ¿Qué autoridad decide?",
+    "opciones": {
+      "a": "La autoridad regional, porque el límite de doscientos millones se incluye.",
+      "b": "La ANLA, porque el límite nacional empieza exactamente en doscientos millones.",
+      "c": "La ANLA, porque el almacenamiento de agua siempre se decide en nivel nacional.",
+      "d": "La autoridad regional solo si el volumen proyectado es estrictamente menor que el límite."
+    },
+    "respuesta": "a",
+    "explicacion": "El literal de competencia regional abarca el volumen igual o inferior a 200 millones de m³; el numeral 3 del artículo de la ANLA exige una capacidad mayor.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.3, num. 3"
+  },
+  {
+    "id": 20,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Riego: cobertura y umbrales",
+    "pregunta": "Se proyecta construir y operar dos distritos independientes de riego y drenaje, uno de 20.000 y otro de 20.001 hectáreas. Ambos se ubican en una misma jurisdicción regional y no existe otro supuesto especial. ¿Qué distribución y criterio corresponden?",
+    "opciones": {
+      "a": "ANLA para los dos, pues ambos alcanzan veinte mil hectáreas como mínimo.",
+      "b": "Regional para los dos, porque ambos sirven a una única jurisdicción territorial.",
+      "c": "Regional para el primero y ANLA para el segundo, por superar este último el umbral.",
+      "d": "ANLA para ambos, porque el área debe sumarse cuando comparten jurisdicción."
+    },
+    "respuesta": "c",
+    "explicacion": "Para la construcción y operación de distritos de riego o drenaje, el tramo regional va de 5.000 a 20.000 hectáreas, ambas cifras incluidas. Si el área supera las 20.000 hectáreas, decide la ANLA. La coincidencia de jurisdicción no cambia el umbral.",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1076_2015_pr017.htm",
+    "referencia_normativa": "Decreto 1076 de 2015, art. 2.2.2.3.2.2, num. 9; 2.2.2.3.2.3, num. 17"
+  }
+]

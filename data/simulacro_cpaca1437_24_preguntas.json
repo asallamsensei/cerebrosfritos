@@ -13,7 +13,7 @@
     },
     "respuesta": "c",
     "explicacion": "La defensa y la contradicción deben garantizarse en la actuación. La procedencia oficial de la prueba no sustituye la oportunidad de controvertirla.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 3.1"
   },
   {
@@ -21,16 +21,16 @@
     "tipo_pregunta": "juicio_situacional",
     "categoria": "CPACA",
     "tema": "Principios",
-    "pregunta": "Una usuaria en situación de debilidad manifiesta necesita apoyo para intervenir en un trámite. ¿Qué permite el principio de igualdad?",
+    "pregunta": "Una usuaria en situación de debilidad manifiesta necesita apoyo para intervenir en un trámite. ¿Cómo debe actuar la autoridad en aplicación del principio de igualdad?",
     "opciones": {
-      "a": "Darle protección especial sin convertirla en un privilegio arbitrario.",
+      "a": "Darle la protección especial que necesita para participar en el trámite.",
       "b": "Atenderla de la misma forma aunque no pueda intervenir eficazmente.",
       "c": "Exigirle que solicite a un juez el trato preferente antes de intervenir.",
       "d": "Darle por probado el fondo de su solicitud para compensar la barrera."
     },
     "respuesta": "a",
-    "explicacion": "La igualdad exige trato y protección equivalentes y prevé protección especial frente a condiciones de debilidad manifiesta. No implica conceder de antemano lo solicitado.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "explicacion": "El artículo 3.2 exige dar protección especial a las personas que, por su condición económica, física o mental, estén en debilidad manifiesta. El apoyo para participar no implica conceder la solicitud de fondo.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 3.2"
   },
   {
@@ -47,7 +47,7 @@
     },
     "respuesta": "d",
     "explicacion": "La imparcialidad impide orientar el procedimiento por afectos, intereses o motivaciones subjetivas.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 3.3"
   },
   {
@@ -55,7 +55,7 @@
     "tipo_pregunta": "juicio_situacional",
     "categoria": "CPACA",
     "tema": "Principios",
-    "pregunta": "Una persona pide consultar una actuación sin reserva legal y, en otro caso, la entidad difunde sus decisiones sin esperar solicitudes. ¿Qué principios describe cada hecho, respectivamente?",
+    "pregunta": "Una persona pide consultar una actuación sin reserva legal y, en otro caso, la entidad difunde sus decisiones sin esperar solicitudes. ¿Qué principios del artículo 3 ilustra más directamente cada hecho, respectivamente?",
     "opciones": {
       "a": "Responsabilidad y economía.",
       "b": "Transparencia y publicidad.",
@@ -64,7 +64,7 @@
     },
     "respuesta": "b",
     "explicacion": "La transparencia permite conocer las actuaciones salvo reserva legal. La publicidad exige que la autoridad dé a conocer sus decisiones en la forma prevista por la ley, sin esperar una petición.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 3.8 y 3.9"
   },
   {
@@ -81,7 +81,7 @@
     },
     "respuesta": "b",
     "explicacion": "La coordinación exige concertar las actividades de las autoridades para cumplir sus funciones y reconocer los derechos, sin reasignar competencias.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 3.10"
   },
   {
@@ -98,7 +98,7 @@
     },
     "respuesta": "c",
     "explicacion": "La eficacia busca que el procedimiento cumpla su finalidad. Exige remover obstáculos puramente formales y sanear las irregularidades cuando la ley lo permita.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 3.11"
   },
   {
@@ -115,7 +115,7 @@
     },
     "respuesta": "a",
     "explicacion": "La celeridad comprende el impulso oficioso y el cumplimiento diligente de los términos legales.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 3.13"
   },
   {
@@ -132,7 +132,7 @@
     },
     "respuesta": "d",
     "explicacion": "La reposición la resuelve quien expidió el acto. Puede aclararlo, modificarlo, adicionarlo o revocarlo.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 74.1"
   },
   {
@@ -148,8 +148,8 @@
       "d": "La presenta ante quien decidió, que debe resolverla antes de elevarla al superior."
     },
     "respuesta": "c",
-    "explicacion": "En el régimen general, la apelación directa se presenta ante quien expidió el acto y la decide su superior inmediato administrativo o funcional. La reposición no es obligatoria.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "explicacion": "La apelación directa se presenta ante el funcionario que expidió el acto. La decide su inmediato superior administrativo o funcional, según corresponda. La reposición no es obligatoria.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 74.2 y 76"
   },
   {
@@ -166,7 +166,7 @@
     },
     "respuesta": "d",
     "explicacion": "El artículo 74 excluye la apelación contra actos de los representantes legales y jefes superiores de entidades y organismos territoriales.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 74.2"
   },
   {
@@ -183,7 +183,7 @@
     },
     "respuesta": "a",
     "explicacion": "La queja es facultativa y se interpone directamente ante el superior dentro de los cinco días siguientes a la notificación. Debe adjuntarse copia de la decisión que rechazó la apelación.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 74.3"
   },
   {
@@ -200,7 +200,7 @@
     },
     "respuesta": "b",
     "explicacion": "Por regla general tampoco hay recurso contra los actos generales, de trámite o de ejecución. El artículo 75 admite excepciones cuando exista norma expresa.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 75"
   },
   {
@@ -216,8 +216,8 @@
       "d": "Diez días siguientes a la notificación por aviso."
     },
     "respuesta": "d",
-    "explicacion": "El plazo de reposición y apelación es de diez días según el supuesto de notificación o publicación aplicable. Cinco días corresponde a la queja contra la decisión que rechaza la apelación.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "explicacion": "Los diez días se cuentan desde que queda surtida la notificación por aviso en los términos del artículo 69, no desde la expedición del acto. El término de cinco días corresponde a la queja contra el rechazo de una apelación.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 76"
   },
   {
@@ -228,13 +228,13 @@
     "pregunta": "Se configura un acto presunto sobre una solicitud y el interesado aún no ha acudido al juez. ¿Qué regla temporal aplica a los recursos contra ese acto?",
     "opciones": {
       "a": "Deben interponerse en diez días a partir de configurarse el silencio.",
-      "b": "Pueden interponerse en cualquier tiempo, salvo que se acuda al juez.",
+      "b": "Pueden interponerse en cualquier tiempo, salvo que ya se haya acudido ante el juez.",
       "c": "Solo pueden interponerse después de acudir ante el juez competente.",
       "d": "Deben interponerse en cinco días a partir de configurarse el silencio."
     },
     "respuesta": "b",
     "explicacion": "Para los actos presuntos el artículo 76 no aplica el término ordinario desde una notificación. Permite recurrir en cualquier tiempo salvo si ya se acudió al juez.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 76"
   },
   {
@@ -250,8 +250,8 @@
       "d": "Presentar el escrito al alcalde municipal o al gobernador departamental."
     },
     "respuesta": "a",
-    "explicacion": "El procurador regional o el personero municipal pueden ordenar que se reciba y tramite el escrito y aplicar sanciones si hay lugar. La negativa a recibirlo no equivale al rechazo formal de una apelación.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "explicacion": "La persona puede presentar el escrito ante el procurador regional o el personero municipal para que ordene su recepción y trámite e imponga las sanciones si hay lugar. Negarse a recibir el escrito no equivale a rechazar formalmente la apelación.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 76"
   },
   {
@@ -261,14 +261,14 @@
     "tema": "Ministerio Público",
     "pregunta": "El Ministerio Público no presentó la demanda. En un incidente de un proceso contencioso-administrativo detecta un riesgo para el patrimonio público. ¿En qué calidad puede intervenir?",
     "opciones": {
-      "a": "Como autoridad judicial que resuelve el incidente de oficio.",
-      "b": "Como tercero que debe demostrar un perjuicio patrimonial propio.",
+      "a": "Como coadyuvante de quien acredite un interés patrimonial propio.",
+      "b": "Como tercero que debe acreditar una afectación patrimonial de la Procuraduría.",
       "c": "Como sujeto procesal especial, sin ser la parte demandante.",
-      "d": "Como apoderado de la entidad demandada que lo autorice."
+      "d": "Como parte demandante sobrevenida, previa reforma de la demanda."
     },
     "respuesta": "c",
     "explicacion": "El Ministerio Público puede actuar como demandante o sujeto procesal especial e intervenir en procesos e incidentes para defender el orden jurídico, el patrimonio público y los derechos y garantías fundamentales.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 303, inciso primero"
   },
   {
@@ -285,7 +285,7 @@
     },
     "respuesta": "a",
     "explicacion": "En los ejecutivos el artículo 303 enumera el mandamiento de pago, la sentencia y el primer auto de segunda instancia.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 303, inciso segundo"
   },
   {
@@ -295,14 +295,14 @@
     "tema": "Ministerio Público",
     "pregunta": "Una demanda busca reparación patrimonial a cargo de una entidad pública. Hay indicios de dolo de un exservidor cuya conducta originó la demanda. ¿Qué puede hacer el Ministerio Público?",
     "opciones": {
-      "a": "Declarar la responsabilidad patrimonial del exservidor.",
+      "a": "Promover la condena patrimonial inmediata del exservidor, sin vincularlo primero al proceso.",
       "b": "Solicitar que el exservidor sea vinculado al proceso.",
-      "c": "Vincular al exservidor al proceso por decisión propia.",
-      "d": "Sustituir a la entidad pública en su defensa judicial."
+      "c": "Disponer la vinculación mediante un acto propio y comunicar después esa decisión al juez.",
+      "d": "Esperar la condena contra la entidad y pedir entonces la vinculación en ese mismo proceso."
     },
     "respuesta": "b",
     "explicacion": "El Ministerio Público puede solicitar la vinculación del servidor o exservidor por conducta dolosa o gravemente culposa en el supuesto descrito. Quien decide la solicitud es el juez.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 303.1"
   },
   {
@@ -310,16 +310,16 @@
     "tipo_pregunta": "juicio_situacional",
     "categoria": "CPACA",
     "tema": "Ministerio Público",
-    "pregunta": "Al intervenir en un proceso, el Ministerio Público encuentra razones para objetar la validez de un acto y de un contrato estatal. ¿Cuál atribución le reconoce el artículo 303?",
+    "pregunta": "Al intervenir en un proceso, el Ministerio Público encuentra razones para cuestionar un acto administrativo y un contrato estatal. ¿Qué par de pretensiones le atribuyen expresamente los numerales 2 y 3 del artículo 303?",
     "opciones": {
-      "a": "Declarar la nulidad del acto y pedir la nulidad del contrato.",
-      "b": "Revocar el acto y suspender directamente el contrato estatal.",
-      "c": "Pedir la nulidad del acto y la nulidad absoluta del contrato.",
-      "d": "Anular el contrato y pedir la revocatoria directa del acto."
+      "a": "La inaplicación del acto y la revocatoria directa del contrato.",
+      "b": "La nulidad del acto y únicamente la suspensión del contrato.",
+      "c": "La nulidad del acto y la nulidad absoluta del contrato.",
+      "d": "La nulidad absoluta del contrato, pero no la nulidad del acto."
     },
     "respuesta": "c",
-    "explicacion": "El artículo 303 faculta al Ministerio Público para solicitar ambas declaraciones. No le atribuye la potestad jurisdiccional de anular por sí mismo.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "explicacion": "El Ministerio Público está facultado para solicitar la nulidad de actos administrativos y la nulidad absoluta de contratos estatales. El juez decide sobre estas solicitudes.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 303.2 y 303.3"
   },
   {
@@ -329,14 +329,14 @@
     "tema": "Ministerio Público",
     "pregunta": "Un juez imprueba mediante auto un acuerdo logrado en conciliación judicial. ¿Qué puede hacer el Ministerio Público frente a ese auto?",
     "opciones": {
-      "a": "Cancelar la decisión y ordenar una nueva audiencia judicial.",
-      "b": "Abrir otra conciliación para dejar sin efectos el auto.",
-      "c": "Aprobar por su cuenta el acuerdo rechazado por el juez.",
+      "a": "Solicitar una nueva audiencia como única actuación posible frente al auto.",
+      "b": "Desistir de la conciliación en nombre de las partes para que el juez revoque el auto.",
+      "c": "Recurrir únicamente si el juez aprueba el acuerdo, no cuando lo imprueba.",
       "d": "Interponer el recurso que corresponda contra ese auto."
     },
     "respuesta": "d",
-    "explicacion": "La atribución de recurrir se refiere tanto a autos que aprueban como a los que imprueban acuerdos de conciliación judicial.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "explicacion": "El artículo 303.4 permite recurrir los autos que aprueban o imprueban acuerdos de conciliación judicial. Debe usarse el recurso procedente, en función de los fines de la intervención del Ministerio Público; el Consejo de Estado distingue la carga de justificar el interés para recurrir cuando se actúa en audiencia de conciliación.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 303.4"
   },
   {
@@ -353,7 +353,7 @@
     },
     "respuesta": "b",
     "explicacion": "La economía exige usar los recursos con austeridad y eficiencia, sin reducir la calidad de la actuación ni la protección de derechos.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 3.12"
   },
   {
@@ -370,7 +370,7 @@
     },
     "respuesta": "d",
     "explicacion": "Cuando procede la apelación, el artículo 76 exige interponerla para acceder a la jurisdicción en el supuesto planteado. Puede interponerse directamente o como subsidiaria. La reposición y la queja son facultativas.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 76"
   },
   {
@@ -381,13 +381,13 @@
     "pregunta": "Además de intervenir en un proceso, ¿qué facultades especiales de carácter procesal reconoce el artículo 303 al Ministerio Público?",
     "opciones": {
       "a": "Interponer recursos extraordinarios y solicitar la revisión eventual de providencias.",
-      "b": "Ordenar de oficio la revisión eventual y elegir la sentencia que deberá dictar el juez.",
-      "c": "Modificar las providencias firmes y resolver la extensión de jurisprudencia a terceros.",
-      "d": "Decidir los recursos extraordinarios y llevar a cabo la revisión judicial de providencias."
+      "b": "Interponer recursos extraordinarios y decidir por sí mismo la revisión eventual.",
+      "c": "Solicitar la extensión de jurisprudencia, pero no la revisión eventual de providencias.",
+      "d": "Solicitar la revisión eventual, pero reservar los recursos extraordinarios a las partes."
     },
     "respuesta": "a",
     "explicacion": "Puede interponer los recursos extraordinarios del Código y solicitar la extensión de jurisprudencia y la aplicación del mecanismo de revisión eventual. No le corresponde resolver esas solicitudes.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 303.5 y 303.6"
   },
   {
@@ -403,8 +403,8 @@
       "d": "Remitir el asunto al tribunal para que fije una fórmula obligatoria antes de reanudar."
     },
     "respuesta": "c",
-    "explicacion": "El parágrafo dispone suspender la audiencia para que el comité reconsidere, proponga una fórmula si corresponde o explique por qué considera inaplicable la jurisprudencia unificada.",
-    "fuente_conceptual": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249",
-    "referencia": "Ley 1437 de 2011, art. 303, parágrafo"
+    "explicacion": "Confirmada la jurisprudencia unificada aplicable y ante la negativa de la entidad, el agente suspende la audiencia para que el comité reconsidere su posición. Puede proponer una fórmula de acuerdo o explicar por qué estima inaplicable la jurisprudencia. El Decreto 42 de 2026 exige dejar en el acta las razones de la solicitud de reconsideración y que el comité se pronuncie sobre cada una.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
+    "referencia": "Ley 1437 de 2011, art. 303, parágrafo; concordancias: Ley 2220 de 2022, art. 98.8 y Decreto 42 de 2026"
   }
 ]

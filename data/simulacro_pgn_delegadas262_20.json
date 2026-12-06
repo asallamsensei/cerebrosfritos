@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Asignación de funciones",
+    "pregunta": "Una delegada quiere abrir un frente de intervención que no figura en sus asignaciones, alegando que el catálogo general se lo permite. ¿Qué debe verificar antes de asumirlo?",
+    "opciones": {
+      "a": "La autorización previa de la autoridad ante la que quiere actuar.",
+      "b": "La asignación del Procurador General y el marco constitucional y legal.",
+      "c": "La decisión del jefe regional de trasladarle el frente de trabajo.",
+      "d": "La existencia de una solicitud firmada por una de las partes."
+    },
+    "respuesta": "b",
+    "explicacion": "El artículo 23 describe un catálogo institucional. Su ejercicio por cada delegada depende de la determinación del Procurador General y del marco normativo: el catálogo no confiere por sí solo competencia universal.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 23, inc. 1."
+  },
+  {
+    "id": 2,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Asesoría al despacho",
+    "pregunta": "El Procurador General encarga a una delegada elaborar un diagnóstico interno que no resuelve una actuación ni formula cargos. ¿Cómo se clasifica el encargo?",
+    "opciones": {
+      "a": "Como asesoría y apoyo al Procurador General por determinación suya.",
+      "b": "Como una intervención en un procedimiento administrativo ya iniciado.",
+      "c": "Como una inspección externa para evaluar el desempeño fiscal.",
+      "d": "Como vigilancia superior sobre un despacho judicial en trámite."
+    },
+    "respuesta": "a",
+    "explicacion": "El artículo 23 prevé una función adicional de asesoría y apoyo al Procurador General cuando él la determine. El diagnóstico interno no constituye intervención ante otra autoridad.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 23, inc. 2."
+  },
+  {
+    "id": 3,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Dependencia",
+    "pregunta": "Un ministerio propone que la delegada que hace seguimiento a su sector quede subordinada a su viceministerio para aprobar el plan de vigilancia. ¿Cuál es la relación jerárquica aplicable?",
+    "opciones": {
+      "a": "La delegada depende del viceministerio en asuntos sectoriales.",
+      "b": "La delegada depende del tribunal que conozca asuntos del sector.",
+      "c": "La delegada depende de la oficina de control interno ministerial.",
+      "d": "La delegada depende directamente del Procurador General."
+    },
+    "respuesta": "d",
+    "explicacion": "El parágrafo establece dependencia directa del Procurador General. La coordinación sectorial no permite trasladar esa dependencia a la entidad vigilada.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 23, parágrafo."
+  },
+  {
+    "id": 4,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Decisión judicial incumplida",
+    "pregunta": "Una autoridad territorial no ha informado cómo ejecutará una decisión judicial. No se solicita intervenir dentro del proceso; se quiere verificar el cumplimiento de lo decidido. ¿Qué actuación encaja?",
+    "opciones": {
+      "a": "Solicitar al juez que reabra el debate sobre el fondo del fallo.",
+      "b": "Asumir la competencia de la autoridad encargada de ejecutar.",
+      "c": "Hacer seguimiento preventivo a la ejecución de la decisión.",
+      "d": "Someter la decisión a revisión en la propia procuraduría."
+    },
+    "respuesta": "c",
+    "explicacion": "El control preventivo comprende vigilar que se cumplan decisiones judiciales. Eso no autoriza reemplazar al ejecutor ni revisar lo decidido por el juez.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 24, num. 1."
+  },
+  {
+    "id": 5,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Información de un particular",
+    "pregunta": "Un particular ejerce por habilitación legal una función pública y se niega a entregar indicadores indispensables para evaluar cómo la cumple. ¿Qué puede hacer la delegada?",
+    "opciones": {
+      "a": "Solicitar únicamente los datos financieros que el particular publique.",
+      "b": "Remitir sin más a la autoridad judicial para que esta pida los datos.",
+      "c": "Esperar a que el particular consienta voluntariamente el control.",
+      "d": "Exigir la información necesaria sobre la función pública ejercida."
+    },
+    "respuesta": "d",
+    "explicacion": "La facultad de exigir información para control de gestión alcanza tanto a servidores como a particulares que cumplen funciones públicas. Se trata de información necesaria para esa finalidad.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 24, num. 2."
+  },
+  {
+    "id": 6,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Contratación estatal",
+    "pregunta": "Una revisión de riesgos detecta indicios de fallas de planeación en dos contratos entre veinte procesos de una entidad. ¿Cómo se ejerce el control a partir del numeral sobre contratación?",
+    "opciones": {
+      "a": "Aprobar de manera previa los veinte procesos de selección anuales.",
+      "b": "Seleccionar los procesos de riesgo y ejercer vigilancia preventiva.",
+      "c": "Calificar todas las ofertas antes del comité de la entidad estatal.",
+      "d": "Asumir la supervisión contractual mientras se aclaran los indicios."
+    },
+    "respuesta": "b",
+    "explicacion": "El numeral autoriza control preventivo selectivo sobre gestión administrativa y contratación estatal; no convierte a la delegada en aprobadora, evaluadora ni supervisora del contrato.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 24, num. 3."
+  },
+  {
+    "id": 7,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Visita de oficio",
+    "pregunta": "No ha llegado una queja formal, pero aparecen faltantes de inventario estatal. ¿Cuál es la vía compatible con la facultad de visitas?",
+    "opciones": {
+      "a": "Practicar de oficio una visita si es necesaria para proteger el inventario.",
+      "b": "Aplazar la visita hasta recibir solicitud de una persona afectada.",
+      "c": "Solicitar autorización judicial para hacer una visita sin petición de parte.",
+      "d": "Remitir el hallazgo a control fiscal por tratarse de un inventario público."
+    },
+    "respuesta": "a",
+    "explicacion": "Cuando la visita sea necesaria para proteger recursos públicos y garantizar los principios de la función pública, puede practicarse de oficio o ante la solicitud de cualquier persona.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 24, num. 6."
+  },
+  {
+    "id": 8,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Vigilancia de actuaciones judiciales",
+    "pregunta": "Una parte señala retrasos reiterados en el trámite de varios expedientes judiciales. No pide que la delegada formule una posición sobre el litigio. ¿Qué medida es pertinente?",
+    "opciones": {
+      "a": "Intervenir como apoderada de quien presenta los expedientes.",
+      "b": "Asumir temporalmente los procesos y resolver los casos retrasados.",
+      "c": "Valorar vigilancia superior sobre el trámite sin decidir su fondo.",
+      "d": "Impartir al juez una instrucción sobre el sentido de las sentencias."
+    },
+    "respuesta": "c",
+    "explicacion": "La vigilancia superior puede ejercerse de oficio o a petición de parte, temporal o permanentemente. Vigilar el trámite no es decidir el fondo ni representar a un litigante.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 24, num. 7."
+  },
+  {
+    "id": 9,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Custodia de patrimonio",
+    "pregunta": "Una obra amenaza un bien arqueológico nacional y la autoridad encargada de su custodia no ha previsto respuesta. ¿Qué actuación corresponde en el marco de la vigilancia patrimonial?",
+    "opciones": {
+      "a": "Asumir la administración permanente del bien arqueológico afectado.",
+      "b": "Expedir directamente el instrumento de intervención arqueológica.",
+      "c": "Procurar que los funcionarios custodios adopten protección inmediata.",
+      "d": "Transferir la titularidad del bien al municipio donde se ubica."
+    },
+    "respuesta": "c",
+    "explicacion": "El numeral permite vigilar bienes y recursos nacionales y procurar medidas de protección por sus custodios o administradores. No transfiere a la delegada la administración del bien.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 24, num. 8."
+  },
+  {
+    "id": 10,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Servicios públicos",
+    "pregunta": "Se producen cortes repetidos de acueducto en varios barrios. El expediente busca analizar la continuidad y eficiencia del servicio, sin adjudicar indemnizaciones. ¿Qué competencia lo sustenta mejor?",
+    "opciones": {
+      "a": "Determinar por sí misma la tarifa que debe pagar cada hogar.",
+      "b": "Velar por que el servicio público se preste de forma eficiente.",
+      "c": "Operar temporalmente el acueducto hasta normalizar la provisión.",
+      "d": "Adjudicar compensaciones individuales por cada corte reportado."
+    },
+    "respuesta": "b",
+    "explicacion": "Velar por la prestación eficiente constituye una función preventiva. La administración del sistema y las decisiones particulares conservan su autoridad propia.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 24, num. 12."
+  },
+  {
+    "id": 11,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Orientación a una víctima",
+    "pregunta": "Una víctima del conflicto no sabe ante qué entidad gestionar su reparación y no logra interpretar las respuestas de su trámite. ¿Qué respuesta corresponde al acompañamiento previsto?",
+    "opciones": {
+      "a": "Orientarla y hacer seguimiento a su gestión ante la entidad competente.",
+      "b": "Decidir de fondo la reparación y ejecutar su entrega directamente.",
+      "c": "Limitar el apoyo a verificar si ya existe una sanción disciplinaria.",
+      "d": "Remitirla al juez sin identificar la entidad a cargo del procedimiento."
+    },
+    "respuesta": "a",
+    "explicacion": "El numeral añadido en 2011 contempla atención, orientación, seguimiento y apoyo a víctimas frente a las entidades competentes. Acompañar no equivale a reconocer o pagar reparaciones.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 24, num. 17, adicionado por Decreto Ley 2246 de 2011, art. 1."
+  },
+  {
+    "id": 12,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Riesgo de suplantación",
+    "pregunta": "La revisión de un trámite de atención a víctimas revela tres solicitudes posiblemente hechas con identidades ajenas. ¿Qué se puede proyectar sin prejuzgar a los solicitantes?",
+    "opciones": {
+      "a": "Excluir en bloque a todos los solicitantes de cualquier trámite posterior.",
+      "b": "Confirmar la calidad de víctima sin revisar el soporte de cada solicitud.",
+      "c": "Ordenar el archivo definitivo de todos los expedientes de la entidad.",
+      "d": "Promover medidas pertinentes de verificación ante la autoridad competente."
+    },
+    "respuesta": "d",
+    "explicacion": "El numeral 18 autoriza adoptar o sugerir medidas pertinentes para evitar suplantación o reclamación ilegal. No habilita decisiones indiscriminadas ni reemplaza la comprobación por la autoridad competente.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 24, num. 18, adicionado por Decreto Ley 2246 de 2011, art. 1."
+  },
+  {
+    "id": 13,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Trámite policivo",
+    "pregunta": "En una actuación policiva, una medida puede afectar garantías fundamentales de una comunidad. ¿Qué rol puede asumir la delegada si intervenir es necesario para protegerlas?",
+    "opciones": {
+      "a": "Resolver como superior jerárquico el asunto que tramita la policía.",
+      "b": "Intervenir como Ministerio Público ante la autoridad de policía.",
+      "c": "Representar contractualmente al grupo que alega la afectación.",
+      "d": "Avocar el trámite y expedir la decisión policiva de primera instancia."
+    },
+    "respuesta": "b",
+    "explicacion": "El artículo 27 comprende actuaciones ante autoridades administrativas y de policía. La delegada interviene como Ministerio Público, no como apoderada o autoridad que decide el trámite.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 27."
+  },
+  {
+    "id": 14,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Derechos de pensionados",
+    "pregunta": "Una actuación administrativa puede afectar los derechos de un grupo de pensionados. La entidad dice que el Ministerio Público solo debe intervenir cuando esté comprometido el patrimonio estatal. ¿Qué análisis procede?",
+    "opciones": {
+      "a": "Valorar la intervención por la defensa de derechos de pensionados.",
+      "b": "Descartar la intervención porque la actuación no es patrimonial.",
+      "c": "Exigir que exista un juicio antes de examinar la competencia.",
+      "d": "Reconocer las prestaciones en lugar de la entidad administrativa."
+    },
+    "respuesta": "a",
+    "explicacion": "El patrimonio público es uno de los fines de intervención, pero no el único. El artículo 27 menciona expresamente la defensa de los derechos de los pensionados y exige valorar la necesidad de actuar.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 27."
+  },
+  {
+    "id": 15,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Riesgo ambiental en actuación administrativa",
+    "pregunta": "En un trámite administrativo sobre vertimientos hay elementos que justifican proteger el ambiente. ¿Qué puede proyectar el profesional para la delegada?",
+    "opciones": {
+      "a": "Un permiso alternativo que sustituya el acto de la entidad ambiental.",
+      "b": "Un acto de control disciplinario que resuelva el trámite de vertimiento.",
+      "c": "Una demanda que elimine toda posibilidad de actuación administrativa.",
+      "d": "Una intervención motivada como Ministerio Público ante quien decide."
+    },
+    "respuesta": "d",
+    "explicacion": "El artículo 27 habilita intervenir en actuaciones administrativas cuando sea necesario defender el ambiente. La entidad competente conserva la facultad de otorgar o negar el permiso.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 27."
+  },
+  {
+    "id": 16,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Procedimiento y vigilancia",
+    "pregunta": "La misma delegada analiza el rendimiento general de una entidad y, además, considera intervenir en un expediente administrativo por afectación de derechos colectivos. ¿Cómo debe separar las acciones?",
+    "opciones": {
+      "a": "Intervención judicial para el desempeño; control fiscal para el expediente.",
+      "b": "Intervención administrativa para ambos, porque hay una entidad vigilada.",
+      "c": "Control disciplinario para ambos, porque está implicada una función pública.",
+      "d": "Control de gestión para el desempeño; intervención para el expediente."
+    },
+    "respuesta": "d",
+    "explicacion": "El artículo 24.2 sustenta el seguimiento al ejercicio de funciones públicas. El artículo 27 define la intervención como Ministerio Público dentro de actuaciones administrativas, cuando la defensa protegida la haga necesaria.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, arts. 24.2 y 27."
+  },
+  {
+    "id": 17,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Intervención judicial",
+    "pregunta": "Un juez solicita identificar el carácter en que comparece un procurador delegado habilitado para intervenir. ¿Qué debe constar en la respuesta?",
+    "opciones": {
+      "a": "Apoderado judicial de la entidad con interés en el resultado.",
+      "b": "Interviniente ciudadano que actúa en nombre propio.",
+      "c": "Agente del Ministerio Público con funciones atribuidas en la ley.",
+      "d": "Agente del Ministerio Público con facultad para resolver el litigio."
+    },
+    "respuesta": "c",
+    "explicacion": "El artículo 28 reconoce la condición de agente del Ministerio Público a los delegados que intervienen judicialmente y remite a las funciones asignadas en la ley y en el decreto.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 28, inc. 1."
+  },
+  {
+    "id": 18,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Tutela en trámite",
+    "pregunta": "En una tutela en curso se acredita un riesgo serio para derechos fundamentales. ¿Qué respuesta corresponde si resulta necesaria la intervención de la delegada competente?",
+    "opciones": {
+      "a": "Resolver la tutela por delegación informal del juzgado que la conoce.",
+      "b": "Esperar a que concluya el trámite para intervenir ante una autoridad administrativa.",
+      "c": "Intervenir en la tutela ante la autoridad judicial que la tramita.",
+      "d": "Asumir la representación judicial privada de la parte accionante."
+    },
+    "respuesta": "c",
+    "explicacion": "El parágrafo permite intervenir en el trámite especial de tutela ante cualquier autoridad judicial cuando sea necesario para los fines protegidos, en armonía con el artículo 277.7 constitucional.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 28, parágrafo."
+  },
+  {
+    "id": 19,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Tutela y patrimonio público",
+    "pregunta": "En una tutela aparece un riesgo acreditado al patrimonio público. Una nota de reparto afirma que el parágrafo solo contempla defender el derecho invocado por la parte accionante. ¿Cómo debe corregirse?",
+    "opciones": {
+      "a": "El patrimonio solo puede protegerse en expedientes de control fiscal.",
+      "b": "El patrimonio público también puede justificar la intervención necesaria.",
+      "c": "La defensa patrimonial solo autoriza intervención por conducto administrativo.",
+      "d": "La defensa patrimonial obliga a representar a la entidad que litiga."
+    },
+    "respuesta": "b",
+    "explicacion": "El patrimonio público está entre los fines que permite proteger mediante intervención necesaria en tutela. El agente no se convierte por ello en representante de la entidad o de la parte.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 28, parágrafo."
+  },
+  {
+    "id": 20,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Texto derogado",
+    "pregunta": "Un proyecto de concepto de 2026 invoca exclusivamente el inciso añadido al artículo 28 en 2009 para sostener una facultad de conciliación administrativa. ¿Qué debe advertir la revisión?",
+    "opciones": {
+      "a": "No fundar la facultad en ese inciso y revisar la regulación vigente.",
+      "b": "Mantener el inciso como aplicable por pertenecer al decreto original.",
+      "c": "Aplicar el inciso solo cuando lo solicite una de las partes interesadas.",
+      "d": "Sustituir el inciso con el parágrafo de intervención judicial en tutela."
+    },
+    "respuesta": "a",
+    "explicacion": "La compilación oficial indica que ese inciso se derogó a partir del 30 de diciembre de 2022 por el artículo 146 de la Ley 2220. Eso no determina por sí mismo qué facultades confiere otra norma vigente.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm",
+    "referencia_normativa": "Decreto Ley 262 de 2000, art. 28, nota de vigencia del inciso añadido; Ley 2220 de 2022, art. 146."
+  }
+]

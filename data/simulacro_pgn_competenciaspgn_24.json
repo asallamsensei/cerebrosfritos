@@ -1,0 +1,410 @@
+[
+  {
+    "id": 1,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Cumplimiento de parámetros de trabajo · nivel B",
+    "pregunta": "La oficina recibe una nueva guía de archivo aplicable desde hoy, mientras un trámite en curso conserva criterios técnicos propios. ¿Cómo fija una meta semanal para quienes reciben y revisan expedientes?",
+    "opciones": {
+      "a": "Fijar una meta única de expedientes procesados y pedir a cada persona que elija qué control aplica.",
+      "b": "Proponer que todas las solicitudes se clasifiquen con la nueva guía y posponer la revisión técnica.",
+      "c": "Fijar metas que incluyan la revisión técnica y el registro completo conforme a la nueva guía.",
+      "d": "Ordenar los expedientes por vencimiento y comunicar el volumen que deberá resolver cada persona."
+    },
+    "respuesta": "c",
+    "explicacion": "Define una meta operativa coherente con ambos procedimientos: no reemplaza reglas técnicas con reglas de archivo, ni mide solo cantidad.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=12",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Cumplimiento de parámetros de trabajo, nivel B, p. 12 del PDF."
+  },
+  {
+    "id": 2,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Responsabilidad con la organización · nivel B",
+    "pregunta": "El reporte mensual se entrega a tiempo, pero una oficina regional recrea cada mes las cifras que ya se calcularon en sede central. ¿Qué decisión contribuye más al objetivo de mejorar el trabajo de la entidad?",
+    "opciones": {
+      "a": "Acordar una fuente común con un responsable de actualizarla y validarla con las áreas usuarias.",
+      "b": "Preparar para su equipo una plantilla más rápida y ofrecer orientación si alguna regional la solicita.",
+      "c": "Enviar a la oficina regional, al cierre de cada ciclo, la hoja que usted ya usa para su reporte.",
+      "d": "Documentar el tiempo consumido por la duplicación y anexarlo a la próxima rendición de cuentas."
+    },
+    "respuesta": "a",
+    "explicacion": "Una fuente compartida y mantenida mejora de forma continua el trabajo institucional, más allá de prestar una ayuda puntual.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=7",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Responsabilidad con la organización, nivel B, p. 7 del PDF."
+  },
+  {
+    "id": 3,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Orientación a resultados · nivel A",
+    "pregunta": "Una estrategia de orientación llega a muchos municipios, pero pocas personas logran completar el trámite de remisión. Hay margen para reorganizar talleres y recursos. ¿Qué propone para el próximo periodo?",
+    "opciones": {
+      "a": "Realizar entrevistas a las personas orientadas y presentar un informe con las barreras más comunes.",
+      "b": "Asegurar primero que cada municipio programe sus talleres y sostenga la cobertura del periodo anterior.",
+      "c": "Aumentar la frecuencia de los talleres y medir la asistencia con un formato idéntico en cada municipio.",
+      "d": "Fijar una meta superior de remisiones completadas y asignar horas de seguimiento tras cada taller."
+    },
+    "respuesta": "d",
+    "explicacion": "La mejora se mide en remisiones completadas, no en asistentes. La propuesta fija una meta más exigente y reserva tiempo para alcanzarla.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=29",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Orientación a resultados, nivel A, p. 29 del PDF."
+  },
+  {
+    "id": 4,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Cumplimiento de parámetros de trabajo · nivel B",
+    "pregunta": "Un informe pasa por dos procesos: revisión técnica y radicación. Este mes cambiaron los requisitos de ambos y el equipo tiene objetivos de entrega ya fijados. ¿Qué conviene hacer?",
+    "opciones": {
+      "a": "Tomar el plazo de radicación como objetivo principal y mantener la revisión con el formato habitual.",
+      "b": "Aplicar al informe el formato más reciente y pedir al área siguiente que determine los controles.",
+      "c": "Organizar el trabajo por responsable y dejar la actualización de requisitos para una reunión posterior.",
+      "d": "Ajustar los objetivos del equipo a ambos procedimientos y explicitar qué controles exige cada etapa."
+    },
+    "respuesta": "d",
+    "explicacion": "El nivel B aplica lineamientos de distintos procesos y traduce los procedimientos definidos en objetivos para el equipo.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=12",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Cumplimiento de parámetros de trabajo, nivel B, p. 12 del PDF."
+  },
+  {
+    "id": 5,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Orientación a resultados · nivel A",
+    "pregunta": "La entidad quiere reducir el rezago de casos preventivos sin bajar la calidad del análisis. Usted debe proponer una meta semestral para varias oficinas. ¿Qué alternativa se ajusta mejor?",
+    "opciones": {
+      "a": "Conservar la meta anual y agregar un informe mensual para explicar las variaciones de cada oficina.",
+      "b": "Elevar la meta institucional de reducción del rezago y reservar horas para mantener el control de calidad.",
+      "c": "Proponer procesar más expedientes cada mes y medir el avance únicamente por número de casos revisados.",
+      "d": "Solicitar el calendario de cierre de cada oficina y consolidar las entregas ordinarias en un tablero."
+    },
+    "respuesta": "b",
+    "explicacion": "El nivel A busca superar la meta institucional y compromete recursos para conseguirlo sin sacrificar la calidad del análisis.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=29",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Orientación a resultados, nivel A, p. 29 del PDF."
+  },
+  {
+    "id": 6,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Organización del trabajo · nivel B",
+    "pregunta": "Hay que programar el próximo trimestre de visitas de dos equipos. Tres visitas dependen de insumos que llegan a mitad del trimestre; ambos equipos comparten transporte. ¿Qué plan es más sólido?",
+    "opciones": {
+      "a": "Distribuir igual cantidad de visitas por mes y ajustar los insumos a ese calendario conforme vayan llegando.",
+      "b": "Secuenciar insumos y visitas, reservar los recursos compartidos y prever alternativas si se retrasa una entrega.",
+      "c": "Asignar a cada equipo sus visitas y pedirle que confirme el transporte al acercarse cada fecha.",
+      "d": "Programar primero los casos urgentes y dejar el resto sin fecha hasta que estén todos los materiales."
+    },
+    "respuesta": "b",
+    "explicacion": "Organiza actividades a mediano plazo según dependencias, tiempo y recursos, y prevé qué hacer si cambia el escenario.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=28",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Organización en el trabajo, nivel B, p. 28 del PDF."
+  },
+  {
+    "id": 7,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Organización del trabajo · nivel B",
+    "pregunta": "La delegada debe tener listas en cuatro meses dos revisiones extensas y una jornada de orientación que usa al mismo personal. ¿Cuál es la mejor programación?",
+    "opciones": {
+      "a": "Crear un tablero de avance y revisar semanalmente quién tiene disponibilidad para asumir la siguiente tarea.",
+      "b": "Ordenar las tres tareas por vencimiento y asignar el mismo número de personas a cada una.",
+      "c": "Dividir cada entrega en hitos, proyectar horas compartidas y reservar margen para cruces de trabajo.",
+      "d": "Comenzar ambas revisiones en paralelo y concentrar a todo el equipo en la jornada la última semana."
+    },
+    "respuesta": "c",
+    "explicacion": "El nivel B va más allá de llevar un tablero semanal: proyecta un calendario de mediano plazo que cabe en la capacidad compartida.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=28",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Organización en el trabajo, nivel B, p. 28 del PDF."
+  },
+  {
+    "id": 8,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Orientación a resultados · nivel A",
+    "pregunta": "El piloto de seguimiento ambiental mejoró la oportunidad de revisión en dos oficinas. Le piden una propuesta de ampliación que permita superar la meta institucional sin aumentar personal. ¿Qué plantea?",
+    "opciones": {
+      "a": "Elevar la meta de revisiones oportunas y reasignar horas disponibles para ampliar el piloto por fases.",
+      "b": "Dar prioridad a oficinas con más experiencia y mantener la meta vigente hasta evaluar la expansión.",
+      "c": "Medir cuántas oficinas usan la herramienta y ajustar la agenda según los avances registrados.",
+      "d": "Adoptar en todas las oficinas el formato del piloto, con una fecha común y una sesión de capacitación."
+    },
+    "respuesta": "a",
+    "explicacion": "El indicador mide el efecto esperado, no solo la adopción. La mejora se apoya en recursos existentes y un despliegue viable.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=29",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Orientación a resultados, nivel A, p. 29 del PDF."
+  },
+  {
+    "id": 9,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Responsabilidad con la organización · nivel B",
+    "pregunta": "Sus entregas individuales están al día, pero varias áreas repiten una verificación que retrasa la atención. El objetivo del periodo es agilizar el trámite para los usuarios. ¿Cómo contribuye desde su función?",
+    "opciones": {
+      "a": "Ofrecer apoyo puntual a la oficina con mayor espera y retomar luego su esquema de trabajo habitual.",
+      "b": "Reducir el tiempo de sus propias verificaciones y publicar el avance en el tablero de su dependencia.",
+      "c": "Plantear al dueño del proceso cómo evitar la duplicación sin perder el control requerido.",
+      "d": "Comunicar a cada área la demora detectada y remitir las incidencias al finalizar el mes."
+    },
+    "respuesta": "c",
+    "explicacion": "Rebasa el cumplimiento personal: alinea su actuación con un objetivo institucional y canaliza una mejora del proceso compartido.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=7",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Responsabilidad con la organización, nivel B, p. 7 del PDF."
+  },
+  {
+    "id": 10,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Investigación · nivel B",
+    "pregunta": "Dos oficinas atribuyen devoluciones de expedientes a causas distintas. Hay registros y se puede entrevistar al personal. ¿Qué diseño conjunto produce evidencia para proponer mejoras?",
+    "opciones": {
+      "a": "Acordar una muestra de ambas oficinas, clasificar causas con un método común y cotejarlas en entrevistas.",
+      "b": "Comparar porcentajes agregados y ampliar la revisión solamente en la oficina que tenga más devoluciones.",
+      "c": "Redactar una explicación a partir del procedimiento vigente y pedir a las dos oficinas que la comenten.",
+      "d": "Consultar primero a los coordinadores y ordenar las causas según la frecuencia con que las mencionen."
+    },
+    "respuesta": "a",
+    "explicacion": "Un protocolo común y el contraste de fuentes permiten evaluar las hipótesis con un estudio acotado y comparativo.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=25",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Investigación, nivel B, p. 25 del PDF."
+  },
+  {
+    "id": 11,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Investigación · nivel B",
+    "pregunta": "Un registro no distingue si una alerta se resolvió o si solo se dejó de actualizar. La jefatura quiere una propuesta sustentada para mejorar ese sistema. ¿Qué plan es más informativo?",
+    "opciones": {
+      "a": "Solicitar a cada enlace territorial un listado de los casos que considera cerrados y consolidar las respuestas.",
+      "b": "Revisar la estructura del registro, añadir campos de cierre y proyectar el volumen de datos a capturar.",
+      "c": "Clasificar como resueltas las alertas sin novedades después del plazo de revisión y medir su frecuencia.",
+      "d": "Seleccionar con las regionales alertas sin novedades y verificar su estado real en los expedientes."
+    },
+    "respuesta": "d",
+    "explicacion": "Los expedientes permiten distinguir una alerta resuelta de otra que simplemente quedó sin actualizar. Añadir campos podría mejorar el sistema después, pero no resuelve todavía la incertidumbre.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=25",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Investigación, nivel B, p. 25 del PDF."
+  },
+  {
+    "id": 12,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Investigación · nivel B",
+    "pregunta": "Se quiere saber si una guía nueva reduce omisiones. Los expedientes posteriores se tramitaron en meses con menos carga y el tipo de casos también cambió. ¿Cuál es el mejor paso metodológico?",
+    "opciones": {
+      "a": "Encuestar al personal sobre facilidad de uso y tomarlo como indicador de reducción de omisiones.",
+      "b": "Ampliar la revisión de expedientes posteriores y comprobar que una mayoría usa la versión nueva.",
+      "c": "Diseñar con las oficinas una comparación por tipo de caso y carga, y documentar límites del análisis.",
+      "d": "Comparar los porcentajes globales y verificar con las oficinas que la guía llegó antes del cambio."
+    },
+    "respuesta": "c",
+    "explicacion": "Atiende factores alternativos que impedirían atribuir el cambio a la guía y hace explícito qué puede concluir el estudio.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=25",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Investigación, nivel B, p. 25 del PDF."
+  },
+  {
+    "id": 13,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Pensamiento conceptual · nivel A",
+    "pregunta": "En dos municipios aumentaron las alertas por deterioro del agua. En uno se duplicaron los puntos de monitoreo; en el otro cambiaron los vertimientos reportados. ¿Qué orientación técnica conviene incorporar en el informe?",
+    "opciones": {
+      "a": "Comparar las tasas actuales por población y ordenar los municipios para enfocar las visitas técnicas.",
+      "b": "Distinguir cambios de detección y posibles cambios reales de exposición, y fijar reglas para comparar series.",
+      "c": "Reunir toda la información disponible y solicitar confirmación escrita de los resultados reportados.",
+      "d": "Preparar un calendario de muestreos con fechas comunes y acordar los recursos de cada visita."
+    },
+    "respuesta": "b",
+    "explicacion": "Más puntos pueden aumentar la detección sin que el deterioro haya crecido. Un cambio en los vertimientos reportados tampoco prueba por sí solo un cambio real en la exposición; hay que comparar series equivalentes y contrastar los reportes.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=35",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Pensamiento conceptual, nivel A, p. 35 del PDF."
+  },
+  {
+    "id": 14,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Pensamiento conceptual · nivel A",
+    "pregunta": "Varios expedientes de traslado territorial presentan demoras. En unos falta una decisión y en otros ya se tomó, pero no llegó a quienes deben ejecutarla. ¿Cómo aclararía el problema antes de definir el seguimiento?",
+    "opciones": {
+      "a": "Ordenar los expedientes por antigüedad, destacar los más atrasados y asignar una fecha de revisión.",
+      "b": "Comparar la duración promedio por oficina para conocer dónde se concentra la demora más extensa.",
+      "c": "Solicitar reportes más detallados sobre cada gestión y unificar el formato de entrega de evidencias.",
+      "d": "Explicar la diferencia entre decisión y ejecución, y formular criterios de seguimiento para cada bloqueo."
+    },
+    "respuesta": "d",
+    "explicacion": "Un síntoma común puede tener mecanismos distintos. Diferenciarlos permite formular directrices específicas y evita aplicar la misma medida a todos los casos.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=35",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Pensamiento conceptual, nivel A, p. 35 del PDF."
+  },
+  {
+    "id": 15,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Pensamiento conceptual · nivel A",
+    "pregunta": "En una mesa preventiva, las entidades llaman «atendido» a tres cosas distintas: haber recibido, haber contestado y haber solucionado. El coordinador necesita que los informes de varias oficinas signifiquen lo mismo. ¿Qué haría?",
+    "opciones": {
+      "a": "Pedir a las oficinas que verifiquen sus registros y que reporten por escrito qué definición utilizan.",
+      "b": "Tomar como base el glosario del área con más expedientes y difundirlo en la próxima reunión.",
+      "c": "Diferenciar los tres estados y fijar reglas sobre qué evidencia permite avanzar de uno a otro.",
+      "d": "Establecer una fecha única para enviar los reportes y un repositorio que conserve sus versiones."
+    },
+    "respuesta": "c",
+    "explicacion": "Además de identificar términos, establece sus relaciones y un criterio compartido de interpretación aplicable a los informes.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=35",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Pensamiento conceptual, nivel A, p. 35 del PDF."
+  },
+  {
+    "id": 16,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Organización del trabajo · nivel B",
+    "pregunta": "En el segundo mes podrían coincidir dos audiencias y solo hay una persona habilitada para validar sus soportes. Las fechas aún se pueden acordar. ¿Cómo organizaría el trabajo?",
+    "opciones": {
+      "a": "Completar de inmediato los soportes que ya están disponibles y programar después los que falten.",
+      "b": "Asignar primero los borradores y esperar la confirmación de las audiencias antes de distribuir la validación.",
+      "c": "Entregar a la persona habilitada una lista priorizada y pedirle que reporte cada posible retraso.",
+      "d": "Modelar ambas fechas posibles, reservar tiempo de validación y preparar una secuencia alterna de entregas."
+    },
+    "respuesta": "d",
+    "explicacion": "Anticipa el cuello de botella, proyecta alternativas y ordena los recursos antes de que se confirme la simultaneidad.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=28",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Organización en el trabajo, nivel B, p. 28 del PDF."
+  },
+  {
+    "id": 17,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Cumplimiento de parámetros de trabajo · nivel B",
+    "pregunta": "Su equipo debe entregar un informe abierto y un anexo reservado. El procedimiento exige publicar el informe en el repositorio de consulta y entregar el anexo por el canal institucional restringido. ¿Qué pauta daría?",
+    "opciones": {
+      "a": "Enviar ambos por el canal restringido y entregar una copia del informe abierto si la solicitan.",
+      "b": "Publicar el informe en consulta y entregar el anexo solo por el canal restringido a sus destinatarios autorizados.",
+      "c": "Enviar el informe y el anexo juntos por el canal ordinario con una advertencia sobre circulación.",
+      "d": "Entregar primero el informe abierto y guardar el anexo hasta que el destinatario indique cómo recibirlo."
+    },
+    "respuesta": "b",
+    "explicacion": "Aplica ambas reglas: publica el informe en el repositorio de consulta y entrega el anexo por el canal restringido, con el registro que corresponda.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=12",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Cumplimiento de parámetros de trabajo, nivel B, p. 12 del PDF."
+  },
+  {
+    "id": 18,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Pensamiento conceptual · nivel A",
+    "pregunta": "Solicitudes sobre el mismo predio llegan a varias oficinas. Algunos registros corresponden a revisiones sucesivas y otros a expedientes distintos. El equipo necesita una directriz común para interpretar esos antecedentes. ¿Qué propuesta responde mejor?",
+    "opciones": {
+      "a": "Distinguir expediente, radicación y versión, y acordar cómo conciliar sus coincidencias.",
+      "b": "Consolidar los listados y priorizar la eliminación de filas con números de referencia repetidos.",
+      "c": "Asignar responsables para corregir cada listado y programar una revisión de avances con las oficinas.",
+      "d": "Solicitar a cada oficina otra matriz con los datos de origen, fecha y responsable del registro."
+    },
+    "respuesta": "a",
+    "explicacion": "Define las unidades de análisis, explica por qué pueden coincidir sin ser equivalentes y traduce esa distinción a una regla de conciliación.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=35",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Pensamiento conceptual, nivel A, p. 35 del PDF."
+  },
+  {
+    "id": 19,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Organización del trabajo · nivel B",
+    "pregunta": "El plan semestral prevé visitas de campo; en época de lluvias suelen cancelarse accesos. Parte de la revisión puede hacerse desde la sede. ¿Qué programación aprovecha mejor el semestre?",
+    "opciones": {
+      "a": "Escalonar las salidas antes y después de las lluvias y reservar revisión remota para posibles contingencias.",
+      "b": "Usar el promedio del semestre anterior para distribuir salidas y revisar mensualmente los incumplimientos.",
+      "c": "Mantener el orden mensual previsto y reasignar individualmente las visitas que deban cancelarse.",
+      "d": "Proponer que cada equipo priorice una zona y que reserve su tiempo de manera independiente."
+    },
+    "respuesta": "a",
+    "explicacion": "Usa un escenario futuro razonable para ordenar actividades y repartir el tiempo y los recursos en el mediano plazo.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=28",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Organización en el trabajo, nivel B, p. 28 del PDF."
+  },
+  {
+    "id": 20,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Cumplimiento de parámetros de trabajo · nivel B",
+    "pregunta": "El área documental exige un código para radicar; la revisión técnica advierte que el código sugerido no corresponde al asunto. Aún hay tiempo para corregir. ¿Cuál es la respuesta más ajustada?",
+    "opciones": {
+      "a": "Verificar la clasificación con las áreas responsables y completar la radicación con el código validado.",
+      "b": "Radicar con el código sugerido y dejar constancia de la observación técnica en los comentarios.",
+      "c": "Conservar el informe para revisión técnica y pedir que radicación utilice la categoría más amplia.",
+      "d": "Remitir el informe por correo al destinatario final y formalizar el expediente cuando se aclare el código."
+    },
+    "respuesta": "a",
+    "explicacion": "El objetivo no es saltar un control ni cumplirlo solo en apariencia: se concilian los requisitos técnicos y documentales antes de radicar.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=12",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Cumplimiento de parámetros de trabajo, nivel B, p. 12 del PDF."
+  },
+  {
+    "id": 21,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Orientación a resultados · nivel A",
+    "pregunta": "El tiempo medio de respuesta bajó, pero aumentaron las devoluciones por expedientes incompletos. El director pide superar el desempeño anterior. ¿Qué compromiso responde mejor al encargo?",
+    "opciones": {
+      "a": "Enfocar la próxima medición en expedientes completos para identificar la capacidad efectiva del equipo.",
+      "b": "Estandarizar la plantilla de entrega y conservar las metas mientras se completa otro ciclo de medición.",
+      "c": "Acordar metas de oportunidad y caída de devoluciones, con horas de revisión y seguimiento por corte.",
+      "d": "Escalonar las entregas por volumen y crear una agenda común para revisar el cumplimiento documental."
+    },
+    "respuesta": "c",
+    "explicacion": "Plantea una mejora medible en las dos caras del resultado: rapidez y calidad, y compromete capacidad para sostenerla.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=29",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Orientación a resultados, nivel A, p. 29 del PDF."
+  },
+  {
+    "id": 22,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Responsabilidad con la organización · nivel B",
+    "pregunta": "La unidad implementó una mejora solicitada por usuarios internos. Tras el primer mes, algunos errores reaparecen. ¿Qué haría para sostener el aporte a los objetivos comunes?",
+    "opciones": {
+      "a": "Explicar en el reporte que se implementó el cambio y tramitar cada falla como incidencia separada.",
+      "b": "Revisar la causa con las áreas usuarias y proponer un ajuste duradero, con seguimiento acordado.",
+      "c": "Reforzar la revisión individual de sus entregas y registrar los errores que ya logró evitar.",
+      "d": "Recordar por correo las instrucciones iniciales y pedir un nuevo informe al cabo de otro mes."
+    },
+    "respuesta": "b",
+    "explicacion": "El nivel B implica orientar el trabajo hacia los objetivos de la entidad y buscar de manera sostenida cómo mejorar procesos.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=7",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Responsabilidad con la organización, nivel B, p. 7 del PDF."
+  },
+  {
+    "id": 23,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Responsabilidad con la organización · nivel B",
+    "pregunta": "Los equipos de tierras y ambiente piden información similar a las comunidades en visitas separadas. La entidad quiere reducir cargas repetidas. ¿Qué actuación refleja mayor compromiso con ese objetivo?",
+    "opciones": {
+      "a": "Compartir el cronograma de visitas para que las comunidades conozcan con anticipación las dos solicitudes.",
+      "b": "Unificar en su propia visita las preguntas que hoy administra y reportar el tiempo que logró ahorrar.",
+      "c": "Ofrecer a ambas áreas una sesión para explicar qué formularios se aplican y cuándo se presentan.",
+      "d": "Acordar una sola recolección con ambos equipos y compartirla conforme a los requisitos de cada uno."
+    },
+    "respuesta": "d",
+    "explicacion": "La propuesta contribuye al objetivo institucional de reducir cargas repetidas y mantiene tanto los requisitos de cada área como sus reglas para compartir información.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=7",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Responsabilidad con la organización, nivel B, p. 7 del PDF."
+  },
+  {
+    "id": 24,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Competencias comportamentales",
+    "tema": "Investigación · nivel B",
+    "pregunta": "Una universidad propone colaborar en un estudio sobre barreras de acceso. La entidad necesita hallazgos útiles para rediseñar sus orientaciones. ¿Cómo aprovecharía esa cooperación?",
+    "opciones": {
+      "a": "Acordar una mesa de lectura en la que cada entidad presente sus informes y sus conclusiones previas.",
+      "b": "Definir juntos la pregunta, pilotear el instrumento y acordar qué evidencia utilizarán para evaluar barreras.",
+      "c": "Pedir a la universidad un informe externo y reservar al equipo interno la revisión final de recomendaciones.",
+      "d": "Solicitar a la universidad su cuestionario habitual y adoptarlo para poder comparar cifras con otras instituciones."
+    },
+    "respuesta": "b",
+    "explicacion": "El nivel B contempla diseñar estudios conjuntamente e incorporar o adaptar métodos útiles, no limitarse a intercambiar u ordenar informes.",
+    "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=25",
+    "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Investigación, nivel B, p. 25 del PDF."
+  }
+]

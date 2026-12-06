@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Separación entre instrucción y juzgamiento",
+    "pregunta": "La jefa de una oficina instruyó un expediente por irregularidades en una visita ambiental. Al pasar a juzgamiento se propone que ella firme el fallo y otro abogado haga el proyecto. ¿Qué cambio satisface la garantía de separación?",
+    "opciones": {
+      "a": "Conservar a la instructora como decisora y cambiar al profesional que proyecta.",
+      "b": "Asignar el juzgamiento a otro funcionario competente con independencia para decidir.",
+      "c": "Encargar el fallo a la instructora y reservar la separación para la apelación.",
+      "d": "Asignar el juzgamiento a un funcionario ajeno a la instrucción, pero no competente para conocer del caso."
+    },
+    "respuesta": "b",
+    "explicacion": "El juzgamiento corresponde a un funcionario competente, independiente e imparcial, distinto del instructor. Cambiar a quien proyecta el fallo no separa las funciones.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 12 (modificado por el art. 3 de la Ley 2094 de 2021)"
+  },
+  {
+    "id": 2,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Uso funcional de recursos",
+    "pregunta": "Un profesional tiene asignada una camioneta oficial para verificar predios rurales. Le piden usarla el domingo para transportar materiales de una obra doméstica, pagando el combustible. ¿Qué le corresponde hacer?",
+    "opciones": {
+      "a": "Autorizar el viaje privado si se repone el combustible antes del lunes.",
+      "b": "Prestar el vehículo si durante el recorrido se recoge un documento oficial.",
+      "c": "Permitir el traslado si no coincide con una visita rural ya programada.",
+      "d": "Reservar la camioneta para la finalidad oficial a la que fue asignada."
+    },
+    "respuesta": "d",
+    "explicacion": "Reponer combustible o viajar fuera del horario no transforma un traslado privado en un uso propio de la asignación.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 38.5"
+  },
+  {
+    "id": 3,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Solicitud indirecta de regalos",
+    "pregunta": "Durante una revisión contractual, un funcionario pide a un compañero que consiga del proveedor entradas a un concierto para él. El proveedor se niega. ¿Qué hecho es relevante para esta prohibición?",
+    "opciones": {
+      "a": "La petición transmitida por un tercero, aunque el beneficio no se entregue.",
+      "b": "El ingreso de las entradas al patrimonio de quien pidió la intervención.",
+      "c": "La aceptación del regalo por el compañero antes de hablar con el proveedor.",
+      "d": "La comunicación hecha personalmente por el funcionario al destinatario del favor."
+    },
+    "respuesta": "a",
+    "explicacion": "El numeral abarca la solicitud directa o indirecta. Para identificar la conducta de solicitar no se exige que el proveedor acceda.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 39.3"
+  },
+  {
+    "id": 4,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Inicio por queja de cualquier persona",
+    "pregunta": "Una vecina identificada aporta fechas y copias de actas sobre una posible alteración de registros de visitas oficiales. No participó en el trámite ni sufrió un daño directo. ¿Cómo debe valorarse su condición para recibir la queja?",
+    "opciones": {
+      "a": "La queja requiere que la vecina acredite una afectación personal frente al trámite.",
+      "b": "La vecina puede aportar documentos, pero necesita el aval de un servidor público.",
+      "c": "Su falta de perjuicio directo no impide que formule la queja disciplinaria.",
+      "d": "La vecina debe constituirse en parte del trámite para poder formular la queja."
+    },
+    "respuesta": "c",
+    "explicacion": "El artículo permite que cualquier persona formule la queja. La legitimación para presentarla no significa que se haya probado la falta.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 86, inciso primero"
+  },
+  {
+    "id": 5,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Custodia de documentación",
+    "pregunta": "La oficina debe mover por una reparación varios expedientes en papel con información de reclamantes. ¿Qué medida responde directamente al deber de custodia?",
+    "opciones": {
+      "a": "Inventariarlos al finalizar el traslado y mantener disponible la sala donde los dejarán.",
+      "b": "Delegar el traslado al contratista y pedirle que devuelva las cajas completas al archivo.",
+      "c": "Pedir a cada visitante que avise si encuentra documentos fuera del archivo.",
+      "d": "Inventariarlos antes de moverlos y verificar su entrega en un sitio seguro bajo custodia identificada."
+    },
+    "respuesta": "d",
+    "explicacion": "La custodia exige medidas que eviten pérdida, ocultamiento o uso indebido. El inventario y la asignación de responsables mantienen el control durante el traslado.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 38.6"
+  },
+  {
+    "id": 6,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Revisión del fallo sancionatorio",
+    "pregunta": "Un profesional solicita la revisión de su primer fallo sancionatorio en un procedimiento disciplinario ordinario. La oficina propone que el mismo funcionario vuelva a examinar el fondo como única revisión. ¿Qué garantía debe observar?",
+    "opciones": {
+      "a": "Permitir al mismo funcionario una revisión escrita con un asesor distinto.",
+      "b": "Asegurar la revisión por una autoridad distinta siguiendo el trámite de apelación.",
+      "c": "Enviar la decisión al instructor para que él confirme si procede mantenerla.",
+      "d": "Ofrecer una aclaración del fallo ante el funcionario que impuso la sanción."
+    },
+    "respuesta": "b",
+    "explicacion": "El primer fallo sancionatorio debe poder ser revisado por una autoridad diferente conforme al trámite previsto para la apelación. Una aclaración del mismo decisor no lo sustituye. Si el primer fallo lo profiere el Procurador General, la doble conformidad se tramita como indica el Código.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 12 (modificado por el art. 3 de la Ley 2094 de 2021)"
+  },
+  {
+    "id": 7,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Información anónima sin respaldo",
+    "pregunta": "Un mensaje sin remitente dice únicamente «en esa oficina hacen trampa». No identifica hechos, fechas o personas, ni aporta elementos verificables. Solo existe ese mensaje. ¿Qué conclusión corresponde según el artículo 86?",
+    "opciones": {
+      "a": "No iniciar la acción: ese anónimo no cumple los mínimos legales.",
+      "b": "Tramitarlo como si fuera el informe identificado de un servidor de la entidad.",
+      "c": "Abrir la investigación porque se mencionó el posible uso irregular del cargo.",
+      "d": "Abrir la investigación si el mensaje llega por el formulario institucional."
+    },
+    "respuesta": "a",
+    "explicacion": "Un anónimo absolutamente inconcreto no alcanza los mínimos legales, y recibirlo por un canal institucional no cambia eso. Sin indicios adicionales en el caso, corresponde inhibirse de iniciar la actuación conforme al artículo 209.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, arts. 86, inciso primero, y 209"
+  },
+  {
+    "id": 8,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Retención de peticiones",
+    "pregunta": "Un servidor recibe una petición respetuosa que sabe que corresponde a otra dependencia. Deja el escrito en un cajón, sin remitirlo, para evitar que se conozca antes de una visita de control. ¿Qué conducta describe mejor el numeral aplicable?",
+    "opciones": {
+      "a": "Omitir el reparto obligatorio entre funcionarios habilitados para fallar.",
+      "b": "Facilitar que una persona ajena consulte documentos sujetos a control.",
+      "c": "Retener una petición en vez de dirigirla a quien corresponde conocerla.",
+      "d": "Ausentarse sin justificación de una diligencia fijada por la autoridad."
+    },
+    "respuesta": "c",
+    "explicacion": "El numeral 8 comprende retener peticiones o desviarlas a quien no debe conocerlas. Que el fondo corresponda a otra dependencia no justifica guardarla sin trámite.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 39.8"
+  },
+  {
+    "id": 9,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Orden de entrada y urgencia",
+    "pregunta": "En una dependencia de tierras hay dos asuntos ordinarios. Surge un tercero con urgencia manifiesta acreditada en el expediente y no hay una regla especial contraria. ¿Cómo puede ordenar el despacho?",
+    "opciones": {
+      "a": "Mantener el orden de ingreso hasta que exista una prelación expresamente fijada por ley.",
+      "b": "Resolver primero la urgencia acreditada y mantener el orden de los asuntos ordinarios.",
+      "c": "Priorizar primero el expediente ordinario que tenga menos documentos para revisar.",
+      "d": "Tener por prioritario el último asunto que haya recomendado el jefe de la dependencia."
+    },
+    "respuesta": "b",
+    "explicacion": "La regla ordinaria es resolver por orden de ingreso. El artículo contempla dos excepciones: prelación legal o urgencia manifiesta.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 38.13"
+  },
+  {
+    "id": 10,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Información creíble sin queja",
+    "pregunta": "En un informe público de auditoría se individualizan actuaciones, fechas y varios soportes de una posible irregularidad. Nadie ha formulado queja. ¿Qué puede valorar la autoridad disciplinaria competente?",
+    "opciones": {
+      "a": "Valorar el informe una vez que la autoridad auditora certifique la ocurrencia de la falta disciplinaria.",
+      "b": "Tratar sus hallazgos como prueba suficiente de responsabilidad por provenir de un órgano de auditoría.",
+      "c": "Actuar solo de oficio, sin incorporar al expediente la información aportada por la auditoría.",
+      "d": "Valorar el informe como fuente creíble para examinar la posible irregularidad, sin exigir que una persona presente queja."
+    },
+    "respuesta": "d",
+    "explicacion": "La autoridad puede valorar el informe como información creíble sin esperar una queja. Su origen no convierte los hallazgos en prueba suficiente de responsabilidad: su mérito debe evaluarse.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 86, inciso primero"
+  },
+  {
+    "id": 11,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Vínculo de crédito con interesado",
+    "pregunta": "Quien tramita una actuación tiene a su cargo el expediente de una empresa y acepta un préstamo personal de su apoderado. Las cuotas y los intereses quedan por escrito. ¿Qué importa para este numeral?",
+    "opciones": {
+      "a": "El préstamo quedó documentado y se pactó a la tasa que normalmente cobra el mercado.",
+      "b": "El dinero salió del patrimonio del apoderado y no de la cuenta de la empresa.",
+      "c": "Se volvió deudor del apoderado de una persona interesada en un asunto a su cargo.",
+      "d": "Todavía no ha vencido la primera cuota pactada en el acuerdo de préstamo."
+    },
+    "respuesta": "c",
+    "explicacion": "El numeral abarca quedar como acreedor o deudor frente a interesados y sus apoderados, entre otros. Formalizar el contrato no elimina ese vínculo.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 39.10"
+  },
+  {
+    "id": 12,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Imparcialidad del juzgador",
+    "pregunta": "La autoridad instructora propone un esquema en el que un funcionario distinto firma el fallo, pero solo puede hacerlo si ella aprueba la decisión de fondo. ¿Por qué no basta ese esquema?",
+    "opciones": {
+      "a": "El juzgador debe ser distinto, competente e independiente al decidir.",
+      "b": "El único requisito que falta es que firme además un funcionario de otra entidad.",
+      "c": "La aprobación del fondo solo corresponde al equipo que recaudó las pruebas.",
+      "d": "Es suficiente que firme el funcionario que no practicó personalmente las pruebas."
+    },
+    "respuesta": "a",
+    "explicacion": "La separación no se agota en dos firmas: el artículo exige un juzgador independiente, imparcial y autónomo. El instructor no puede condicionar su decisión de fondo.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 12 (modificado por el art. 3 de la Ley 2094 de 2021)"
+  },
+  {
+    "id": 13,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Colaboración con autoridad competente",
+    "pregunta": "Un representante del Ministerio Público, acreditado y competente para una actuación, solicita examinar en la entidad los libros de registro pertinentes. No hay una reserva legal que impida el acceso. ¿Qué corresponde al responsable?",
+    "opciones": {
+      "a": "Posponer el examen hasta que el representante formule una queja disciplinaria.",
+      "b": "Enviar un resumen de los registros sin permitir examinar los documentos pertinentes.",
+      "c": "Diferir la consulta hasta que el responsable termine su informe de gestión.",
+      "d": "Permitir el acceso inmediato y facilitar el examen de los registros pertinentes."
+    },
+    "respuesta": "d",
+    "explicacion": "El numeral 17 exige facilitar a las autoridades competentes acceso inmediato y colaboración respecto de los lugares y registros de sus actuaciones.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 38.17"
+  },
+  {
+    "id": 14,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Acceso de persona no autorizada",
+    "pregunta": "Un conocido de un servidor le pide consultar un expediente que contiene datos personales de reclamantes. No tiene autorización de acceso y no se va a llevar copias. ¿Qué debe considerar el servidor?",
+    "opciones": {
+      "a": "La prohibición empieza si el visitante retira el expediente del archivo institucional.",
+      "b": "La prohibición de exhibirle el expediente aplica aunque la consulta sea presencial y sin copias.",
+      "c": "La exhibición es admisible desde que la consulta quede anotada en un registro.",
+      "d": "El servidor puede autorizar la consulta por su cuenta mientras conserve la custodia."
+    },
+    "respuesta": "b",
+    "explicacion": "El numeral 18 cubre dar acceso o exhibir a una persona no autorizada. Registrar la visita o impedir copias no convierte ese acceso en autorizado.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 39.18"
+  },
+  {
+    "id": 15,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Asunción preferente de una actuación",
+    "pregunta": "El disciplinado pide que la Procuraduría asuma un expediente iniciado por otro organismo y aporta razones y soportes sobre una posible violación al debido proceso. ¿Cuál es el efecto inmediato de la petición?",
+    "opciones": {
+      "a": "El expediente cambia de autoridad al radicar la petición con los documentos de respaldo.",
+      "b": "El organismo suspende su actuación mientras la Procuraduría evalúa si asume el expediente.",
+      "c": "La Procuraduría puede valorar la petición; solo asume mediante decisión motivada del funcionario competente.",
+      "d": "El titular del organismo adopta la decisión final sobre si la Procuraduría recibe el caso."
+    },
+    "respuesta": "c",
+    "explicacion": "La petición sustentada puede dar lugar a la valoración de la Procuraduría, pero no suspende ni desplaza automáticamente la competencia del organismo. Esos efectos aparecen si el funcionario competente decide asumir mediante decisión motivada.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 86, inciso segundo"
+  },
+  {
+    "id": 16,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Motivación exigida por ley",
+    "pregunta": "El profesional proyecta una decisión que por ley debe motivarse. El formato usado por la dependencia trae solo una casilla para seleccionar el resultado. ¿Qué debe agregar?",
+    "opciones": {
+      "a": "Las razones de hecho y de derecho que expliquen la decisión adoptada.",
+      "b": "La firma de un segundo servidor en lugar de explicar el sentido de la decisión.",
+      "c": "Una remisión general al expediente, sin identificar qué hechos y normas sustentan el resultado.",
+      "d": "Un aviso al interesado para que solicite las razones si quiere controvertirla."
+    },
+    "respuesta": "a",
+    "explicacion": "El deber de motivación se aplica a las decisiones para las que la ley lo exige. Un formato abreviado no elimina la obligación de expresar sus razones.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 38.14"
+  },
+  {
+    "id": 17,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Reparto obligatorio",
+    "pregunta": "Un superior pide asignar a dedo un expediente a un despacho afín pese a que la regla aplicable exige reparto y no autoriza excepción. ¿Qué conducta específica debe evitar quien gestiona la asignación?",
+    "opciones": {
+      "a": "Devolver el expediente al mecanismo de reparto con sus datos completos.",
+      "b": "Dejar constancia de la asignación que resulte del reparto reglamentario.",
+      "c": "Verificar que el despacho que recibió el reparto tenga competencia para conocer.",
+      "d": "Saltarse el reparto o manipularlo para producir una asignación predeterminada."
+    },
+    "respuesta": "d",
+    "explicacion": "El numeral 25 prohíbe omitir el reparto cuando sea obligatorio o efectuarlo de manera irregular.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 39.25"
+  },
+  {
+    "id": 18,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Preferencia de la personería",
+    "pregunta": "Una personería distrital y la administración del distrito tienen competencia para investigar a un servidor distrital de planta. No se aplica ningún régimen especial. ¿Qué relación establece el artículo 86?",
+    "opciones": {
+      "a": "La administración distrital tiene preferencia frente a su personería por jerarquía.",
+      "b": "Las dos autoridades deben continuar el trámite y firmar juntas la decisión.",
+      "c": "La personería tiene competencia preferente frente a la administración distrital.",
+      "d": "Tiene preferencia la primera dependencia que reciba una copia de la queja."
+    },
+    "respuesta": "c",
+    "explicacion": "El último inciso reconoce la preferencia de los personeros frente a las administraciones municipales o distritales. No se trata de una regla de doble trámite ni de mera prioridad cronológica.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 86, inciso final"
+  },
+  {
+    "id": 19,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Lo sustancial y las garantías",
+    "pregunta": "En un juzgamiento proponen omitir una etapa que la ley exige para ejercer defensa, alegando que el fondo está claro y que lo sustancial prevalece. ¿Cómo interpretar el artículo 12?",
+    "opciones": {
+      "a": "Dar prevalencia al fondo sin suprimir una etapa legal que protege la defensa.",
+      "b": "Omitir el trámite si el juzgador considera concluyentes las pruebas del expediente.",
+      "c": "Sustituir la etapa por una reseña de pruebas del instructor, sin abrir el momento previsto para controvertirlas.",
+      "d": "Omitir la etapa y ofrecer la revisión del fallo como único espacio de defensa."
+    },
+    "respuesta": "a",
+    "explicacion": "El artículo exige observar las reglas del procedimiento tanto en su forma como en su finalidad. La prevalencia de lo sustancial no justifica sacrificar una garantía de defensa.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 12 (modificado por el art. 3 de la Ley 2094 de 2021)"
+  },
+  {
+    "id": 20,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Continuidad tras asumir el expediente",
+    "pregunta": "La Procuraduría ya avocó el conocimiento mediante una decisión motivada. El organismo de origen propone seguir investigando para que la Procuraduría intervenga solo al final. ¿Cómo se distribuye el trámite?",
+    "opciones": {
+      "a": "El organismo termina la instrucción; la Procuraduría recibe el expediente únicamente para dictar fallo.",
+      "b": "El organismo suspende y remite; la Procuraduría tramita hasta la decisión final.",
+      "c": "Las dos autoridades investigan en paralelo; la Procuraduría incorpora las diligencias tras decidir.",
+      "d": "El organismo continúa hasta el fallo; la Procuraduría interviene únicamente como autoridad de revisión."
+    },
+    "respuesta": "b",
+    "explicacion": "Al asumir la Procuraduría, el organismo debe suspender su actuación, informar previamente al jefe y dejar constancia; la Procuraduría tramita el asunto hasta la decisión final.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm",
+    "referencia_normativa": "Ley 1952 de 2019, art. 86, incisos segundo y tercero"
+  }
+]

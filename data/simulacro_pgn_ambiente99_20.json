@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "SINA: organizaciones comunitarias",
+    "pregunta": "Una asociación barrial que monitorea una quebrada pide que su labor se refleje en el mapa local del SINA. El borrador la excluye porque no es entidad estatal. ¿Cómo corregirlo?",
+    "opciones": {
+      "a": "Incluirla solo si tiene delegación formal para decidir permisos ambientales.",
+      "b": "Incluirla entre las organizaciones comunitarias que atienden problemas ambientales.",
+      "c": "Mantenerla fuera y registrar únicamente a las autoridades con funciones de control.",
+      "d": "Registrarla como entidad estatal por colaborar con un programa municipal."
+    },
+    "respuesta": "b",
+    "explicacion": "El SINA incluye organizaciones comunitarias y no gubernamentales relacionadas con los problemas ambientales, además de las entidades estatales. Participar en el sistema no equivale a ejercer potestades públicas.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 4, nums. 3–4"
+  },
+  {
+    "id": 2,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "SINA: información e investigación",
+    "pregunta": "Un laboratorio privado produce datos hidrológicos para distintos usuarios. Durante una caracterización institucional se discute por qué podría aparecer en el SINA. ¿Qué criterio aplica?",
+    "opciones": {
+      "a": "Ser beneficiario de una concesión de agua gestionada por una autoridad regional.",
+      "b": "Pertenecer a una secretaría departamental con funciones de planeación territorial.",
+      "c": "Financiar estudios estatales mediante una contribución obligatoria anual.",
+      "d": "Producir información ambiental, aunque no sea una entidad pública."
+    },
+    "respuesta": "d",
+    "explicacion": "Las entidades públicas, privadas o mixtas que generan información o realizan investigación o desarrollo tecnológico ambiental forman parte de los componentes del SINA.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 4, num. 6"
+  },
+  {
+    "id": 3,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "SINA: recursos para recuperación",
+    "pregunta": "Un informe sobre la recuperación de un humedal registra entidades y programas, pero omite las fuentes y recursos económicos destinados a sostener el trabajo. ¿Cómo se deben tratar?",
+    "opciones": {
+      "a": "Incluirlos como componente económico del SINA para manejo y recuperación.",
+      "b": "Registrarlos como condiciones individuales de una licencia ya otorgada.",
+      "c": "Considerarlos externos al SINA porque corresponden a gestión presupuestal.",
+      "d": "Clasificarlos como integrantes del nivel municipal de la jerarquía ambiental."
+    },
+    "respuesta": "a",
+    "explicacion": "El componente financiero comprende fuentes y recursos económicos para manejo y recuperación ambiental. No se confunde con las entidades que ejecutan los recursos.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 4, num. 5"
+  },
+  {
+    "id": 4,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "SINA: jerarquía institucional",
+    "pregunta": "Al organizar una guía sobre el orden descendente previsto para el SINA, el equipo propone cuatro esquemas. ¿Cuál reproduce el orden del artículo 4?",
+    "opciones": {
+      "a": "Ministerio, departamentos, corporaciones autónomas regionales, distritos o municipios.",
+      "b": "Corporaciones autónomas regionales, Ministerio, departamentos, distritos o municipios.",
+      "c": "Ministerio, corporaciones autónomas regionales, departamentos, distritos o municipios.",
+      "d": "Ministerio, corporaciones autónomas regionales, distritos o municipios, departamentos."
+    },
+    "respuesta": "c",
+    "explicacion": "Ese es el orden señalado en el parágrafo. La jerarquía del sistema no reemplaza la norma específica que asigna cada competencia.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 4, parágrafo"
+  },
+  {
+    "id": 5,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "CAR: coherencia entre planes",
+    "pregunta": "Tres municipios de una misma jurisdicción preparan planes ambientales incompatibles para un corredor ecológico compartido. ¿Qué papel debe asumir la CAR en la preparación de esos planes?",
+    "opciones": {
+      "a": "Sustituir los planes de los municipios por un acto de aprobación regional.",
+      "b": "Limitarse a recopilar los planes cuando cada municipio termine su ejecución.",
+      "c": "Trasladar la preparación de los planes ambientales a la autoridad minera nacional.",
+      "d": "Coordinar la preparación con las entidades y asesorarlas para armonizar sus medidas."
+    },
+    "respuesta": "d",
+    "explicacion": "El numeral 4 asigna a la CAR coordinación y asesoría durante la preparación, con miras a dar coherencia a políticas y acciones de las entidades territoriales.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 31, num. 4"
+  },
+  {
+    "id": 6,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "CAR: ordenamiento territorial",
+    "pregunta": "En la revisión del ordenamiento territorial se debe incorporar información ambiental sobre una zona de recarga. ¿Cómo interviene la CAR conforme al numeral 5?",
+    "opciones": {
+      "a": "Delegar la valoración ambiental al equipo municipal que prepara el plan.",
+      "b": "Participar con los demás órganos para incorporar el factor ambiental.",
+      "c": "Aprobar directamente la zonificación municipal en reemplazo del concejo.",
+      "d": "Intervenir cuando el municipio empiece a ejecutar el plan adoptado."
+    },
+    "respuesta": "b",
+    "explicacion": "El numeral 5 le asigna participar en los procesos de planificación y ordenamiento con los órganos competentes, no sustituirlos.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 31, num. 5"
+  },
+  {
+    "id": 7,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "CAR: límites ambientales",
+    "pregunta": "Un sector productivo pide a la CAR admitir, en su jurisdicción, una descarga más contaminante que la permitida por el límite nacional del Ministerio. ¿Qué regla debe aplicar?",
+    "opciones": {
+      "a": "No puede fijar un límite regional menos estricto que el ministerial.",
+      "b": "Puede flexibilizar el límite si conserva la misma frecuencia de monitoreo.",
+      "c": "Puede excederlo si los municipios afectados aprueban por unanimidad.",
+      "d": "Puede sustituirlo por un compromiso de reducción sin tope cuantitativo."
+    },
+    "respuesta": "a",
+    "explicacion": "Conforme al numeral 10, la CAR puede regular en su jurisdicción, pero sus límites, restricciones y regulaciones no pueden ser menos estrictos que los definidos por el Ministerio.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 31, num. 10"
+  },
+  {
+    "id": 8,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "CAR: concesión de agua",
+    "pregunta": "Una asociación rural quiere captar de forma permanente agua de una quebrada para abastecer un sistema de riego. El proyecto no requiere licencia ambiental y está en jurisdicción de la CAR. ¿Qué debe resolver la corporación para autorizar la captación?",
+    "opciones": {
+      "a": "Una autorización de ocupación de cauce, aunque no se intervenga su lecho.",
+      "b": "Un permiso de vertimientos que determine cuánto puede captar la asociación.",
+      "c": "Resolver la solicitud de concesión para el uso del agua superficial.",
+      "d": "Un permiso de prospección de aguas para el caudal superficial solicitado."
+    },
+    "respuesta": "c",
+    "explicacion": "El numeral 9 incluye el otorgamiento de concesiones de aguas superficiales y subterráneas entre las funciones de la CAR. No se trata de un permiso de construcción ni de un título minero.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 31, num. 9"
+  },
+  {
+    "id": 9,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "CAR: seguimiento de vertimientos",
+    "pregunta": "Vecinos documentan descargas líquidas repetidas de un establecimiento no sujeto a licencia ambiental nacional. Se confirmó la jurisdicción de la CAR. ¿Qué función responde al caso?",
+    "opciones": {
+      "a": "Verificar solo el registro mercantil y la titularidad del establecimiento.",
+      "b": "Tramitar una concesión de agua sin examinar las descargas documentadas.",
+      "c": "Emitir un concepto de ordenamiento sin ejercer vigilancia sobre las descargas.",
+      "d": "Evaluar y hacer seguimiento ambiental del vertimiento y del uso del recurso."
+    },
+    "respuesta": "d",
+    "explicacion": "La evaluación, control y seguimiento de vertimientos y usos del agua está contemplada en el numeral 12. No depende de que el caso tenga licencia ambiental nacional.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 31, num. 12"
+  },
+  {
+    "id": 10,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "CAR: participación comunitaria",
+    "pregunta": "Durante un programa de restauración, un comité pide que la comunidad se vincule desde el diseño. El operador propone invitarla solo a la inauguración. ¿Qué actuación cumple mejor la función de la CAR?",
+    "opciones": {
+      "a": "Convocar a la comunidad solo para informar la decisión ya adoptada.",
+      "b": "Asignar a la comunidad la decisión final sobre los permisos del proyecto.",
+      "c": "Promover su participación durante el desarrollo del programa de restauración.",
+      "d": "Encomendar a la comunidad la inspección con potestad de sancionar."
+    },
+    "respuesta": "c",
+    "explicacion": "El numeral 3 dispone que la CAR promueva y desarrolle la participación comunitaria en programas ambientales. Esto no traslada a la comunidad competencias sancionatorias o de licenciamiento.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 31, num. 3"
+  },
+  {
+    "id": 11,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "CAR: investigación ambiental",
+    "pregunta": "La CAR quiere identificar por qué disminuyó una especie nativa pese a que el ecosistema mantiene su extensión. Una universidad y un instituto científico ofrecen aportar datos. ¿Qué actuación encaja en el numeral 7 del artículo 31?",
+    "opciones": {
+      "a": "Encargar el diagnóstico al municipio, pues la CAR se limita a divulgarlo.",
+      "b": "Condicionar el estudio científico a que exista un permiso en trámite.",
+      "c": "Promover un estudio con organismos y entidades de apoyo científico del SINA.",
+      "d": "Excluir al instituto porque la investigación solo corresponde a la CAR."
+    },
+    "respuesta": "c",
+    "explicacion": "La CAR puede promover y realizar estudios ambientales junto a los organismos nacionales y entidades de apoyo técnico y científico del SINA.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 31, num. 7"
+  },
+  {
+    "id": 12,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "CAR: riesgo en cauces",
+    "pregunta": "Un municipio enfrenta erosión creciente y alto riesgo de inundación en un sector urbano. Solicita apoyo a la CAR. ¿Qué oferta se ajusta al numeral 23?",
+    "opciones": {
+      "a": "Coordinar prevención y apoyar manejo de cauces y control de erosión.",
+      "b": "Asumir en exclusiva el mando de todos los organismos de emergencia.",
+      "c": "Reemplazar la gestión ambiental con el solo inventario de viviendas en riesgo.",
+      "d": "Transferir todo el asunto al organismo de socorro sin acompañamiento técnico."
+    },
+    "respuesta": "a",
+    "explicacion": "La CAR analiza y apoya la prevención y atención ambiental de emergencias en coordinación con otras autoridades. El manejo de cauces y la erosión son ejemplos de programas concertados con municipios.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 31, num. 23"
+  },
+  {
+    "id": 13,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Licencia: deterioro grave potencial",
+    "pregunta": "Una obra figura entre las actividades que requieren licencia según la reglamentación y puede causar deterioro grave. El promotor alega que no hay obligación mientras no ocurra el daño. ¿Cuál criterio procede?",
+    "opciones": {
+      "a": "La licencia se exige solo si una medición acredita daño ambiental irreversible.",
+      "b": "El riesgo se estudia únicamente después de que la obra inicie operaciones.",
+      "c": "El permiso ambiental depende exclusivamente de la oposición de los vecinos.",
+      "d": "En el supuesto reglado, basta la posibilidad de deterioro grave."
+    },
+    "respuesta": "d",
+    "explicacion": "El artículo 49 se refiere a la posibilidad de causar deterioro grave o alteraciones relevantes del paisaje, conforme a ley y reglamentos. No exige esperar a que el daño se materialice.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 49"
+  },
+  {
+    "id": 14,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Licencia: impacto paisajístico",
+    "pregunta": "Una infraestructura listada para licenciamiento alteraría de forma notoria un paisaje. La ingeniería evita descargas líquidas y el promotor pide excluir el trámite. ¿Cuál criterio se aplica?",
+    "opciones": {
+      "a": "El supuesto solo se activa si se acredita deterioro grave de un recurso natural.",
+      "b": "La modificación considerable del paisaje puede sustentar la exigencia de licencia.",
+      "c": "La alteración del paisaje debe evaluarse como parte de un vertimiento autorizado.",
+      "d": "El impacto visual se tramita con el municipio, que sustituye la licencia ambiental."
+    },
+    "respuesta": "b",
+    "explicacion": "El artículo 49 contempla las modificaciones considerables o notorias del paisaje como supuesto distinto del deterioro grave. La ausencia de vertimientos no descarta ese supuesto.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 49"
+  },
+  {
+    "id": 15,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Licencia: condiciones obligatorias",
+    "pregunta": "Tras recibir una licencia, una empresa informa que aplicará por decisión propia solo las medidas de mitigación. La licencia también fija compensación y manejo. ¿Qué se debe señalar?",
+    "opciones": {
+      "a": "La autorización queda sujeta a cumplir los requisitos ambientales establecidos.",
+      "b": "Las condiciones se activan solo si después aparece daño no previsto.",
+      "c": "El titular elige las medidas que aplica según el costo de ejecutar cada una.",
+      "d": "La única obligación de la licencia es construir en la localización aprobada."
+    },
+    "respuesta": "a",
+    "explicacion": "La autorización es condicionada. El artículo 50 menciona prevención, mitigación, corrección, compensación y manejo de efectos según los requisitos definidos en la licencia.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 50"
+  },
+  {
+    "id": 16,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Licencia: acto frente a documentos de soporte",
+    "pregunta": "Una empresa recibe un estudio de impacto, un memo con recomendación favorable y una certificación de uso del suelo. Quiere iniciar obras y pide verificar si ya tiene licencia. ¿Qué debe buscarse en el expediente?",
+    "opciones": {
+      "a": "La aprobación del estudio de impacto por el equipo técnico que lo evaluó.",
+      "b": "La resolución de la autoridad competente que autoriza y establece condiciones.",
+      "c": "El memo favorable que recomienda aprobar el trámite de la obra.",
+      "d": "La certificación urbanística que autoriza el uso del suelo para el proyecto."
+    },
+    "respuesta": "b",
+    "explicacion": "La licencia es la autorización otorgada por la autoridad ambiental competente. Un estudio, concepto o certificación de soporte no sustituye esa autorización.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 50"
+  },
+  {
+    "id": 17,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "EIA: responsabilidad de presentación",
+    "pregunta": "Una empresa sostiene que no debe allegar el estudio de impacto ambiental porque la autoridad puede levantar por su cuenta la información del proyecto. ¿A quién corresponde presentarlo?",
+    "opciones": {
+      "a": "A la autoridad competente, antes de recibir cualquier solicitud del interesado.",
+      "b": "Al municipio, como anexo obligatorio del certificado de uso del suelo.",
+      "c": "Al interventor de obra, una vez se encuentre autorizado el proyecto.",
+      "d": "Al interesado en obtener la licencia, ante la autoridad competente."
+    },
+    "respuesta": "d",
+    "explicacion": "El estudio es el conjunto de información que el interesado debe entregar a la autoridad ambiental competente para la evaluación de la licencia.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 57"
+  },
+  {
+    "id": 18,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "EIA: medios y evaluación",
+    "pregunta": "Un estudio contiene mapas y listados de especies y fuentes de agua. Anexa un censo municipal, pero no describe el acceso de los hogares al área intervenida. ¿Qué complemento atiende el vacío de evaluación?",
+    "opciones": {
+      "a": "Ampliar el censo municipal sin relacionarlo con el área de intervención.",
+      "b": "Detallar la composición del suelo donde se ubican las obras proyectadas.",
+      "c": "Caracterizar a los hogares expuestos y evaluar los efectos sobre ellos.",
+      "d": "Medir la variación estacional del caudal en las fuentes ya registradas."
+    },
+    "respuesta": "c",
+    "explicacion": "El artículo 57 exige información de los elementos abióticos, bióticos y socioeconómicos potencialmente afectados, además de la evaluación de impactos. Registrar fauna y agua no cubre por sí solo el componente social.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 57"
+  },
+  {
+    "id": 19,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "EIA: manejo de impactos",
+    "pregunta": "La evaluación prevé pérdida de cobertura y deterioro temporal de suelos. El estudio describe estos efectos, pero no formula cómo manejarlos. ¿Qué debe agregarse?",
+    "opciones": {
+      "a": "El cronograma de inversiones, sin especificar medidas para los impactos previstos.",
+      "b": "El diseño de las medidas de manejo de impactos y el plan de manejo ambiental.",
+      "c": "El análisis de alternativas de localización, sin definir acciones para el proyecto.",
+      "d": "El programa de monitoreo de suelos y cobertura, sin medidas de manejo."
+    },
+    "respuesta": "b",
+    "explicacion": "El inventario de impactos es insuficiente. El artículo 57 exige diseño de planes de prevención, mitigación, corrección y compensación, además del plan de manejo de la obra o actividad.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 57"
+  },
+  {
+    "id": 20,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "EIA: ausencia de términos genéricos",
+    "pregunta": "El interesado radica una solicitud de términos de referencia específicos para elaborar el EIA porque no existen términos genéricos aplicables. ¿Qué plazo tiene la autoridad ambiental según el artículo 57?",
+    "opciones": {
+      "a": "Quince días hábiles siguientes a la radicación de la solicitud.",
+      "b": "Quince días calendario siguientes a la radicación de la solicitud.",
+      "c": "Treinta días hábiles siguientes a la radicación de la solicitud.",
+      "d": "Veinte días hábiles siguientes a la radicación de la solicitud."
+    },
+    "respuesta": "a",
+    "explicacion": "El Ministerio expide términos genéricos; en su ausencia, la autoridad ambiental fija los específicos dentro de los 15 días hábiles siguientes a la radicación de la solicitud.",
+    "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 57"
+  }
+]

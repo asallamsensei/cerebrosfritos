@@ -501,6 +501,11 @@ h1{
   <div id="estudianteNombre" class="estudiante-nombre"></div>
 </header>
 
+  <div id="avisoConflictoProgreso" class="card main-card hidden" style="margin-bottom:14px;" role="alert">
+    <p class="instrucciones">El avance se guardó en otra pestaña. Esta pestaña ya no puede sobrescribirlo. Recarga la página y abre de nuevo el mismo simulacro para continuar el intento más reciente.</p>
+    <button class="btn btn-ghost" type="button" onclick="location.reload()">Recargar</button>
+  </div>
+
   <div id="controlesRepaso" class="card main-card hidden" style="margin-bottom:14px;" aria-live="polite">
     <p id="avisoRepaso" class="instrucciones"></p>
     <button class="btn btn-ghost" type="button" onclick="volverResultadoInicial()">Volver al resultado inicial</button>
@@ -590,7 +595,7 @@ h1{
           Aquí aparecerá el análisis de tu resultado.
         </div>
 
-        <button class="btn" id="btnRepetirFinal" type="button" onclick="reiniciarSimulacro()">
+        <button class="btn" id="btnRepetirFinal" type="button" onclick="confirmarReinicioManual()">
           Repetir simulacro
         </button>
         <button class="btn btn-ghost hidden" id="btnRepasarFallos" type="button" onclick="iniciarRepasoFallos()">Repasar fallos</button>
@@ -645,7 +650,7 @@ h1{
       </div>
 
       <div class="side-block">
-        <button class="btn btn-ghost" style="width:100%;" type="button" onclick="reiniciarSimulacro()">
+        <button class="btn btn-ghost" style="width:100%;" type="button" onclick="confirmarReinicioManual()">
           Reiniciar
         </button>
       </div>
@@ -741,6 +746,36 @@ let finExamen = null;
 let intervaloReloj = null;
 let claveAccesoActual = null;
 const PREFIJO_PROGRESO = "asallam_simulacro_progreso_v1:";
+let copiaProgresoGuardada = null;
+let progresoEnConflicto = false;
+
+function esBancoProcuraduria(){
+  return !!(accesoActual?.esPGN142 || accesoActual?.esCPACA1437 ||
+    accesoActual?.esPreventiva132 || accesoActual?.esPGNTematico);
+}
+
+function avisarConflictoProgreso(){
+  progresoEnConflicto = true;
+  const aviso = document.getElementById("avisoConflictoProgreso");
+  aviso.classList.remove("hidden");
+  mostrarEstadoGuardado("No se sobrescribió el avance de la otra pestaña.");
+}
+
+function comprobarCopiaDeProgreso(){
+  if(!esBancoProcuraduria()) return true;
+  if(progresoEnConflicto) return false;
+  if(localStorage.getItem(claveProgreso()) !== copiaProgresoGuardada){
+    avisarConflictoProgreso();
+    return false;
+  }
+  return true;
+}
+
+window.addEventListener("storage", e => {
+  if(!claveAccesoActual || !esBancoProcuraduria() || e.storageArea !== localStorage) return;
+  if(e.key !== null && e.key !== claveProgreso()) return;
+  try{ comprobarCopiaDeProgreso(); }catch{}
+});
 
 function claveProgreso(){
   return `${PREFIJO_PROGRESO}${claveAccesoActual || "simulacro"}`;
@@ -762,7 +797,12 @@ function guardarProgreso(avisar = false){
     finExamen
   };
   try{
-    localStorage.setItem(claveProgreso(), JSON.stringify(progreso));
+    const serializado = JSON.stringify(progreso);
+    if(!comprobarCopiaDeProgreso()) return false;
+    if(!esBancoProcuraduria() || serializado !== copiaProgresoGuardada){
+      localStorage.setItem(claveProgreso(), serializado);
+      copiaProgresoGuardada = serializado;
+    }
     if(avisar) mostrarEstadoGuardado("Progreso guardado en este navegador.");
     return true;
   }catch{
@@ -787,7 +827,8 @@ function guardarProgresoManual(){
 function cargarProgresoGuardado(){
   if(!claveAccesoActual) return null;
   try{
-    const progreso = JSON.parse(localStorage.getItem(claveProgreso()) || "null");
+    copiaProgresoGuardada = localStorage.getItem(claveProgreso());
+    const progreso = JSON.parse(copiaProgresoGuardada || "null");
     if(!progreso || progreso.version !== 1 || progreso.archivo !== (accesoActual?.archivo || "")) return null;
     return progreso;
   }catch{
@@ -796,11 +837,32 @@ function cargarProgresoGuardado(){
 }
 
 function borrarProgresoGuardado(){
-  if(!claveAccesoActual) return;
-  try{ localStorage.removeItem(claveProgreso()); }catch{}
+  if(!claveAccesoActual) return true;
+  try{
+    if(!comprobarCopiaDeProgreso()) return false;
+    if(esBancoProcuraduria()) return true; // El reinicio guarda la nueva sesión sobre la última copia, sin borrar antes.
+    localStorage.removeItem(claveProgreso());
+    copiaProgresoGuardada = null;
+  }catch{}
+  return true;
 }
 
 const ACCESOS = {
+  "delegadas262": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Decreto Ley 262 de 2000","subtitulo":"3PU-17 · Arts. 23–24 y 27–28 · Funciones e intervención de las delegadas · 20 preguntas","archivo":"data/simulacro_pgn_delegadas262_20.json","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm","comportamental":false},
+  "delegadas262_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Decreto Ley 262 de 2000 · Estudio","subtitulo":"3PU-17 · Arts. 23–24 y 27–28 · Funciones e intervención de las delegadas · 20 preguntas","archivo":"data/simulacro_pgn_delegadas262_20.json","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/normograma/compilacion/docs/decreto_0262_2000.htm","comportamental":false},
+  "delegadas377": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Resolución 377 de 2022","subtitulo":"3PU-17 · Art. 9, nums. 2 y 3 · Restitución de Tierras y Asuntos Ambientales, Minero Energéticos y Agrarios · 20 preguntas","archivo":"data/simulacro_pgn_delegadas377_20.json","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm","comportamental":false},
+  "delegadas377_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Resolución 377 de 2022 · Estudio","subtitulo":"3PU-17 · Art. 9, nums. 2 y 3 · Restitución de Tierras y Asuntos Ambientales, Minero Energéticos y Agrarios · 20 preguntas","archivo":"data/simulacro_pgn_delegadas377_20.json","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm","comportamental":false},
+  "tierras1448": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Ley 1448 de 2011","subtitulo":"3PU-17 · Arts. 72, 74–76, 79 y 81 · Restitución de tierras · 20 preguntas","archivo":"data/simulacro_pgn_tierras1448_20.json","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=43043","comportamental":false},
+  "tierras1448_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Ley 1448 de 2011 · Estudio","subtitulo":"3PU-17 · Arts. 72, 74–76, 79 y 81 · Restitución de tierras · 20 preguntas","archivo":"data/simulacro_pgn_tierras1448_20.json","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=43043","comportamental":false},
+  "ambiente99": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Ley 99 de 1993","subtitulo":"3PU-17 · Arts. 4, 31, 49–50 y 57 · SINA, CAR y licencias ambientales · 20 preguntas","archivo":"data/simulacro_pgn_ambiente99_20.json","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=297","comportamental":false},
+  "ambiente99_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Ley 99 de 1993 · Estudio","subtitulo":"3PU-17 · Arts. 4, 31, 49–50 y 57 · SINA, CAR y licencias ambientales · 20 preguntas","archivo":"data/simulacro_pgn_ambiente99_20.json","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=297","comportamental":false},
+  "licencias1076": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Decreto 1076 de 2015","subtitulo":"3PU-17 · Arts. 2.2.2.3.2.2 y 2.2.2.3.2.3 · Autoridades competentes en licenciamiento · 20 preguntas","archivo":"data/simulacro_pgn_licencias1076_20.json","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=78153","comportamental":false},
+  "licencias1076_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Decreto 1076 de 2015 · Estudio","subtitulo":"3PU-17 · Arts. 2.2.2.3.2.2 y 2.2.2.3.2.3 · Autoridades competentes en licenciamiento · 20 preguntas","archivo":"data/simulacro_pgn_licencias1076_20.json","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=78153","comportamental":false},
+  "disciplinario1952": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Ley 1952 de 2019","subtitulo":"3PU-17 · Arts. 12, 38–39 y 86 · Código General Disciplinario · 20 preguntas","archivo":"data/simulacro_pgn_disciplinario1952_20.json","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm","comportamental":false},
+  "disciplinario1952_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Ley 1952 de 2019 · Estudio","subtitulo":"3PU-17 · Arts. 12, 38–39 y 86 · Código General Disciplinario · 20 preguntas","archivo":"data/simulacro_pgn_disciplinario1952_20.json","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm","comportamental":false},
+  "competenciaspgn": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Competencias comportamentales","subtitulo":"3PU-17 · Diccionario de la Procuraduría · Seis competencias del cargo · 24 preguntas","archivo":"data/simulacro_pgn_competenciaspgn_24.json","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/portal/media/file/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf","comportamental":true},
+  "competenciaspgn_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Competencias comportamentales · Estudio","subtitulo":"3PU-17 · Diccionario de la Procuraduría · Seis competencias del cargo · 24 preguntas","archivo":"data/simulacro_pgn_competenciaspgn_24.json","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/portal/media/file/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf","comportamental":true},
+
 
   "constitucion": {
     "estudiante": "Preparación profesional",
@@ -1201,6 +1263,9 @@ function validarClave(){
     "none";
   
   accesoActual = acceso;
+  progresoEnConflicto = false;
+  copiaProgresoGuardada = null;
+  document.getElementById("avisoConflictoProgreso").classList.add("hidden");
   claveAccesoActual = aliasClaves[clave] || clave;
   modoRepaso = false;
   sesionInicialRepaso = null;
@@ -1255,7 +1320,7 @@ function cargarSimulacro(archivo, ordenAleatorio = true){
   document.getElementById("btnResponder").disabled = true;
   document.getElementById("btnSiguiente").disabled = true;
   document.getElementById("cargaLocal").classList.add("hidden");
-  const leerBanco = ruta => fetch(ruta, accesoActual?.esPGN142 ? { cache: "no-store" } : {})
+  const leerBanco = ruta => fetch(ruta, esBancoProcuraduria() ? { cache: "no-store" } : {})
     .then(res => {
       if(!res.ok) throw new Error("No se encontró el archivo JSON en la ruta configurada.");
       return res.json();
@@ -1377,10 +1442,10 @@ function configurarModo(){
       + "Práctica no oficial: principios, recursos administrativos y atribuciones del Ministerio Público.";
     if(!modoExamen && !modoRepaso){
       const enlace = document.createElement("a");
-      enlace.href = "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?65=&i=41249";
+      enlace.href = "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm";
       enlace.target = "_blank";
       enlace.rel = "noopener noreferrer";
-      enlace.textContent = "Consultar el CPACA en el Gestor Normativo";
+      enlace.textContent = "Consultar el CPACA en el Normograma";
       aviso.append(document.createTextNode(" "), enlace);
     }
   }
@@ -1407,6 +1472,23 @@ function configurarModo(){
       : "Modo estudio sin límite de tiempo. Pulsa Comprobar para leer la explicación.";
   }
   
+  if(accesoActual?.esPGNTematico){
+    aviso.classList.remove("hidden");
+    aviso.innerText = (modoExamen
+      ? "Examen de práctica de 30 minutos. Puedes omitir, volver y cambiar respuestas. Las explicaciones aparecen al entregar. "
+      : "Estudio sin límite de tiempo. Elige una opción y pulsa Comprobar para leer la explicación. ")
+      + (accesoActual.comportamental
+        ? "Casos orientativos. No replican la prueba oficial ni su escala de calificación."
+        : "Material de práctica no oficial. Cada explicación indica su referencia normativa.");
+    if(!modoExamen && !modoRepaso){
+      const enlace = document.createElement("a");
+      enlace.href = accesoActual.fuenteTematica;
+      enlace.target = "_blank";
+      enlace.rel = "noopener noreferrer";
+      enlace.textContent = "Consulta la fuente oficial";
+      aviso.append(document.createTextNode(" "), enlace);
+    }
+  }
   if(modoRepaso){
     aviso.classList.remove("hidden");
     aviso.innerText = "Repaso de fallos sin tiempo: solo incluye respuestas incorrectas, no preguntas omitidas. Al elegir una opción verás inmediatamente la respuesta correcta y su explicación. Léelas antes de avanzar. Tu resultado inicial no se modifica.";
@@ -1437,9 +1519,11 @@ function comprobarTiempo(){
 
 document.addEventListener("visibilitychange", () => {
   actualizarReloj();
-  guardarProgreso();
+  if(!esBancoProcuraduria()) guardarProgreso();
 });
-window.addEventListener("pagehide", () => guardarProgreso());
+window.addEventListener("pagehide", () => {
+  if(!esBancoProcuraduria()) guardarProgreso();
+});
 window.addEventListener("focus", actualizarReloj);
 
 function actualizarMapa(){
@@ -1640,7 +1724,19 @@ function mostrarCorreccion(conSonido = false){
   feedback.classList.toggle("correcto", acierto);
   feedback.classList.toggle("incorrecto", !acierto);
   document.getElementById("feedbackTitulo").innerText = `${acierto ? "Correcto" : "Incorrecto"}. Respuesta: ${p.opciones[correcta]}`;
-  document.getElementById("explicacion").innerText = p.explicacion || "Esta pregunta todavía no tiene explicación.";
+  const explicacion = document.getElementById("explicacion");
+  explicacion.innerText = p.explicacion || "Esta pregunta todavía no tiene explicación.";
+  if(esBancoProcuraduria() && p.fuente_conceptual && /^https?:\/\//.test(p.fuente_conceptual)){
+    const fuente = document.createElement("a");
+    fuente.href = p.fuente_conceptual;
+    fuente.target = "_blank";
+    fuente.rel = "noopener noreferrer";
+    fuente.textContent = p.referencia_normativa || "Consultar fuente";
+    const nota = document.createElement("span");
+    nota.style.display = "block";
+    nota.append("Referencia: ", fuente);
+    explicacion.append(nota);
+  }
   if(conSonido){
     if(acierto) sonidoCorrecto(); else sonidoIncorrecto();
   }
@@ -1809,9 +1905,13 @@ function terminarSimulacro(tiempoAgotado = false){
 
   if(accesoActual?.esConstitucion){
     document.getElementById("mensajeFinal").innerText =
-      `${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. Resultado de práctica constitucional.`;
+      `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. Resultado de práctica constitucional.`;
   }
   
+  if(accesoActual?.esPGNTematico){
+    document.getElementById("mensajeFinal").innerText =
+      `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. Resultado de práctica, no puntaje oficial.`;
+  }
   if(modoRepaso){
     document.getElementById("mensajeFinal").innerText = `Repaso completado: ${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores. Este resultado corresponde solo a esta ronda y no cambia tu resultado inicial. ${s.errores ? "Puedes volver a practicar los errores de esta ronda." : "Has resuelto correctamente todos los fallos de esta ronda."}`;
   }
@@ -1829,7 +1929,7 @@ function indicesFallados(){
 }
 
 function actualizarControlesRepaso(){
-  const esPGN = accesoActual?.esPGN142 === true;
+  const esPGN = esBancoProcuraduria();
   const errores = indicesFallados().length;
   const omitidas = preguntas.filter((p,i) => !respuestasUsuario[i]).length;
   const boton = document.getElementById("btnRepasarFallos");
@@ -1848,7 +1948,7 @@ function actualizarControlesRepaso(){
 }
 
 function iniciarRepasoFallos(){
-  if(!accesoActual?.esPGN142 || !examenFinalizado) return;
+  if(!esBancoProcuraduria() || !examenFinalizado) return;
   const indices = indicesFallados();
   if(!indices.length) return;
   if(!sesionInicialRepaso){
@@ -1931,21 +2031,28 @@ function mostrarRevision(){
       enlace.href = p.fuente_conceptual;
       enlace.target = "_blank";
       enlace.rel = "noopener noreferrer";
-      enlace.innerText = "Consultar referencia";
+      enlace.innerText = esBancoProcuraduria() && p.referencia_normativa ? p.referencia_normativa : "Consultar referencia";
       details.appendChild(enlace);
     }
     box.appendChild(details);
   });
 }
 
+function confirmarReinicioManual(){
+  if(!preguntas.length) return;
+  if(esBancoProcuraduria() && !modoRepaso && Object.keys(respuestasUsuario).length &&
+    !window.confirm("¿Reiniciar este intento? Se borrarán las respuestas de este simulacro.")) return;
+  reiniciarSimulacro();
+}
+
 function reiniciarSimulacro(){
   if(!preguntas.length) return;
+  if(!modoRepaso && !borrarProgresoGuardado()) return;
   if(accesoActual?.mezclaPGN && !modoRepaso){
     preguntas = barajarPorCasos([1,2,3].flatMap(banco =>
       fisherYates(bancoMezclaPGN.filter(p => p.bancoOrigen === banco)).slice(0,10)));
     modoExamen = accesoActual.modoExamen === true;
   }
-  if(!modoRepaso) borrarProgresoGuardado();
   clearInterval(intervaloReloj);
   indiceActual = 0;
   respuestasUsuario = {};

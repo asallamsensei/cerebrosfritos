@@ -6,10 +6,10 @@
     "tema": "Art. 118 · Composición",
     "pregunta": "¿Cuál grupo está integrado exclusivamente por autoridades o funcionarios expresamente mencionados en el artículo 118 como ejercientes del Ministerio Público?",
     "opciones": {
-      "a": "Defensor del pueblo, alcaldes y procuradores delegados.",
-      "b": "Procurador general, defensor del pueblo y personeros municipales.",
-      "c": "Procurador general, fiscal general y contralor general.",
-      "d": "Personeros municipales, jueces administrativos y contralores."
+      "a": "Defensor del Pueblo, alcaldes y procuradores delegados.",
+      "b": "Procurador general, Defensor del Pueblo y personeros municipales.",
+      "c": "Procurador general, agentes del Ministerio Público y fiscal general.",
+      "d": "Personeros municipales, procuradores delegados y contralores territoriales."
     },
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 118. El artículo 118 incluye al procurador, al defensor, a los procuradores delegados, a los agentes del Ministerio Público ante las autoridades jurisdiccionales y a los personeros, entre otros funcionarios que determine la ley. Fiscalía y Contraloría no integran esa enumeración.",
@@ -23,10 +23,10 @@
     "tema": "Art. 118 · Finalidad",
     "pregunta": "Una personería recibe quejas por un trato discriminatorio de funcionarios municipales. Un funcionario sostiene que la protección de derechos humanos corresponde exclusivamente a la Defensoría. ¿Qué valoración es correcta?",
     "opciones": {
-      "a": "La protección de derechos corresponde a la Defensoría y la personería solo controla gastos.",
-      "b": "La personería actúa como órgano de la administración municipal para resolver la queja de fondo.",
-      "c": "La personería solo puede atender quejas remitidas por la Procuraduría General.",
-      "d": "La personería ejerce Ministerio Público y comparte su función de protección de derechos e interés público."
+      "a": "La personería puede vigilar la conducta oficial, pero debe dejar la protección de derechos a la Defensoría.",
+      "b": "La personería protege el interés público, pero no puede recibir directamente la queja de los afectados.",
+      "c": "La personería puede proteger derechos si la Defensoría le delega el asunto.",
+      "d": "La personería ejerce el Ministerio Público y protege derechos humanos dentro de sus competencias."
     },
     "respuesta": "d",
     "explicacion": "Constitución Política, art. 118. El artículo 118 atribuye al Ministerio Público la guarda y promoción de derechos humanos, la protección del interés público y la vigilancia de la conducta oficial. Los personeros municipales lo ejercen, dentro de sus competencias.",
@@ -40,10 +40,10 @@
     "tema": "Art. 118 · Diferenciación institucional",
     "pregunta": "Un informe de la Procuraduría evalúa la conducta de servidores que omitieron tramitar solicitudes de una comunidad. ¿Qué función general del Ministerio Público se relaciona más directamente con este informe?",
     "opciones": {
-      "a": "Resolución jurisdiccional de las solicitudes que fueron omitidas.",
-      "b": "Ejercicio de la acción penal contra quienes cometieron delitos.",
-      "c": "Vigilancia de la conducta oficial de quienes cumplen funciones públicas.",
-      "d": "Determinación del detrimento patrimonial mediante fallo fiscal."
+      "a": "Control de legalidad de los actos administrativos.",
+      "b": "Seguimiento al ejercicio de la acción penal por las omisiones denunciadas.",
+      "c": "Vigilancia de la conducta oficial de quienes desempeñan funciones públicas.",
+      "d": "Contraste de los hechos con un posible detrimento de los recursos públicos."
     },
     "respuesta": "c",
     "explicacion": "Constitución Política, art. 118. El artículo 118 distingue la vigilancia de la conducta oficial como misión del Ministerio Público. No equivale al control fiscal, la persecución penal ni la función de juzgar.",
@@ -57,13 +57,13 @@
     "tema": "Art. 209 · Principios constitucionales",
     "pregunta": "¿Cuál conjunto contiene únicamente principios expresamente enunciados por el artículo 209 de la Constitución?",
     "opciones": {
-      "a": "Moralidad, transparencia, proporcionalidad, economía y celeridad.",
+      "a": "Moralidad, celeridad, transparencia, igualdad y economía.",
       "b": "Igualdad, participación, coordinación, responsabilidad y eficacia.",
       "c": "Igualdad, moralidad, eficacia, economía y publicidad.",
       "d": "Imparcialidad, buena fe, contradicción, eficiencia y publicidad."
     },
     "respuesta": "c",
-    "explicacion": "Constitución Política, art. 209. El artículo 209 enumera igualdad, moralidad, eficacia, economía, celeridad, imparcialidad y publicidad. Otros principios pueden aparecer en normas distintas, pero no en esa enumeración literal.",
+    "explicacion": "El artículo 209 enumera igualdad, moralidad, eficacia, economía, celeridad, imparcialidad y publicidad. También ordena coordinar actuaciones, pero no incluye la coordinación en esa enumeración de principios.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
     "referencia": "Constitución Política de Colombia, art. 209"
   },
@@ -74,10 +74,10 @@
     "tema": "Art. 209 · Moralidad e interés general",
     "pregunta": "Una oficina debe distribuir recursos para restaurar varias cuencas. El director propone favorecer una zona por vínculos personales, aunque los criterios técnicos muestran otra prioridad. ¿Cómo debe proceder la administración?",
     "opciones": {
-      "a": "Aplicar criterios objetivos compatibles con el interés general y descartar el favoritismo.",
-      "b": "Dar preferencia a la zona vinculada al director si existe disponibilidad de recursos.",
-      "c": "Mantener la prioridad propuesta y publicar posteriormente su justificación.",
-      "d": "Dividir por partes iguales los recursos sin atender los diagnósticos técnicos."
+      "a": "Asignar los recursos por criterios técnicos al servicio del interés general.",
+      "b": "Priorizar la zona vinculada al director si cumple los requisitos mínimos.",
+      "c": "Conservar la prioridad propuesta si el director publica y sustenta por escrito su recomendación.",
+      "d": "Asignar la misma suma a todas las zonas para garantizar un reparto formalmente igualitario."
     },
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 209. El artículo 209 orienta la función administrativa al interés general y exige moralidad e imparcialidad. La divulgación de la decisión no corrige un criterio de favoritismo.",
@@ -91,10 +91,10 @@
     "tema": "Art. 209 · Coordinación",
     "pregunta": "Dos autoridades con competencias distintas sobre una cuenca reciben informes de contaminación. Cada una espera que la otra actúe y se duplican requerimientos a la comunidad. ¿Qué exige el artículo 209?",
     "opciones": {
-      "a": "Concentrar todas las competencias en la autoridad que recibió primero el informe.",
-      "b": "Suspender las dos actuaciones hasta que se cree una autoridad única de control.",
-      "c": "Coordinar sus actuaciones, manteniendo las competencias que corresponden a cada autoridad.",
-      "d": "Remitir todos los trámites a la Procuraduría para que decida el fondo ambiental."
+      "a": "Acumular los trámites en la autoridad que recibió primero los informes de contaminación.",
+      "b": "Encargar a una autoridad la decisión de fondo para evitar duplicidad, aunque no tenga todas las competencias.",
+      "c": "Coordinar el trámite y conservar el ámbito de decisión de cada autoridad.",
+      "d": "Pedir a la Procuraduría que dirima el conflicto de competencias y decida la actuación ambiental."
     },
     "respuesta": "c",
     "explicacion": "Constitución Política, art. 209. La coordinación administrativa busca el cumplimiento adecuado de los fines estatales. No implica que una entidad se apropie de competencias ajenas ni que la Procuraduría sustituya a la administración.",
@@ -142,15 +142,15 @@
     "tema": "Art. 275 · Dirección y composición",
     "pregunta": "En una capacitación se afirma que solo la Procuraduría puede ejercer el Ministerio Público porque el procurador general es su director supremo. ¿Cómo debe corregirse esa afirmación?",
     "opciones": {
-      "a": "Reconocer que cada organismo dirige por separado todo el Ministerio Público dentro de su territorio.",
-      "b": "Distinguir la dirección suprema del procurador de los distintos funcionarios que ejercen el Ministerio Público.",
-      "c": "Identificar la dirección suprema con el ejercicio exclusivo de las atribuciones por la Procuraduría.",
-      "d": "Atribuir la dirección al defensor cuando intervengan derechos humanos y al procurador cuando haya disciplina."
+      "a": "Reconocer que cada órgano del Ministerio Público ejerce dirección suprema en los asuntos de su competencia.",
+      "b": "Distinguir la dirección suprema del ejercicio del Ministerio Público por las autoridades habilitadas.",
+      "c": "Entender que los personeros solo ejercen el Ministerio Público por delegación de la Procuraduría.",
+      "d": "Distribuir la dirección entre el defensor para derechos humanos y el procurador para vigilancia disciplinaria."
     },
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 275 y 118. La dirección prevista en el artículo 275 no elimina la pluralidad de autoridades del artículo 118 ni convierte todas sus competencias en atribuciones exclusivas de la Procuraduría.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 275 y 118"
+    "referencia": "Constitución Política de Colombia, arts. 118 y 275"
   },
   {
     "id": "pgn-constitucion-10",
@@ -176,10 +176,10 @@
     "tema": "Art. 276 · Integración de la terna",
     "pregunta": "En la preparación de una elección del procurador general se propone una terna conformada por candidatos de tres instituciones. ¿Cuál propuesta se ajusta al artículo 276?",
     "opciones": {
-      "a": "Presidencia de la República, Corte Suprema de Justicia y Consejo de Estado.",
-      "b": "Cámara de Representantes, Consejo de Estado y Defensoría del Pueblo.",
-      "c": "Presidencia de la República, Corte Constitucional y Consejo de Estado.",
-      "d": "Senado de la República, Corte Suprema de Justicia y Corte Constitucional."
+      "a": "Presidente de la República, Corte Suprema de Justicia y Consejo de Estado.",
+      "b": "Presidente de la República, Corte Suprema de Justicia y Corte Constitucional.",
+      "c": "Presidente de la República, Consejo de Estado y Consejo Superior de la Judicatura.",
+      "d": "Senado de la República, Corte Suprema de Justicia y Consejo de Estado."
     },
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 276. La terna se integra con candidatos del presidente de la República, de la Corte Suprema de Justicia y del Consejo de Estado. El Senado realiza la elección, no la integración de la terna.",
@@ -193,10 +193,10 @@
     "tema": "Art. 277 · Vigilancia normativa",
     "pregunta": "Una autoridad agraria no ha adoptado las medidas ordenadas en una sentencia. La Procuraduría verifica el estado de cumplimiento, sin asumir el trámite judicial de ejecución. ¿Qué atribución ejerce principalmente?",
     "opciones": {
-      "a": "Vigilar el cumplimiento de las decisiones judiciales y del ordenamiento.",
-      "b": "Resolver un recurso contra la sentencia como superior del juez.",
-      "c": "Ejecutar la sentencia mediante sustitución de la autoridad obligada.",
-      "d": "Declarar directamente la responsabilidad fiscal por el retraso."
+      "a": "Vigilar el cumplimiento de la sentencia por la autoridad obligada.",
+      "b": "Solicitar que el juez aclare el alcance de la parte resolutiva de la sentencia.",
+      "c": "Instar a las partes a negociar una modificación del mandato judicial.",
+      "d": "Evaluar si el retraso en el cumplimiento de la sentencia configura una falta disciplinaria individual."
     },
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 277, numeral 1. El numeral 1 del artículo 277 permite vigilar la observancia de normas, actos y decisiones judiciales. Verificar cumplimiento no convierte a la Procuraduría en juez de ejecución.",
@@ -210,10 +210,10 @@
     "tema": "Art. 277 · Derechos humanos e intereses sociales",
     "pregunta": "En una zona de conflicto por tierras, una comunidad denuncia amenazas que dificultan el ejercicio de sus derechos. ¿Qué actuación encaja mejor en las funciones de protección del artículo 277?",
     "opciones": {
-      "a": "Decidir la titularidad de los predios como autoridad jurisdiccional para resolver el conflicto.",
-      "b": "Remitir el asunto exclusivamente a la Defensoría y abstenerse de actuar en defensa de la comunidad.",
-      "c": "Promover la protección efectiva de los derechos con apoyo de la Defensoría y defender los intereses sociales.",
-      "d": "Condicionar la protección de los derechos a la apertura de un proceso disciplinario contra un servidor."
+      "a": "Solicitar una decisión agraria provisional que defina quién tiene la titularidad de los predios.",
+      "b": "Acompañar a la Defensoría, pero limitar la actuación de la Procuraduría al trámite disciplinario.",
+      "c": "Proteger los derechos con auxilio del Defensor del Pueblo y defender los intereses de la sociedad.",
+      "d": "Centrar la intervención en la titularidad de los predios y atender después las amenazas a la comunidad."
     },
     "respuesta": "c",
     "explicacion": "Constitución Política, art. 277, numerales 2 y 3. Los numerales 2 y 3 habilitan la protección de derechos humanos con auxilio del defensor del pueblo y la defensa de los intereses de la sociedad. No requieren convertir toda actuación en un expediente disciplinario.",
@@ -227,10 +227,10 @@
     "tema": "Art. 277 · Defensa de intereses colectivos",
     "pregunta": "Una asociación informa que la degradación de un humedal afecta a varias comunidades, pero aún no identifica a un funcionario que haya cometido una falta. ¿Qué fundamento permite actuar a la Procuraduría?",
     "opciones": {
-      "a": "El poder disciplinario, que exige identificar de inmediato a una persona para sancionarla.",
-      "b": "La defensa de intereses colectivos, especialmente los ambientales, sin exigir previamente una falta disciplinaria.",
-      "c": "La potestad para determinar las indemnizaciones individuales sin intervención de la autoridad competente.",
-      "d": "La competencia para administrar directamente el humedal en reemplazo de la autoridad ambiental."
+      "a": "La vigilancia disciplinaria, condicionada a establecer antes una falta atribuible a un servidor público.",
+      "b": "La defensa del ambiente como interés colectivo, sin exigir una falta disciplinaria previa.",
+      "c": "La protección de los derechos patrimoniales de cada propietario, previa determinación de su perjuicio individual.",
+      "d": "El control fiscal sobre el presupuesto aplicado al manejo y la conservación del humedal."
     },
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 277, numeral 4; 79. El numeral 4 del artículo 277 consagra la defensa del ambiente como interés colectivo. Esta misión es distinta de investigar y sancionar una falta disciplinaria; no atribuye por sí sola potestades de administración ambiental.",
@@ -244,10 +244,10 @@
     "tema": "Art. 277 · Diligencia y eficiencia",
     "pregunta": "En una entidad se acumulan expedientes agrarios por falta de organización. Todavía no se ha establecido una conducta disciplinariamente relevante. ¿Cuál actuación se corresponde mejor con el numeral 5 del artículo 277?",
     "opciones": {
-      "a": "Hacer seguimiento a la gestión para promover el trámite diligente y eficiente de los expedientes.",
-      "b": "Ordenar el sentido de cada decisión administrativa con base en la antigüedad de los expedientes.",
-      "c": "Resolver los expedientes directamente para corregir el atraso de la entidad vigilada.",
-      "d": "Archivar las actuaciones de seguimiento mientras no exista una sanción disciplinaria firme."
+      "a": "Hacer seguimiento a la gestión para que los expedientes se tramiten con diligencia y eficiencia.",
+      "b": "Fijar desde la Procuraduría el orden de los expedientes más antiguos.",
+      "c": "Revisar de oficio las decisiones de fondo ya adoptadas para reemplazar las que causaron el atraso.",
+      "d": "Limitar la vigilancia al eventual vencimiento de plazos, sin examinar cómo se gestiona la acumulación."
     },
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 277, numeral 5; 209. El numeral 5 faculta a la Procuraduría para velar por el desempeño diligente y eficiente de la administración. El seguimiento no sustituye a la autoridad competente ni presupone que toda demora constituya falta.",
@@ -262,9 +262,9 @@
     "pregunta": "La oficina disciplinaria de una entidad territorial investiga la posible alteración de informes ambientales por un empleado público. ¿Qué atribución constitucional es pertinente para la Procuraduría?",
     "opciones": {
       "a": "Ejercer preferentemente el poder disciplinario y asumir la investigación conforme a la ley.",
-      "b": "Aplicar una sanción al empleado sin investigación cuando los informes parezcan inconsistentes.",
-      "c": "Remitir toda irregularidad a la jurisdicción penal y suspender indefinidamente la vía disciplinaria.",
-      "d": "Esperar la conclusión del proceso interno para ejercer solo una revisión fiscal de lo actuado."
+      "b": "Verificar el caso y reservar el ejercicio preferente hasta que termine el trámite interno.",
+      "c": "Dar traslado al órgano de control fiscal para que decida si procede asumir la investigación disciplinaria.",
+      "d": "Evaluar el avance de la investigación interna, sin posibilidad de asumirla mientras esté en curso."
     },
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 277, numeral 6. El numeral 6 prevé la vigilancia superior de la conducta oficial, el poder disciplinario preferente, las investigaciones y las sanciones sujetas a la ley. La preferencia no elimina las garantías procesales.",
@@ -278,10 +278,10 @@
     "tema": "Art. 277 · Intervención judicial",
     "pregunta": "En un proceso judicial sobre restitución de tierras se advierte un riesgo para los derechos fundamentales de las personas afectadas. ¿Cuál actuación corresponde al Ministerio Público en virtud del numeral 7?",
     "opciones": {
-      "a": "Iniciar automáticamente un proceso disciplinario contra el juez que conoce del asunto.",
-      "b": "Asumir la competencia del juez y proferir una sentencia de restitución de tierras.",
-      "c": "Sustituir a las partes procesales y disponer de sus pretensiones sin su consentimiento.",
-      "d": "Intervenir ante el juez para defender los derechos y el orden jurídico, respetando su función decisoria."
+      "a": "Abrir una investigación disciplinaria como vía principal para gestionar el riesgo advertido en el expediente.",
+      "b": "Intervenir ante la autoridad agraria para que esta decida sobre el riesgo ya debatido en sede judicial.",
+      "c": "Presentar observaciones y ajustar las pretensiones de una parte.",
+      "d": "Intervenir ante el juez para defender las garantías fundamentales sin sustituir la decisión judicial."
     },
     "respuesta": "d",
     "explicacion": "Constitución Política, art. 277, numeral 7. El numeral 7 permite intervenir en procesos cuando resulte necesario para defender el orden jurídico, el patrimonio público o los derechos y garantías fundamentales. Intervenir no equivale a decidir como juez.",
@@ -295,10 +295,10 @@
     "tema": "Art. 277 · Intervención administrativa",
     "pregunta": "En una actuación administrativa minera se discute una decisión con posibles efectos sobre el patrimonio público. La Procuraduría presenta argumentos jurídicos en el expediente, sin resolver el trámite. ¿Cómo se clasifica esa actuación?",
     "opciones": {
-      "a": "Ejercicio de administración activa porque se aportan argumentos al expediente.",
-      "b": "Ejercicio del poder disciplinario porque toda actuación involucra a servidores públicos.",
-      "c": "Control fiscal porque se examina un asunto con implicaciones patrimoniales.",
-      "d": "Intervención ante una autoridad administrativa en defensa del patrimonio público."
+      "a": "Vigilancia de la actividad administrativa, limitada a solicitar informes fuera del expediente.",
+      "b": "Ejercicio de la potestad disciplinaria para verificar la conducta de los servidores del trámite.",
+      "c": "Control fiscal para determinar un posible detrimento.",
+      "d": "Intervención ante la autoridad administrativa en defensa del patrimonio público."
     },
     "respuesta": "d",
     "explicacion": "Constitución Política, art. 277, numeral 7. El numeral 7 no restringe la intervención al ámbito judicial: también permite actuar ante autoridades administrativas para los fines constitucionales indicados. El interés patrimonial no convierte automáticamente la intervención en control fiscal.",
@@ -346,10 +346,10 @@
     "tema": "Art. 278 · Desvinculación directa",
     "pregunta": "Se estudia la aplicación de la atribución directa del procurador general respecto de un funcionario público que habría obtenido un beneficio patrimonial evidente e indebido mediante su cargo. ¿Qué exige expresamente el numeral 1 antes de desvincularlo?",
     "opciones": {
-      "a": "Audiencia previa y decisión motivada, con observancia de las garantías y límites aplicables.",
-      "b": "Una orden del superior inmediato y la ratificación posterior del Congreso.",
-      "c": "Un informe fiscal previo y una decisión que pueda carecer de motivación.",
-      "d": "La publicación de una comunicación preliminar y la audiencia después de la desvinculación."
+      "a": "Dar audiencia previa al funcionario y motivar la decisión de desvinculación.",
+      "b": "Oír al superior inmediato y solicitar ratificación del Congreso.",
+      "c": "Verificar el detrimento mediante informe fiscal y motivar la decisión sin realizar audiencia previa.",
+      "d": "Publicar un aviso preliminar y ofrecer audiencia al funcionario una vez notificada la desvinculación."
     },
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 278, numeral 1. El numeral 1 del artículo 278 establece audiencia previa y motivación para la desvinculación por las causales constitucionales. No autoriza a prescindir del debido proceso ni de los límites legales y jurisprudenciales.",
@@ -380,10 +380,10 @@
     "tema": "Art. 278 · Iniciativa y exhortación legislativa",
     "pregunta": "El procurador general identifica un vacío normativo en una materia de su competencia y, además, considera insuficiente la legislación de protección de derechos humanos. ¿Qué combinación de actuaciones contempla el artículo 278?",
     "opciones": {
-      "a": "Ordenar a la Corte Constitucional expedir las normas faltantes y sustituir la actuación legislativa.",
-      "b": "Expedir directamente leyes de su competencia y solicitar su posterior aprobación por el Congreso.",
-      "c": "Dictar decretos con fuerza de ley sobre derechos humanos y exigir que el Congreso los reglamente.",
-      "d": "Presentar proyectos de ley de su competencia y exhortar al Congreso a expedir leyes de derechos humanos."
+      "a": "Exhortar al Congreso en derechos humanos, pero presentar proyectos de ley solo mediante el Gobierno.",
+      "b": "Presentar proyectos de ley sobre cualquier materia y ordenar al Congreso darles prioridad de trámite.",
+      "c": "Presentar proyectos propios y reglamentar directamente las leyes de derechos humanos.",
+      "d": "Presentar proyectos de ley en asuntos de su competencia y exhortar al Congreso a legislar en derechos humanos."
     },
     "respuesta": "d",
     "explicacion": "Constitución Política, art. 278, numerales 3 y 4. Los numerales 3 y 4 permiten iniciativa legislativa en asuntos de su competencia y exhortación al Congreso en derechos humanos, además de exigir su cumplimiento a las autoridades competentes. La Procuraduría no se convierte en legislador.",
@@ -397,10 +397,10 @@
     "tema": "Art. 278 · Funciones directas del procurador",
     "pregunta": "¿Cuál par de actuaciones aparece expresamente entre las funciones directas del procurador general?",
     "opciones": {
-      "a": "Elegir al defensor del pueblo y dictar sentencias sobre la constitucionalidad de las leyes.",
-      "b": "Rendir concepto en control de constitucionalidad y nombrar o remover empleados de su dependencia según la ley.",
-      "c": "Revisar las sentencias de tutela y remover a los empleados de todas las entidades públicas.",
-      "d": "Decidir el control de constitucionalidad y nombrar a los magistrados de las altas cortes."
+      "a": "Rendir concepto en control de constitucionalidad y ratificar el nombramiento del Defensor del Pueblo.",
+      "b": "Conceptuar en el control de constitucionalidad y nombrar o remover personal de su dependencia.",
+      "c": "Nombrar o remover a su personal y resolver la revisión eventual de las sentencias de tutela seleccionadas.",
+      "d": "Conceptuar en el control de constitucionalidad y designar a los magistrados que tramitarán el proceso."
     },
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 278, numerales 5 y 6. Los numerales 5 y 6 comprenden el concepto en procesos de control de constitucionalidad y la administración de su propio personal conforme a la ley. Rendir concepto no equivale a resolver el proceso constitucional.",
@@ -414,10 +414,10 @@
     "tema": "Art. 79 · Participación ambiental",
     "pregunta": "Una autoridad tramita un proyecto susceptible de afectar un río del que depende una comunidad. Afirma que basta con un estudio técnico y que la participación ciudadana es innecesaria. ¿Qué exige el artículo 79?",
     "opciones": {
-      "a": "Sustituir los procedimientos de participación por una aprobación automática de la comunidad.",
-      "b": "Limitar la participación a propietarios de predios que demuestren un perjuicio económico directo.",
-      "c": "Informar únicamente a la comunidad después de ejecutado el proyecto cuando el estudio técnico sea suficiente.",
-      "d": "Garantizar, conforme a la ley, la participación comunitaria en decisiones que puedan afectar el ambiente."
+      "a": "Vincular únicamente a propietarios que acrediten una afectación directa en sus predios.",
+      "b": "Exponer el estudio técnico para que la comunidad lo conozca una vez tomada la decisión administrativa.",
+      "c": "Consultar a la comunidad solo si el estudio demuestra un daño ambiental, no cuando identifica un riesgo.",
+      "d": "Garantizar la participación de la comunidad conforme a la ley en la decisión que pueda afectarla."
     },
     "respuesta": "d",
     "explicacion": "Constitución Política, art. 79, inciso primero. El derecho a un ambiente sano se acompaña de la garantía legal de participación en decisiones que puedan afectarlo. Participar no significa disponer automáticamente de un poder de veto ni reemplazar la decisión de la autoridad.",
@@ -431,13 +431,13 @@
     "tema": "Art. 79 · Conservación y educación ambiental",
     "pregunta": "Una administración plantea reducir los programas de conservación de un ecosistema de especial importancia ecológica porque no produce ingresos y eliminar la educación ambiental asociada. ¿Qué criterio constitucional debe tener en cuenta?",
     "opciones": {
-      "a": "Proteger la diversidad e integridad ambiental, conservar áreas de importancia ecológica y fomentar la educación.",
-      "b": "Priorizar la conservación solo cuando exista un aprovechamiento económico directo del ecosistema.",
-      "c": "Delegar toda la protección de la biodiversidad a propietarios privados y limitar la intervención estatal.",
-      "d": "Sustituir la conservación de las áreas importantes por campañas educativas sin medidas de protección."
+      "a": "Proteger la diversidad, conservar las áreas de especial importancia ecológica y fomentar la educación para esos fines.",
+      "b": "Conservar el ecosistema y mantener la educación ambiental únicamente mientras haya recursos producidos por el área.",
+      "c": "Confiar la conservación a los propietarios y reservar la educación ambiental a las autoridades escolares.",
+      "d": "Conservar el ecosistema, pero limitar la educación ambiental a casos en los que ya exista un daño probado."
     },
     "respuesta": "a",
-    "explicacion": "Constitución Política, art. 79, inciso segundo. El segundo inciso del artículo 79 impone al Estado deberes complementarios de protección, conservación y educación ambiental. No condiciona su cumplimiento a una rentabilidad económica inmediata.",
+    "explicacion": "El segundo inciso del artículo 79 ordena proteger la diversidad e integridad del ambiente, conservar las áreas de especial importancia ecológica y fomentar la educación para esos fines. Los deberes no dependen de rentabilidad económica.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
     "referencia": "Constitución Política de Colombia, art. 79, inciso segundo"
   },
@@ -465,10 +465,10 @@
     "tema": "Art. 80 · Planificación y sostenibilidad",
     "pregunta": "Una entidad propone autorizar un aprovechamiento de recursos naturales evaluando solo el beneficio económico inmediato, sin considerar la recuperación futura del recurso. ¿Qué enfoque exige el artículo 80?",
     "opciones": {
-      "a": "Priorizar el aprovechamiento económico y estudiar la restauración únicamente cuando se agote el recurso.",
-      "b": "Planificar el manejo y aprovechamiento atendiendo al desarrollo sostenible y a la conservación, restauración o sustitución.",
-      "c": "Trasladar la planificación al titular del proyecto y limitar al Estado a revisar el recaudo de tasas.",
-      "d": "Prohibir cualquier aprovechamiento de recursos naturales con independencia de sus condiciones."
+      "a": "Planificar el aprovechamiento según el rendimiento económico y revisar la restauración al concluir el proyecto.",
+      "b": "Planificar el aprovechamiento con criterios de sostenibilidad, conservación, restauración o sustitución.",
+      "c": "Evaluar la recuperación al otorgar la autorización, sin incorporarla al plan estatal de manejo del recurso.",
+      "d": "Condicionar todo aprovechamiento a recuperar primero la totalidad de los recursos naturales de la zona."
     },
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 80, inciso primero. El primer inciso del artículo 80 exige planificación estatal para compatibilizar el aprovechamiento con la sostenibilidad y la conservación, restauración o sustitución del recurso. No impone una prohibición absoluta de aprovechamiento.",
@@ -482,13 +482,13 @@
     "tema": "Art. 80 · Prevención, sanción y reparación",
     "pregunta": "Una empresa causa deterioro de una quebrada. La autoridad ambiental competente impone una multa y considera innecesario exigir reparación porque ya sancionó la conducta. ¿Qué criterio impone el artículo 80?",
     "opciones": {
-      "a": "La imposición de una sanción extingue por sí sola el deber de reparar el daño ambiental.",
-      "b": "La exigencia de reparación excluye la sanción si el responsable ofrece recuperar la quebrada.",
-      "c": "La prevención corresponde exclusivamente a la empresa después de que se imponga una sanción.",
-      "d": "La sanción legal no sustituye el deber de exigir la reparación del daño y prevenir nuevos deterioros."
+      "a": "Exigir reparación solo cuando la multa resulte insuficiente para disuadir al responsable de otra infracción.",
+      "b": "Exigir reparación si así lo decide la autoridad judicial que revise la legalidad de la sanción impuesta.",
+      "c": "Exigir reparación en lugar de multa si la empresa ofrece un plan.",
+      "d": "Exigir la reparación del daño sin que la multa sustituya esa medida ni el deber de prevenir el deterioro."
     },
     "respuesta": "d",
-    "explicacion": "Constitución Política, art. 80, inciso segundo. El artículo 80 distingue prevención y control, sanción legal y exigencia de reparación. Deben ejercerse por las autoridades competentes y según la ley; la multa no reemplaza automáticamente la recuperación del daño.",
+    "explicacion": "El artículo 80 distingue la prevención y el control del deterioro, la sanción legal y la exigencia de reparación del daño. La multa no reemplaza la reparación de la quebrada.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
     "referencia": "Constitución Política de Colombia, art. 80, inciso segundo"
   },
@@ -499,10 +499,10 @@
     "tema": "Art. 80 · Cooperación fronteriza",
     "pregunta": "Un ecosistema compartido con un país vecino presenta deterioro que no puede controlarse adecuadamente mediante medidas aisladas de Colombia. ¿Qué deber constitucional resulta directamente pertinente?",
     "opciones": {
-      "a": "Aplazar cualquier medida de protección hasta que se modifique la delimitación territorial.",
-      "b": "Transferir al país vecino toda responsabilidad sobre la gestión de los recursos compartidos.",
+      "a": "Acordar límites territoriales nuevos como requisito previo para adoptar medidas de protección conjunta.",
+      "b": "Pedir al país vecino que se encargue del manejo y reservar a Colombia el seguimiento de los indicadores.",
       "c": "Cooperar con otras naciones para proteger los ecosistemas ubicados en zonas fronterizas.",
-      "d": "Restringir la protección a la porción colombiana y excluir acciones conjuntas internacionales."
+      "d": "Limitar la protección a la parte del ecosistema que se ubica en Colombia."
     },
     "respuesta": "c",
     "explicacion": "Constitución Política, art. 80, inciso tercero. El último inciso del artículo 80 ordena cooperación internacional para proteger ecosistemas fronterizos. La cooperación complementa las obligaciones estatales y no implica renunciar a la responsabilidad nacional.",
