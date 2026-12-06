@@ -21,7 +21,7 @@
     "tema": "PGN: intervención",
     "pregunta": "En un litigio sobre una obra financiada con recursos públicos, la entidad ya está representada. El jefe pide evaluar si el Ministerio Público debe intervenir. ¿Qué finalidad constitucional debe justificar la necesidad de intervenir?",
     "explicacion": "El artículo 277.7 habilita al Ministerio Público para intervenir ante autoridades judiciales o administrativas cuando sea necesario para defender el orden jurídico, el patrimonio público o los derechos y garantías fundamentales. No sustituye la defensa de las partes ni la decisión del juez.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4125",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/constitucion_politica_1991.htm",
     "id": 2,
     "opciones": {
       "a": "Garantizar que las partes cuenten con representación si el juez estima que es insuficiente.",
@@ -70,7 +70,7 @@
     "tema": "Derecho de petición: traslado por competencia",
     "pregunta": "Una dependencia recibe una petición escrita sobre un asunto que no es de su competencia y logra identificar a la autoridad competente. ¿Qué debe hacer como regla legal?",
     "explicacion": "El artículo 21 de la Ley 1755 de 2015 exige informar y remitir dentro de cinco días para peticiones escritas. Los términos para decidir se cuentan desde el día siguiente a la recepción por la autoridad competente. No basta con archivar ni se adquiere competencia por economía.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65334",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1755_2015.htm",
     "id": 5,
     "opciones": {
       "a": "Remitir al competente en cinco días hábiles e informar al peticionario con copia.",
@@ -86,7 +86,7 @@
     "tema": "Derecho de petición: modalidad y término",
     "pregunta": "Un ciudadano pide copia de documentos que reposan en la entidad. No formula una consulta jurídica ni existe norma especial aplicable. ¿Cuál es el término general para resolver esta modalidad?",
     "explicacion": "La Ley 1755, artículo 14, distingue peticiones de documentos e información (10 días), peticiones generales (15) y consultas a autoridades sobre materias a su cargo (30). Identificar primero la modalidad evita aplicar automáticamente el término general. El cómputo se rige por las reglas legales de días hábiles salvo disposición contraria. Si no se responde en los diez días, la solicitud de documentos se entiende aceptada y las copias deben entregarse dentro de los tres días siguientes.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65334",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1755_2015.htm",
     "id": 6,
     "opciones": {
       "a": "Quince días hábiles siguientes a la recepción.",
@@ -102,7 +102,7 @@
     "tema": "Conflicto de interés e imparcialidad",
     "pregunta": "Al revisar un asunto administrativo, el profesional advierte que su cónyuge tiene interés particular y directo en la decisión. ¿Cómo debe proceder?",
     "explicacion": "El interés particular y directo del cónyuge es causal de impedimento. Debe declararse por el procedimiento de los artículos 11 y 12 del CPACA. Informarlo al final, gestionar una renuncia informal o encargar el análisis a otro y firmar sin revelar el vínculo no sustituye ese trámite ni resuelve el conflicto.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1437_2011.htm",
     "id": 7,
     "opciones": {
       "a": "Continuar el trámite y revelar el vínculo familiar al presentar la decisión final.",
@@ -118,7 +118,7 @@
     "tema": "Contratación estatal: selección objetiva",
     "pregunta": "En la revisión preventiva de una contratación, se propone escoger un oferente por su buena relación con la entidad, pese a que los factores publicados favorecen a otro. ¿Cuál es el análisis correcto?",
     "explicacion": "La selección objetiva excluye motivos subjetivos y se rige por factores previamente establecidos, conforme al artículo 5 de la Ley 1150 de 2007. No equivale a elegir siempre el menor precio, pues la regla depende de la modalidad y del objeto.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=184686",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1150_2007.htm",
     "id": 8,
     "opciones": {
       "a": "Usar la confianza previa como factor adicional, explicándolo en el acta final.",
@@ -134,7 +134,7 @@
     "tema": "Gestión documental: trazabilidad",
     "pregunta": "Un expediente digital contiene dos versiones contradictorias de un informe técnico. ¿Qué manejo protege mejor la integridad del expediente?",
     "explicacion": "La Ley 594 de 2000 exige integridad, autenticidad, organización y conservación documental, especialmente en sus artículos 4, 12 y 19. La solución aplica esos principios al control de versiones: conservar conforme al procedimiento, identificar el documento vigente y documentar la corrección. Borrar sin constancia, mantener versiones contradictorias como definitivas o alterar fechas compromete la trazabilidad. No se afirma que la ley ordene conservar indefinidamente toda copia de trabajo.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4275",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_0594_2000.htm",
     "id": 9,
     "opciones": {
       "a": "Conservar la trazabilidad y distinguir la versión vigente según las reglas de archivo.",
@@ -289,7 +289,7 @@
     },
     "respuesta": "b",
     "explicacion": "La adaptación reduce vulnerabilidad y ajusta sistemas a efectos climáticos presentes o esperados. La mitigación reduce emisiones o mejora sumideros. El drenaje responde a los efectos del clima y la sustitución de equipos reduce emisiones. Clasificar ambas medidas igual o invertirlas confunde sus propósitos principales. Ley 1931 de 2018, artículos 1 y 3.",
-    "fuente_conceptual": "https://minvivienda.gov.co/sites/default/files/normativa/ley_1931_de_2018-gestion-cambio-climatico.pdf",
+    "fuente_conceptual": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/ley_1931_2018.pdf",
     "referencia_normativa": "Ley 1931 de 2018, arts. 1 y 3."
   },
   {

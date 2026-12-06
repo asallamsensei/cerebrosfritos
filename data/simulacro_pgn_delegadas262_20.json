@@ -40,10 +40,10 @@
     "tema": "Dependencia",
     "pregunta": "Un ministerio propone que la delegada que hace seguimiento a su sector quede subordinada a su viceministerio para aprobar el plan de vigilancia. ¿Cuál es la relación jerárquica aplicable?",
     "opciones": {
-      "a": "La delegada depende del viceministerio en asuntos sectoriales.",
-      "b": "La delegada depende del tribunal que conozca asuntos del sector.",
-      "c": "La delegada depende de la oficina de control interno ministerial.",
-      "d": "La delegada depende directamente del Procurador General."
+      "a": "Depende del Procurador General en lo jurídico y del ministerio para su plan de vigilancia.",
+      "b": "El Procurador General orienta sus actuaciones, pero la entidad vigilada aprueba su plan sectorial.",
+      "c": "Depende de la autoridad sectorial para programar el trabajo y es autónoma para ejecutarlo.",
+      "d": "Depende directamente del Procurador General; la coordinación sectorial no implica subordinación."
     },
     "respuesta": "d",
     "explicacion": "El parágrafo establece dependencia directa del Procurador General. La coordinación sectorial no permite trasladar esa dependencia a la entidad vigilada.",
@@ -295,10 +295,10 @@
     "tema": "Tutela en trámite",
     "pregunta": "En una tutela en curso se acredita un riesgo serio para derechos fundamentales. ¿Qué respuesta corresponde si resulta necesaria la intervención de la delegada competente?",
     "opciones": {
-      "a": "Resolver la tutela por delegación informal del juzgado que la conoce.",
-      "b": "Esperar a que concluya el trámite para intervenir ante una autoridad administrativa.",
-      "c": "Intervenir en la tutela ante la autoridad judicial que la tramita.",
-      "d": "Asumir la representación judicial privada de la parte accionante."
+      "a": "Dar traslado al juez y reservar la intervención hasta el trámite de revisión.",
+      "b": "Intervenir solo en segunda instancia si se impugna el fallo.",
+      "c": "Intervenir ante el juez que tramita la tutela si lo requieren los fines de la intervención.",
+      "d": "Tramitar primero el asunto ante la autoridad administrativa y luego valorar la intervención judicial."
     },
     "respuesta": "c",
     "explicacion": "El parágrafo permite intervenir en el trámite especial de tutela ante cualquier autoridad judicial cuando sea necesario para los fines protegidos, en armonía con el artículo 277.7 constitucional.",

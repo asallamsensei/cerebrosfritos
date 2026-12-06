@@ -261,9 +261,9 @@
     "tema": "Ministerio Público",
     "pregunta": "El Ministerio Público no presentó la demanda. En un incidente de un proceso contencioso-administrativo detecta un riesgo para el patrimonio público. ¿En qué calidad puede intervenir?",
     "opciones": {
-      "a": "Como coadyuvante de quien acredite un interés patrimonial propio.",
-      "b": "Como tercero que debe acreditar una afectación patrimonial de la Procuraduría.",
-      "c": "Como sujeto procesal especial, sin ser la parte demandante.",
+      "a": "Como coadyuvante de la entidad que solicita proteger los bienes discutidos en el incidente.",
+      "b": "Como tercero que debe acreditar interés patrimonial propio frente a lo discutido.",
+      "c": "Como sujeto procesal especial en defensa del patrimonio público.",
       "d": "Como parte demandante sobrevenida, previa reforma de la demanda."
     },
     "respuesta": "c",
@@ -279,9 +279,9 @@
     "pregunta": "En un proceso ejecutivo contencioso-administrativo, ¿qué decisiones señala el artículo 303 para notificación personal al Ministerio Público?",
     "opciones": {
       "a": "El mandamiento de pago, la sentencia y el primer auto de segunda instancia.",
-      "b": "La sentencia, la liquidación del crédito y el auto final de segunda instancia.",
-      "c": "El auto de medidas cautelares, la sentencia y el primer auto de primera instancia.",
-      "d": "El mandamiento de pago, el auto de pruebas y el último auto de segunda instancia."
+      "b": "El mandamiento de pago, la liquidación del crédito y la sentencia de primera instancia.",
+      "c": "El auto de medidas cautelares, la sentencia y el primer auto de segunda instancia.",
+      "d": "El mandamiento de pago, el auto de pruebas y el primer auto de segunda instancia."
     },
     "respuesta": "a",
     "explicacion": "En los ejecutivos el artículo 303 enumera el mandamiento de pago, la sentencia y el primer auto de segunda instancia.",
@@ -295,10 +295,10 @@
     "tema": "Ministerio Público",
     "pregunta": "Una demanda busca reparación patrimonial a cargo de una entidad pública. Hay indicios de dolo de un exservidor cuya conducta originó la demanda. ¿Qué puede hacer el Ministerio Público?",
     "opciones": {
-      "a": "Promover la condena patrimonial inmediata del exservidor, sin vincularlo primero al proceso.",
-      "b": "Solicitar que el exservidor sea vinculado al proceso.",
-      "c": "Disponer la vinculación mediante un acto propio y comunicar después esa decisión al juez.",
-      "d": "Esperar la condena contra la entidad y pedir entonces la vinculación en ese mismo proceso."
+      "a": "Pedir que en la sentencia se declare responsable directamente al exservidor sin vincularlo al proceso.",
+      "b": "Pedir al juez que vincule al exservidor al proceso por los indicios sobre su conducta.",
+      "c": "Ordenar la vinculación como agente y comunicar al juez la decisión.",
+      "d": "Esperar a que se resuelva la demanda para solicitar la vinculación en el mismo proceso."
     },
     "respuesta": "b",
     "explicacion": "El Ministerio Público puede solicitar la vinculación del servidor o exservidor por conducta dolosa o gravemente culposa en el supuesto descrito. Quien decide la solicitud es el juez.",
@@ -312,10 +312,10 @@
     "tema": "Ministerio Público",
     "pregunta": "Al intervenir en un proceso, el Ministerio Público encuentra razones para cuestionar un acto administrativo y un contrato estatal. ¿Qué par de pretensiones le atribuyen expresamente los numerales 2 y 3 del artículo 303?",
     "opciones": {
-      "a": "La inaplicación del acto y la revocatoria directa del contrato.",
-      "b": "La nulidad del acto y únicamente la suspensión del contrato.",
+      "a": "La inaplicación del acto administrativo y la revocación directa del contrato estatal.",
+      "b": "La nulidad del acto y la suspensión de la ejecución del contrato.",
       "c": "La nulidad del acto y la nulidad absoluta del contrato.",
-      "d": "La nulidad absoluta del contrato, pero no la nulidad del acto."
+      "d": "La nulidad absoluta del contrato y la inaplicación del acto."
     },
     "respuesta": "c",
     "explicacion": "El Ministerio Público está facultado para solicitar la nulidad de actos administrativos y la nulidad absoluta de contratos estatales. El juez decide sobre estas solicitudes.",
@@ -329,10 +329,10 @@
     "tema": "Ministerio Público",
     "pregunta": "Un juez imprueba mediante auto un acuerdo logrado en conciliación judicial. ¿Qué puede hacer el Ministerio Público frente a ese auto?",
     "opciones": {
-      "a": "Solicitar una nueva audiencia como única actuación posible frente al auto.",
-      "b": "Desistir de la conciliación en nombre de las partes para que el juez revoque el auto.",
-      "c": "Recurrir únicamente si el juez aprueba el acuerdo, no cuando lo imprueba.",
-      "d": "Interponer el recurso que corresponda contra ese auto."
+      "a": "Pedir al juez una nueva audiencia para reformular el acuerdo sin recurrir el auto.",
+      "b": "Pedir que se revoque por desistimiento de las partes sin interponer un recurso.",
+      "c": "Recurrir solo el auto que aprueba el acuerdo, pues la improbación no sería recurrible.",
+      "d": "Interponer el recurso correspondiente contra el auto que imprueba el acuerdo."
     },
     "respuesta": "d",
     "explicacion": "El artículo 303.4 permite recurrir los autos que aprueban o imprueban acuerdos de conciliación judicial. Debe usarse el recurso procedente, en función de los fines de la intervención del Ministerio Público; el Consejo de Estado distingue la carga de justificar el interés para recurrir cuando se actúa en audiencia de conciliación.",
@@ -403,7 +403,7 @@
       "d": "Remitir el asunto al tribunal para que fije una fórmula obligatoria antes de reanudar."
     },
     "respuesta": "c",
-    "explicacion": "Confirmada la jurisprudencia unificada aplicable y ante la negativa de la entidad, el agente suspende la audiencia para que el comité reconsidere su posición. Puede proponer una fórmula de acuerdo o explicar por qué estima inaplicable la jurisprudencia. El Decreto 42 de 2026 exige dejar en el acta las razones de la solicitud de reconsideración y que el comité se pronuncie sobre cada una.",
+    "explicacion": "Confirmada la jurisprudencia unificada aplicable y ante la negativa de la entidad, el agente suspende la audiencia para que el comité reconsidere su posición. Al reconsiderar, el comité de conciliación puede proponer una fórmula de arreglo o explicar por qué considera inaplicable la jurisprudencia unificada. El Decreto 42 de 2026 exige dejar en el acta las razones de la solicitud de reconsideración y que el comité se pronuncie sobre cada una.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
     "referencia": "Ley 1437 de 2011, art. 303, parágrafo; concordancias: Ley 2220 de 2022, art. 98.8 y Decreto 42 de 2026"
   }

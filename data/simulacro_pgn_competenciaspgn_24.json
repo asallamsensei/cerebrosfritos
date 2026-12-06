@@ -258,16 +258,16 @@
     "id": 16,
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Competencias comportamentales",
-    "tema": "Organización del trabajo · nivel B",
-    "pregunta": "En el segundo mes podrían coincidir dos audiencias y solo hay una persona habilitada para validar sus soportes. Las fechas aún se pueden acordar. ¿Cómo organizaría el trabajo?",
+    "tema": "Organización del trabajo · capacidad de revisión · nivel B",
+    "pregunta": "Tres entregas trimestrales requieren revisión de la misma especialista. No hay retrasos, pero su agenda solo tiene una mañana de revisión por semana. Los borradores se pueden preparar en paralelo. ¿Cómo distribuiría el trabajo?",
     "opciones": {
-      "a": "Completar de inmediato los soportes que ya están disponibles y programar después los que falten.",
-      "b": "Asignar primero los borradores y esperar la confirmación de las audiencias antes de distribuir la validación.",
-      "c": "Entregar a la persona habilitada una lista priorizada y pedirle que reporte cada posible retraso.",
-      "d": "Modelar ambas fechas posibles, reservar tiempo de validación y preparar una secuencia alterna de entregas."
+      "a": "Asignar el mismo tiempo de borrador a las tres entregas y revisar la primera que lo termine.",
+      "b": "Asignar una fecha de remisión común y pedir a la especialista que determine el orden más adelante.",
+      "c": "Preparar los tres borradores a la vez y programar sus revisiones al final del trimestre.",
+      "d": "Reservar cupos semanales según los vencimientos y escalonar los borradores para usarlos."
     },
     "respuesta": "d",
-    "explicacion": "Anticipa el cuello de botella, proyecta alternativas y ordena los recursos antes de que se confirme la simultaneidad.",
+    "explicacion": "La planificación a mediano plazo traduce la capacidad limitada en cupos reales y escalona los borradores para que cada entrega tenga revisión antes de su fecha. Repartir horas de borrador por igual o programar revisiones al final no asegura un cupo oportuno.",
     "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=28",
     "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Organización en el trabajo, nivel B, p. 28 del PDF."
   },
@@ -276,15 +276,15 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Competencias comportamentales",
     "tema": "Cumplimiento de parámetros de trabajo · nivel B",
-    "pregunta": "Su equipo debe entregar un informe abierto y un anexo reservado. El procedimiento exige publicar el informe en el repositorio de consulta y entregar el anexo por el canal institucional restringido. ¿Qué pauta daría?",
+    "pregunta": "El equipo prepara una versión divulgable de un informe y un anexo con datos reservados. Una compañera propone subir ambos juntos al repositorio de consulta para cumplir el plazo. El procedimiento distingue archivos públicos de archivos de acceso limitado. ¿Qué pauta daría?",
     "opciones": {
-      "a": "Enviar ambos por el canal restringido y entregar una copia del informe abierto si la solicitan.",
-      "b": "Publicar el informe en consulta y entregar el anexo solo por el canal restringido a sus destinatarios autorizados.",
-      "c": "Enviar el informe y el anexo juntos por el canal ordinario con una advertencia sobre circulación.",
-      "d": "Entregar primero el informe abierto y guardar el anexo hasta que el destinatario indique cómo recibirlo."
+      "a": "Usar el canal restringido para los dos archivos y atender luego solicitudes sobre el informe.",
+      "b": "Registrar por separado la versión de consulta y la entrega restringida del anexo a quienes pueden recibirlo.",
+      "c": "Publicar la versión divulgable y conservar el anexo en la carpeta del equipo hasta que lo pidan.",
+      "d": "Enviar conjuntamente los archivos a cada dependencia y pedir que no difundan el anexo."
     },
     "respuesta": "b",
-    "explicacion": "Aplica ambas reglas: publica el informe en el repositorio de consulta y entrega el anexo por el canal restringido, con el registro que corresponda.",
+    "explicacion": "Aplicar el procedimiento implica separar las dos entregas y registrar cada una según su destino. Restringir las dos dificulta la consulta; aplazar el anexo no cumple la entrega; enviarlo junto con el informe extiende indebidamente su circulación.",
     "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=12",
     "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Cumplimiento de parámetros de trabajo, nivel B, p. 12 del PDF."
   },
@@ -309,16 +309,16 @@
     "id": 19,
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Competencias comportamentales",
-    "tema": "Organización del trabajo · nivel B",
-    "pregunta": "El plan semestral prevé visitas de campo; en época de lluvias suelen cancelarse accesos. Parte de la revisión puede hacerse desde la sede. ¿Qué programación aprovecha mejor el semestre?",
+    "tema": "Organización del trabajo · seguimiento de hitos · nivel B",
+    "pregunta": "Un programa de cuatro meses incluye visitas, validación de registros y un informe final. El director quiere enterarse a tiempo si el avance compromete la fecha de entrega. ¿Qué esquema de seguimiento usaría?",
     "opciones": {
-      "a": "Escalonar las salidas antes y después de las lluvias y reservar revisión remota para posibles contingencias.",
-      "b": "Usar el promedio del semestre anterior para distribuir salidas y revisar mensualmente los incumplimientos.",
-      "c": "Mantener el orden mensual previsto y reasignar individualmente las visitas que deban cancelarse.",
-      "d": "Proponer que cada equipo priorice una zona y que reserve su tiempo de manera independiente."
+      "a": "Definir hitos verificables para visitas, validación e informe y revisar las desviaciones antes del siguiente hito.",
+      "b": "Hacer reuniones semanales para contar actividades terminadas sin relacionarlas con la fecha de entrega.",
+      "c": "Pedir al cierre de cada mes un informe narrativo sin fechas objetivo para las etapas.",
+      "d": "Verificar el porcentaje general al terminar las visitas y dejar los demás controles para el cierre."
     },
     "respuesta": "a",
-    "explicacion": "Usa un escenario futuro razonable para ordenar actividades y repartir el tiempo y los recursos en el mediano plazo.",
+    "explicacion": "Un plan de mediano plazo necesita hitos comprobables y momentos para comparar el avance real con lo previsto. Medir actividades aisladas, pedir informes narrativos o esperar al cierre no permite advertir pronto qué entrega depende de un retraso.",
     "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf#page=28",
     "referencia_normativa": "Diccionario de Competencias Comportamentales de la Procuraduría General de la Nación, Organización en el trabajo, nivel B, p. 28 del PDF."
   },

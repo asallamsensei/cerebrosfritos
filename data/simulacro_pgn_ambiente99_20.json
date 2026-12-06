@@ -159,13 +159,13 @@
     "tema": "CAR: participación comunitaria",
     "pregunta": "Durante un programa de restauración, un comité pide que la comunidad se vincule desde el diseño. El operador propone invitarla solo a la inauguración. ¿Qué actuación cumple mejor la función de la CAR?",
     "opciones": {
-      "a": "Convocar a la comunidad solo para informar la decisión ya adoptada.",
-      "b": "Asignar a la comunidad la decisión final sobre los permisos del proyecto.",
-      "c": "Promover su participación durante el desarrollo del programa de restauración.",
-      "d": "Encomendar a la comunidad la inspección con potestad de sancionar."
+      "a": "Socializar con la comunidad el plan completo después de aprobarlo.",
+      "b": "Invitarla a escoger actividades una vez estén definidas las prioridades de restauración.",
+      "c": "Involucrar a la comunidad en el diseño y durante el desarrollo del programa.",
+      "d": "Recoger comentarios en la evaluación de cierre para usarlos en otro programa."
     },
     "respuesta": "c",
-    "explicacion": "El numeral 3 dispone que la CAR promueva y desarrolle la participación comunitaria en programas ambientales. Esto no traslada a la comunidad competencias sancionatorias o de licenciamiento.",
+    "explicacion": "El artículo 31.3 encarga a las CAR promover y desarrollar la participación comunitaria en programas ambientales. En este caso, el aporte puede incidir desde el diseño y mantenerse en la ejecución; informar o recoger opiniones cuando ya cerraron las decisiones limita esa participación.",
     "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
     "referencia_normativa": "Ley 99 de 1993, art. 31, num. 3"
   },
@@ -335,8 +335,8 @@
       "d": "Veinte días hábiles siguientes a la radicación de la solicitud."
     },
     "respuesta": "a",
-    "explicacion": "El Ministerio expide términos genéricos; en su ausencia, la autoridad ambiental fija los específicos dentro de los 15 días hábiles siguientes a la radicación de la solicitud.",
+    "explicacion": "En el texto vigente del artículo 57 de la Ley 99, modificado por el artículo 178 de la Ley 1753 de 2015, si faltan términos genéricos, la autoridad ambiental fija los específicos dentro de los 15 días hábiles siguientes a la radicación de la solicitud.",
     "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
-    "referencia_normativa": "Ley 99 de 1993, art. 57"
+    "referencia_normativa": "Ley 99 de 1993, art. 57, modificado por la Ley 1753 de 2015, art. 178"
   }
 ]

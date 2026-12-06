@@ -13,7 +13,7 @@
     },
     "respuesta": "c",
     "explicacion": "El artículo 17 ordena requerir la subsanación dentro de los diez días siguientes a la radicación y concede hasta un mes para completar. La omisión subsanable no autoriza rechazo automático ni una decisión de fondo sin la información necesaria. La petición ya está radicada.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65334",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1755_2015.htm",
     "referencia_normativa": "Ley 1755 de 2015, art. 17."
   },
   {
@@ -30,7 +30,7 @@
     },
     "respuesta": "b",
     "explicacion": "El inciso segundo del artículo 20 ordena adoptar de inmediato las medidas urgentes necesarias cuando, por razones de salud o seguridad personal, peligra inminentemente la vida o la integridad del destinatario de la medida solicitada. Esto no reemplaza el trámite de la petición ni obliga a conceder todas sus pretensiones.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65334",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1755_2015.htm",
     "referencia_normativa": "Ley 1755 de 2015, art. 20."
   },
   {
@@ -47,7 +47,7 @@
     },
     "respuesta": "c",
     "explicacion": "La ampliación no es automática: debe comunicarse antes del vencimiento, explicar la demora y fijar un plazo razonable que no exceda del doble del inicialmente previsto. Un trámite interno o un aviso tardío no cumplen la regla.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65334",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1755_2015.htm",
     "referencia_normativa": "Ley 1755 de 2015, art. 14, parágrafo."
   },
   {
@@ -64,7 +64,7 @@
     },
     "respuesta": "c",
     "explicacion": "El artículo 28 distingue la respuesta a una consulta de una decisión obligatoria. Sin norma especial, el concepto no es de obligatorio cumplimiento o ejecución por razón de su autor, destinatario o forma de comunicación.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65334",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1755_2015.htm",
     "referencia_normativa": "Ley 1755 de 2015, art. 28."
   },
   {
@@ -81,7 +81,7 @@
     },
     "respuesta": "a",
     "explicacion": "La divulgación parcial evita extender la excepción a todo el documento. Debe conservarse protegida la parte indispensable y entregarse lo separable. El origen público del gasto no elimina una reserva válida; el acceso público no depende de acreditar interés particular.",
-    "fuente_conceptual": "https://www.cancilleria.gov.co/normograma/compilacion/docs/ley_1712_2014.htm",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1712_2014.htm",
     "referencia_normativa": "Ley 1712 de 2014, art. 21."
   },
   {
@@ -98,7 +98,7 @@
     },
     "respuesta": "c",
     "explicacion": "Motivar exige justificar la decisión con las pruebas e informes disponibles, y resolver las peticiones oportunamente planteadas. Acumular citas o prometer una explicación posterior no sustituye esa relación razonada.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1437_2011.htm",
     "referencia_normativa": "CPACA, art. 42."
   },
   {
@@ -115,7 +115,7 @@
     },
     "respuesta": "b",
     "explicacion": "El artículo 45 impide cambiar el sentido material mediante corrección formal. El número de palabras, la comunicación o la conveniencia del beneficiario no transforman una decisión nueva en un error de digitación.",
-    "fuente_conceptual": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=41249",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1437_2011.htm",
     "referencia_normativa": "CPACA, art. 45."
   },
   {
@@ -191,12 +191,12 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos generales",
     "tema": "Control presupuestal: alcance del saldo",
-    "pregunta": "Un proyecto dispone de 18 millones. Tiene compromisos vigentes por 11 millones, de los cuales ya pagó 7. Para este ejercicio no existen otras afectaciones. ¿Qué monto queda libre de esos compromisos?",
+    "pregunta": "Un proyecto dispone de 18 millones. Ha comprometido 11 millones en total, incluidos 7 millones que ya pagó. Para este ejercicio no existen otras afectaciones. ¿Qué monto queda libre de compromisos?",
     "opciones": {
       "a": "Once millones, al restar únicamente los pagos hechos del presupuesto disponible.",
       "b": "Catorce millones, al restar solo lo pendiente de pago del presupuesto disponible.",
       "c": "Cero millones, al restar los compromisos y también los pagos ya realizados.",
-      "d": "Siete millones, al restar los compromisos vigentes del presupuesto disponible."
+      "d": "Siete millones, al restar el total comprometido del presupuesto disponible."
     },
     "respuesta": "d",
     "explicacion": "18−11=7 millones. Los 7 pagados forman parte de los 11 comprometidos, no una afectación adicional. Restar solo pagos confunde caja con recursos libres de compromiso. El ejercicio simplifica deliberadamente las demás afectaciones presupuestales.",
@@ -414,13 +414,13 @@
     "tema": "Responsabilidad con la organización · B",
     "pregunta": "Una mejora en el trámite funciona en tu dependencia, pero otra oficina sigue repitiendo el mismo reproceso. No te han pedido ayuda y la mejora puede compartirse sin divulgar datos reservados. ¿Qué actuación aporta más a la organización?",
     "opciones": {
-      "a": "Documentar la mejora y proponer su adaptación conjunta con la otra oficina.",
-      "b": "Conservar la mejora en el equipo para mantener su ventaja en los indicadores.",
-      "c": "Enviar la plantilla sin explicar condiciones ni verificar si resuelve el problema.",
-      "d": "Pedir que la otra oficina copie el trámite aunque sus restricciones sean distintas."
+      "a": "Compartir la evidencia y probar con la otra oficina una versión adaptada.",
+      "b": "Enviar la plantilla y esperar sus comentarios.",
+      "c": "Pedir a la dirección que extienda a ambas oficinas la plantilla que ya funcionó.",
+      "d": "Medir los tiempos de cada oficina antes de proponer la mejora."
     },
     "respuesta": "a",
-    "explicacion": "La responsabilidad organizacional B favorece mejoras que contribuyan a los objetivos institucionales. Compartir requiere documentar y adaptar, no imponer una copia ciega ni proteger una ventaja interna. Caso pedagógico, no escala psicométrica oficial.",
+    "explicacion": "La responsabilidad con la organización favorece mejoras que aporten a más de una dependencia. Compartir evidencia y hacer una prueba conjunta permite adaptar la mejora. Difundir una plantilla, imponerla sin prueba o posponer su adopción solo para comparar tiempos no resuelve el reproceso identificado. Es un caso de práctica, no una escala oficial.",
     "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf",
     "referencia_normativa": "Diccionario PGN: responsabilidad con la organización, nivel B."
   },
@@ -431,13 +431,13 @@
     "tema": "Organización del trabajo · B",
     "pregunta": "Una dependencia externa retrasa el insumo que bloquea una etapa de un estudio. Otras actividades pueden avanzar. ¿Qué respuesta organiza mejor el trabajo sin ocultar el impacto?",
     "opciones": {
-      "a": "Detener el estudio completo hasta recibir el insumo para no cambiar el cronograma.",
-      "b": "Mantener todas las fechas iniciales y esperar que el equipo absorba luego el atraso.",
-      "c": "Sustituir el insumo pendiente por una estimación sin explicarla a los responsables.",
-      "d": "Reprogramar la etapa bloqueada y avanzar lo independiente, comunicando el ajuste."
+      "a": "Validar primero el insumo con la dependencia responsable y retomar después el calendario de trabajo original.",
+      "b": "Conservar las fechas y sumar personal cuando llegue el insumo.",
+      "c": "Adelantar tareas independientes y revisar el retraso al cerrar el periodo.",
+      "d": "Reordenar tareas según sus dependencias, adelantar las que ya pueden hacerse y acordar las nuevas fechas."
     },
     "respuesta": "d",
-    "explicacion": "La planificación de mediano plazo requiere reconocer dependencias y ajustar recursos y tiempos. Avanzar tareas independientes evita paralizar innecesariamente; comunicar el impacto permite coordinar. Una estimación oculta no resuelve la ausencia del insumo.",
+    "explicacion": "Planificar implica distinguir las etapas que pueden avanzar de las que dependen del insumo y coordinar el ajuste de fechas. Verificar el insumo no quita el bloqueo; sumar personal después no resuelve el impacto actual, y adelantar tareas sin comunicar cuándo cambia la entrega deja a otros descoordinados.",
     "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf",
     "referencia_normativa": "Diccionario PGN: organización en el trabajo, nivel B."
   },
@@ -448,13 +448,13 @@
     "tema": "Investigación · B",
     "pregunta": "Se repiten devoluciones de conceptos por causas desconocidas. Te piden diseñar con el equipo un estudio que sirva para mejorar el proceso. ¿Qué propuesta es más sólida?",
     "opciones": {
-      "a": "Examinar los casos exitosos para explicar las fallas sin revisar devoluciones.",
-      "b": "Aplicar una mejora piloto y usar solo los casos posteriores para estimar el cambio logrado.",
-      "c": "Comparar las áreas por volumen de devoluciones sin diferenciar tipos de casos.",
-      "d": "Definir variables, revisar una muestra pertinente y probar mejoras con el equipo."
+      "a": "Entrevistar a quienes tramitan los casos con más devoluciones.",
+      "b": "Aplicar un piloto y comparar las devoluciones antes y después, contando los casos sin separarlos por complejidad.",
+      "c": "Comparar tasas por área y proponer una sola pauta para todos los casos.",
+      "d": "Acordar variables, comparar casos similares devueltos y aceptados, y evaluar una mejora piloto."
     },
     "respuesta": "d",
-    "explicacion": "El nivel B implica diseñar con otros un estudio que oriente mejoras. Para explicar las devoluciones se necesitan casos pertinentes, variables comparables y una prueba de cambios; omitir los casos devueltos, prescindir de una línea de comparación o usar recuentos brutos no basta.",
+    "explicacion": "Para explicar las devoluciones hay que comparar casos pertinentes y distinguir causas antes de probar cambios. Las entrevistas y las tasas agregadas sirven para explorar, pero solas no contrastan hipótesis. Un piloto con recuentos brutos no separa el efecto de la intervención de cambios en el tipo de casos.",
     "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf",
     "referencia_normativa": "Diccionario PGN: investigación, nivel B."
   },
@@ -465,10 +465,10 @@
     "tema": "Pensamiento conceptual · A",
     "pregunta": "El equipo recibe muchas alertas con nombres distintos, pero sospechas que responden a tres mecanismos recurrentes. ¿Qué producto facilita una intervención consistente?",
     "opciones": {
-      "a": "Sistematizar la cronología y asignar actuaciones por fecha sin relacionar los mecanismos.",
-      "b": "Una tipología explicada con criterios, límites y rutas de actuación para cada grupo.",
-      "c": "Construir una tipología y usar para todas las categorías el mismo criterio de intervención.",
-      "d": "Crear un glosario común y dejar a cada analista definir los límites de sus categorías."
+      "a": "Ordenar las alertas en una cronología y fijar umbrales de actuación según su antigüedad y frecuencia.",
+      "b": "Crear una tipología con causas, límites y rutas de actuación según el grupo.",
+      "c": "Crear una tipología y aplicar una intervención estándar.",
+      "d": "Acordar un glosario y dejar a cada analista definir los límites de cada grupo."
     },
     "respuesta": "b",
     "explicacion": "El pensamiento conceptual A transforma información compleja en un esquema explicativo útil y directrices claras. La tipología debe tener sustento y límites, no forzar casos distintos en una sola categoría. Un listado o glosario por sí solo no organiza la intervención.",
@@ -482,10 +482,10 @@
     "tema": "Orientación a resultados · A",
     "pregunta": "Un plan logró todas sus reuniones, pero las verificaciones muestran que no redujo el problema buscado. ¿Qué decisión expresa mejor orientación a resultados?",
     "opciones": {
-      "a": "Mantener las reuniones y reforzar su registro para verificar el cumplimiento del plan original.",
-      "b": "Revisar causas y ajustar las acciones con metas de efecto y seguimiento verificable.",
-      "c": "Aumentar las reuniones y medir asistencia sin identificar qué explica la falta de efecto.",
-      "d": "Ajustar el procedimiento de las reuniones y evaluar su calidad como único indicador de éxito."
+      "a": "Reforzar el registro de las reuniones para seguir el plan.",
+      "b": "Revisar qué no funcionó, ajustar las acciones y medir si baja el problema.",
+      "c": "Aumentar la frecuencia de reuniones y comparar su asistencia por territorio antes y después del ajuste.",
+      "d": "Mejorar la calidad de las reuniones y usarla como medida de éxito."
     },
     "respuesta": "b",
     "explicacion": "La orientación a resultados exige lograr cambios, no confundir actividades con efectos. Revisar causas y ajustar acciones permite responder al desempeño observado. Cambiar retrospectivamente el objetivo o multiplicar actividades sin diagnóstico no demuestra logro.",
@@ -499,13 +499,13 @@
     "tema": "Cumplimiento de parámetros de trabajo · B",
     "pregunta": "Entra en vigor un procedimiento interno nuevo. Parte del equipo sigue usando el anterior por costumbre y aparecen entregas incompatibles. ¿Qué harías?",
     "opciones": {
-      "a": "Aclarar la regla vigente y coordinar su aplicación uniforme con el equipo.",
-      "b": "Permitir que cada integrante elija la versión con la que trabaje más rápido.",
-      "c": "Conservar el trámite anterior hasta que un destinatario rechace una entrega.",
-      "d": "Combinar pasos de ambos trámites sin verificar si existe autorización para ello."
+      "a": "Verificar a qué entregas aplica la nueva regla, acordar la transición y comprobar que el equipo la aplique.",
+      "b": "Compartir el procedimiento nuevo y revisar las dudas en el siguiente ciclo de trabajo.",
+      "c": "Mantener el trámite anterior en las entregas ya iniciadas, sin verificar si la regla vigente contempla una transición.",
+      "d": "Preparar una plantilla común con pasos de ambos trámites para reducir el retrabajo."
     },
     "respuesta": "a",
-    "explicacion": "El nivel B supone aplicar lineamientos y alinear el trabajo colectivo con los procedimientos definidos. Hay que aclarar vigencia y coordinar la transición, no dejar la regla a elección ni crear un procedimiento híbrido no autorizado.",
+    "explicacion": "El nivel B supone aplicar lineamientos y alinear el trabajo colectivo. Verificar vigencia y alcance permite aclarar qué sucede con cada entrega; revisar la transición evita respuestas incompatibles. Circular el documento, asumir una excepción o combinar trámites sin verificar la regla no garantiza su aplicación.",
     "fuente_conceptual": "https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf",
     "referencia_normativa": "Diccionario PGN: cumplimiento de parámetros de trabajo, nivel B."
   }

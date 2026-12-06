@@ -329,10 +329,10 @@
     "tema": "Actuación a favor de un sucesor menor",
     "pregunta": "El único llamado a suceder a una persona fallecida tras el despojo es su hija de doce años. El caso está listo para llevarse ante el juez. ¿Qué actuación prevé específicamente la Ley 1448 para este supuesto?",
     "opciones": {
-      "a": "Exigir autorización judicial para que la niña presente sola la demanda.",
-      "b": "Encargar al juez receptor de presentar la pretensión por la niña.",
-      "c": "Hacer que la Unidad de Restitución actúe en nombre de la hija y a su favor.",
-      "d": "Encargar a la Unidad para las Víctimas la representación en restitución."
+      "a": "Exigir que la demanda la promueva exclusivamente quien ejerce la representación legal de la niña.",
+      "b": "Solicitar al juez que designe un curador como condición para toda actuación de la Unidad.",
+      "c": "Hacer que la Unidad de Restitución actúe en nombre de la niña y a su favor.",
+      "d": "Pedir a la Unidad para las Víctimas que la represente en el trámite debido a su edad."
     },
     "respuesta": "c",
     "explicacion": "Cuando el llamado a suceder es menor de edad, la Ley 1448 encomienda la actuación en su nombre y a su favor a la Unidad de Restitución de Tierras. No es necesario que espere hasta cumplir dieciocho años.",

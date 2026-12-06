@@ -522,6 +522,10 @@ h1{
           <p id="errorCarga" role="alert"></p>
         </div>
 
+        <div id="recuperarMixtoPGN" class="hidden instrucciones">
+          <p id="errorMixtoPGN" role="alert"></p>
+          <button class="btn btn-ghost" id="reintentarMixtoPGN" type="button">Reintentar</button>
+        </div>
         <div class="topbar">
           <div class="badges">
             <span class="badge accent" id="badgeTipo">Simulacro</span>
@@ -1320,6 +1324,18 @@ function cargarSimulacro(archivo, ordenAleatorio = true){
   document.getElementById("btnResponder").disabled = true;
   document.getElementById("btnSiguiente").disabled = true;
   document.getElementById("cargaLocal").classList.add("hidden");
+  const recuperacion = document.getElementById("recuperarMixtoPGN");
+  const reintentar = document.getElementById("reintentarMixtoPGN");
+  const mensajeMixto = document.getElementById("errorMixtoPGN");
+  if(accesoActual?.mezclaPGN){
+    if(!recuperacion.classList.contains("hidden")){
+      mensajeMixto.innerText = "Cargando los tres bancos…";
+      reintentar.disabled = true;
+    }
+    document.getElementById("pregunta").innerText = "Cargando preguntas…";
+  }else{
+    recuperacion.classList.add("hidden");
+  }
   const leerBanco = ruta => fetch(ruta, esBancoProcuraduria() ? { cache: "no-store" } : {})
     .then(res => {
       if(!res.ok) throw new Error("No se encontró el archivo JSON en la ruta configurada.");
@@ -1333,14 +1349,29 @@ function cargarSimulacro(archivo, ordenAleatorio = true){
       }))).then(bancos => bancos.flat())
     : leerBanco(archivo);
   carga
-    .then(data => prepararPreguntas(data, ordenAleatorio))
+    .then(data => {
+      prepararPreguntas(data, ordenAleatorio);
+      if(!recuperacion.classList.contains("hidden")){
+        recuperacion.classList.add("hidden");
+        if(document.getElementById("zonaExamen").classList.contains("hidden")){
+          document.getElementById("btnRepetirFinal").focus();
+        }else{
+          const preguntaVisible = document.getElementById("pregunta");
+          preguntaVisible.setAttribute("tabindex", "-1");
+          preguntaVisible.focus();
+        }
+      }
+    })
     .catch(() => {
       document.getElementById("pregunta").innerText = "No se pudo cargar el simulacro automáticamente.";
       document.getElementById("errorCarga").innerText = location.protocol === "file:"
         ? "Al abrir el HTML directamente, el navegador puede bloquear la lectura automática. Selecciona abajo el JSON correspondiente."
         : "Revisa la ruta de la carpeta data o selecciona el JSON correspondiente desde tu equipo.";
       if(accesoActual?.mezclaPGN){
-        document.getElementById("errorCarga").innerText = "No se pudieron cargar los tres bancos. Actualiza la página para volver a intentarlo.";
+        mensajeMixto.innerText = "No se pudieron cargar los tres bancos del mixto. Revisa tu conexión e inténtalo de nuevo.";
+        recuperacion.classList.remove("hidden");
+        reintentar.disabled = false;
+        reintentar.onclick = () => cargarSimulacro(archivo, ordenAleatorio);
       }else document.getElementById("cargaLocal").classList.remove("hidden");
     });
 }
