@@ -89,15 +89,15 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "Retrasos de gestión en restitución",
-    "pregunta": "Una entidad acumula atrasos en asuntos de restitución. El equipo requiere estadísticas para evaluar cumplimiento, sin intervenir en un expediente individual. ¿Cuál es el fundamento más directo?",
+    "pregunta": "Una entidad acumula atrasos en trámites de restitución. La Delegada quiere establecer si es un problema general, sin intervenir en un expediente concreto. ¿Qué actuación corresponde?",
     "opciones": {
-      "a": "Intervención ante autoridades administrativas, por remisión al art. 27.",
-      "b": "Coordinación de agentes ante juzgados especializados, por el numeral 2.1.1.",
-      "c": "Vigilancia de bienes nacionales, por aplicación directa del art. 24.8.",
-      "d": "Control preventivo de gestión de Restitución de Tierras, por remisión al art. 24.2."
+      "a": "Remitir los expedientes demorados a la autoridad judicial para que decida su fondo.",
+      "b": "Solicitar la revisión de las sentencias ya dictadas para medir el desempeño de la entidad.",
+      "c": "Coordinar la intervención de un procurador judicial en uno de los trámites atrasados.",
+      "d": "Solicitar a la entidad datos sobre tiempos y expedientes pendientes para evaluar su gestión."
     },
     "respuesta": "d",
-    "explicacion": "El numeral 2.2 incluye el artículo 24.2, que permite pedir la información necesaria para evaluar el ejercicio de funciones públicas. La actuación busca evaluar el desempeño, no comparecer en un expediente particular.",
+    "explicacion": "Pedir datos para identificar un patrón de demoras es control preventivo de gestión. Intervenir ante una autoridad en un trámite individual es una actuación distinta.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
     "referencia_normativa": "Resolución 377 de 2022, art. 9, num. 2.2; Decreto Ley 262 de 2000, art. 24.2."
   },
@@ -106,15 +106,15 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "Visita de restitución",
-    "pregunta": "Se reporta manejo deficiente de expedientes en una entidad estatal de restitución y es necesaria una visita para garantizar principios de función pública. ¿Qué remisión respalda la visita?",
+    "pregunta": "Se detectan fallas de registro y custodia en una entidad estatal que tramita asuntos de restitución. Para verificar cómo funciona el proceso, ¿qué actuación preventiva puede adelantar la Delegada?",
     "opciones": {
-      "a": "La del numeral 2.2 al artículo 24.6, sobre visitas preventivas.",
-      "b": "La del numeral 2.1 al artículo 28, sobre intervención judicial.",
-      "c": "La del numeral 2.1.3 a la Corte Suprema, por afectar expedientes.",
-      "d": "La del numeral 3.2 al artículo 24.12, sobre servicios públicos."
+      "a": "Practicar una visita a la entidad para examinar el manejo de los expedientes.",
+      "b": "Intervenir ante el juez de restitución para que revise el fondo de cada expediente.",
+      "c": "Trasladar el asunto a la Delegada ambiental para que evalúe la ubicación de los predios.",
+      "d": "Pedir a la sala especializada del tribunal que decida los trámites que siguen abiertos."
     },
     "respuesta": "a",
-    "explicacion": "El numeral 2.2 incorpora las visitas del artículo 24.6 en materias de restitución, cuando se cumplen sus requisitos. Ni la existencia de expedientes ni su revisión convierte por sí sola la visita en intervención judicial.",
+    "explicacion": "Una visita permite verificar cómo actúa la entidad estatal. No sustituye sus decisiones ni implica que exista ya un proceso judicial o disciplinario.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
     "referencia_normativa": "Resolución 377 de 2022, art. 9, num. 2.2; Decreto Ley 262 de 2000, art. 24.6."
   },
@@ -157,15 +157,15 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "Juzgado administrativo",
-    "pregunta": "Un juzgado administrativo conoce de un proceso en materia ambiental. El equipo organiza la coordinación del procurador judicial I o II que actuará. ¿Qué apartado recoge expresamente esa sede?",
+    "pregunta": "Un juzgado administrativo conoce de una demanda sobre permisos de vertimiento. Lo que se necesita es coordinar la intervención judicial del Ministerio Público en el proceso, no una conciliación ni una visita. ¿Quién coordina?",
     "opciones": {
-      "a": "El numeral 2.1.1, dentro de la Delegada para la Restitución de Tierras.",
-      "b": "El numeral 3.1.1, dentro de la Delegada ambiental, minero-energética y agraria.",
-      "c": "El numeral 2.1.4, sobre intervención ante autoridades administrativas.",
-      "d": "El numeral 3.2, sobre control preventivo del ejercicio de funciones públicas."
+      "a": "La Delegada para Restitución de Tierras por tratarse de permisos sobre un predio.",
+      "b": "La Delegada para Asuntos Ambientales, Minero Energéticos y Agrarios.",
+      "c": "La Delegada para Conciliación Administrativa por la sede del proceso.",
+      "d": "La Delegada que haga el seguimiento preventivo general de la función pública."
     },
     "respuesta": "b",
-    "explicacion": "El numeral 3.1.1 menciona juzgados administrativos como sedes judiciales. No se debe confundir la especialidad administrativa de un juzgado con una autoridad administrativa que tramita un procedimiento.",
+    "explicacion": "La resolución incluye a los juzgados administrativos entre las sedes de intervención de los procuradores judiciales de asuntos ambientales y agrarios. La sede no convierte la intervención en una conciliación.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
     "referencia_normativa": "Resolución 377 de 2022, art. 9, nums. 3.1 y 3.1.1."
   },
@@ -191,15 +191,15 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "Asunto agrario en sede civil",
-    "pregunta": "Un asunto agrario que no versa sobre restitución se tramita ante un juzgado civil municipal competente. Se discute si esa sede cabe en la lista de coordinación. ¿Qué dice el artículo 9?",
+    "pregunta": "Un juzgado civil municipal competente tramita un litigio agrario ajeno a la restitución de tierras. ¿Impide el carácter municipal del juzgado que intervenga un procurador judicial de la especialidad ambiental y agraria?",
     "opciones": {
-      "a": "Solo la sede civil del circuito está prevista para la especialidad ambiental y agraria.",
-      "b": "La especialidad ambiental y agraria actúa allí solo si se trata de un juez administrativo.",
-      "c": "La sede civil municipal asigna el asunto agrario a Restitución de Tierras.",
-      "d": "Los juzgados civiles municipales están previstos para la especialidad ambiental y agraria."
+      "a": "Sí. Para esa especialidad, la intervención civil empieza en los juzgados del circuito.",
+      "b": "Sí. Esa coordinación solo opera ante juzgados de lo contencioso administrativo.",
+      "c": "No, pero la coordinación corresponde a Restitución de Tierras por ser un litigio agrario.",
+      "d": "No. La norma incluye los juzgados civiles municipales entre las sedes de esa especialidad."
     },
     "respuesta": "d",
-    "explicacion": "El numeral 3.1.3 incluye juzgados civiles del circuito, civiles municipales y promiscuos. La competencia material y las atribuciones del agente deben verificarse en el asunto concreto.",
+    "explicacion": "La lista de sedes de esa especialidad incluye los juzgados civiles municipales. Que el asunto sea agrario no lo convierte en un caso de restitución.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
     "referencia_normativa": "Resolución 377 de 2022, art. 9, num. 3.1.3."
   },
@@ -225,15 +225,15 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "Vigilancia del subsuelo",
-    "pregunta": "Un proyecto extractivo pone en riesgo un recurso nacional del subsuelo. ¿Cuál remisión permite a la Delegada ambiental promover protección por los funcionarios custodios?",
+    "pregunta": "Un proyecto extractivo pone en riesgo un recurso nacional del subsuelo. Aún no hay un proceso en el que intervenir. ¿Qué actuación preventiva corresponde respecto de ese recurso?",
     "opciones": {
-      "a": "El numeral 3.1 remite al artículo 28 para asumir la custodia directamente.",
-      "b": "El numeral 3.2 remite al artículo 24.8, sobre bienes y recursos nacionales.",
-      "c": "El numeral 2.2 remite al artículo 24.8 por tratarse de suelo o subsuelo.",
-      "d": "El numeral 3.1.5 le entrega las funciones de custodia de la entidad sectorial."
+      "a": "Pedir al juez civil que defina quién debe custodiar el recurso antes de actuar.",
+      "b": "Promover medidas de protección ante los funcionarios encargados del recurso.",
+      "c": "Coordinar una actuación de Restitución de Tierras por la ubicación del proyecto.",
+      "d": "Solicitar que la custodia del recurso se traslade a la Delegada ambiental."
     },
     "respuesta": "b",
-    "explicacion": "La remisión expresa al artículo 24.8 está en el numeral 3.2. Permite vigilar y procurar protección por los responsables; no entregar el recurso a la Delegada ni asignarle administración directa.",
+    "explicacion": "La Delegada puede promover la protección de los recursos nacionales ante quienes tienen el deber de custodiarlos. Eso no la convierte en entidad administradora del recurso.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
     "referencia_normativa": "Resolución 377 de 2022, art. 9, num. 3.2; Decreto Ley 262 de 2000, art. 24.8."
   },
@@ -242,15 +242,15 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "Eficiencia del servicio",
-    "pregunta": "En un asunto ambiental se detecta que la deficiente prestación de un servicio público agrava una afectación colectiva. Si el encargo es vigilar su eficiencia, ¿qué remisión aplica?",
+    "pregunta": "En un municipio, las fallas de recolección de residuos agravan una afectación ambiental. El encargo es verificar la eficiencia del servicio, sin asumir su operación ni actuar en un expediente. ¿Qué corresponde?",
     "opciones": {
-      "a": "La de 2.2 al artículo 24.12, dentro de restitución de tierras.",
-      "b": "La de 3.1 al artículo 27, para asumir la operación del servicio.",
-      "c": "La de 3.1 al artículo 31, para fiscalizar toda la facturación.",
-      "d": "La de 3.2 al artículo 24.12, dentro de la materia ambiental."
+      "a": "Revisar el cumplimiento de sentencias de restitución relativas a los predios afectados.",
+      "b": "Intervenir ante la autoridad ambiental en el trámite de un permiso de operación.",
+      "c": "Coordinar a un procurador judicial para intervenir en un litigio contra el operador.",
+      "d": "Vigilar preventivamente cómo se presta el servicio de recolección de residuos."
     },
     "respuesta": "d",
-    "explicacion": "El numeral 3.2 incorpora el artículo 24.12 en el ámbito ambiental, minero-energético y agrario. Se trata de vigilancia preventiva, no de administrar el servicio ni un control sin conexión con la materia.",
+    "explicacion": "La Delegada ambiental puede vigilar la prestación eficiente de los servicios públicos en asuntos de su competencia. Esa vigilancia no supone operar el servicio ni intervenir en un expediente.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
     "referencia_normativa": "Resolución 377 de 2022, art. 9, num. 3.2; Decreto Ley 262 de 2000, art. 24.12."
   },
@@ -259,15 +259,15 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "Acción popular",
-    "pregunta": "Un equipo estudia promover una acción popular conducente para proteger derechos colectivos ante una afectación ambiental. ¿Qué base específica debe examinar?",
+    "pregunta": "Una afectación ambiental amenaza derechos colectivos. El informe concluye que hay que estudiar una vía para pedirle a un juez que los proteja. ¿Qué actuación responde a ese objetivo?",
     "opciones": {
-      "a": "Solicitar que la Delegada para Restitución intervenga por recaer el asunto en suelo rural.",
-      "b": "Formular observaciones en el procedimiento con base en el artículo 27.",
-      "c": "La remisión de 3.2 al artículo 26.10 para promover acciones procedentes.",
-      "d": "Ejercer seguimiento de gestión con base en el artículo 24.2."
+      "a": "Solicitar al prestador un informe sobre la eficiencia del servicio en el sector.",
+      "b": "Presentar observaciones en el trámite administrativo de una licencia ambiental.",
+      "c": "Evaluar la promoción de una acción popular si concurren sus requisitos.",
+      "d": "Requerir información a los funcionarios encargados de custodiar el recurso afectado."
     },
     "respuesta": "c",
-    "explicacion": "El numeral 3.2 incorpora la facultad de interponer acciones conducentes del artículo 26.10 en esa materia. Promover una acción no supone dictar la sentencia ni sustituir competencias de gestión.",
+    "explicacion": "Promover una acción procedente para proteger derechos colectivos es distinto de pedir información o formular observaciones en un trámite. La acción popular es una vía que cabe evaluar según el caso.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
     "referencia_normativa": "Resolución 377 de 2022, art. 9, num. 3.2; Decreto Ley 262 de 2000, art. 26.10."
   },
@@ -276,15 +276,15 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "Remisión civil y agraria",
-    "pregunta": "Un caso agrario que no es de restitución llega a casación civil. El equipo debe estudiar si procede intervenir como Ministerio Público. ¿Cuál remisión de la resolución es específica para el supuesto?",
+    "pregunta": "Un litigio agrario que no versa sobre restitución llega a casación civil. Se estudia actuar como Ministerio Público en ese proceso. ¿Qué clase de actuación debe analizar el equipo?",
     "opciones": {
-      "a": "La del numeral 3.1 al artículo 31, de intervención en procesos civiles y agrarios.",
-      "b": "La del numeral 2.1 al artículo 29.11, aplicable a cualquier predio rural.",
-      "c": "La del numeral 3.2 al artículo 24.12, de prestación eficiente de servicios públicos.",
-      "d": "La del numeral 2.2 al artículo 24.1, para sustituir la decisión de casación."
+      "a": "Intervención judicial en materia civil y agraria por la Delegada de esa especialidad.",
+      "b": "Intervención de Restitución de Tierras por tratarse de un predio rural.",
+      "c": "Vigilancia preventiva de la eficiencia de servicios públicos en la zona rural.",
+      "d": "Intervención ante autoridad administrativa para defender derechos colectivos."
     },
     "respuesta": "a",
-    "explicacion": "El numeral 3.1 remite al artículo 31. En la sede de casación, esa norma contempla intervención para los fines protegidos cuando sea necesaria. La mera ruralidad no convierte el asunto en restitución.",
+    "explicacion": "La Delegada ambiental y agraria tiene funciones de intervención en asuntos de su especialidad, incluidas las que la resolución remite al régimen de procesos civiles y agrarios. Ni el carácter rural ni la sede de casación convierten el caso en restitución.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
     "referencia_normativa": "Resolución 377 de 2022, art. 9, num. 3.1; Decreto Ley 262 de 2000, art. 31.1."
   },
@@ -293,15 +293,15 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "Paso de vigilancia a intervención",
-    "pregunta": "La Delegada ambiental obtiene información por seguimiento preventivo. Después se inicia un procedimiento administrativo ante la autoridad competente y hay razones para defender derechos colectivos allí. ¿Qué distinción corresponde?",
+    "pregunta": "La Delegada ambiental solicita información para vigilar la gestión de una entidad. Luego se abre un trámite administrativo en el que se considera actuar para defender derechos colectivos. ¿Cómo se distinguen los dos pasos?",
     "opciones": {
-      "a": "La apertura del trámite convierte toda la vigilancia anterior en intervención judicial.",
-      "b": "El seguimiento se apoya en 3.2; intervenir en el trámite se examina bajo 3.1.",
-      "c": "El seguimiento y el trámite se rigen por 2.2 porque afectan a una comunidad rural.",
-      "d": "Ambos actos se fundan en 3.2 y facultan a la Delegada para resolver el trámite."
+      "a": "Ambos son vigilancia preventiva: no cambia el tipo de actuación al abrirse el trámite.",
+      "b": "El primero es control preventivo; el segundo se analiza como intervención administrativa.",
+      "c": "El primero es intervención administrativa; el segundo es solo seguimiento de la gestión.",
+      "d": "Ambos son intervención judicial: el interés colectivo define la naturaleza de los dos pasos."
     },
     "respuesta": "b",
-    "explicacion": "El seguimiento general y la intervención en una actuación concreta no son lo mismo. El 3.2 remite a funciones preventivas y el 3.1 al artículo 27 para intervención administrativa.",
+    "explicacion": "Pedir información para evaluar la gestión es preventivo. Comparecer como Ministerio Público en un trámite administrativo es intervención; abrir el trámite no cambia la naturaleza de la actuación anterior.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
     "referencia_normativa": "Resolución 377 de 2022, art. 9, nums. 3.1 y 3.2; Decreto Ley 262 de 2000, arts. 24.2 y 27."
   },
@@ -310,15 +310,15 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "Texto actualizado del numeral 3",
-    "pregunta": "Un cuadro de trabajo omite los asuntos minero-energéticos y afirma haberse basado solo en el texto original de 2022. ¿Cuál es el ajuste documental apropiado?",
+    "pregunta": "Una ficha hecha con el texto inicial de la resolución omite los asuntos minero-energéticos. El equipo va a usarla para orientar un caso nuevo. ¿Qué debe hacer antes de asignarlo?",
     "opciones": {
-      "a": "Mantener el texto inicial porque una resolución posterior no altera su alcance.",
-      "b": "Sustituir el numeral 3 por el 2 para todos los casos sobre predios de minería.",
-      "c": "Usar el numeral 3 consolidado con la modificación de la Resolución 211 de 2023.",
-      "d": "Usar el numeral 4 vigente como fuente de funciones ambientales y mineras."
+      "a": "Conservar la ficha, porque el título publicado en 2022 prevalece sobre los cambios posteriores.",
+      "b": "Asignarlo a Restitución de Tierras si el proyecto minero está en una zona rural.",
+      "c": "Contrastar la ficha con el texto consolidado e incluir la materia minero-energética.",
+      "d": "Usar las reglas generales de reparto sin verificar la competencia temática de la Delegada."
     },
     "respuesta": "c",
-    "explicacion": "La Resolución 195 de 2023 incorporó asuntos minero-energéticos y la Resolución 211 de 2023 dio al numeral 3 su redacción vigente. Para clasificar el expediente corresponde usar la versión consolidada, no el texto inicial aislado.",
+    "explicacion": "La modificación de 2023 incorporó expresamente los asuntos minero-energéticos en la redacción consolidada. La fecha original de la resolución no basta para determinar su alcance actual.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
     "referencia_normativa": "Resolución 377 de 2022, art. 9, num. 3, modificado por Resolución 211 de 2023, art. 2."
   },
@@ -327,16 +327,16 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "Remisiones comunes y diferentes",
-    "pregunta": "El equipo diseña una matriz para no asignar a Restitución todas las facultades preventivas de la Delegada ambiental. ¿Qué fila reproduce mejor la distribución de remisiones?",
+    "pregunta": "Hay dos tareas preventivas: A, visitar una entidad estatal por fallas de gestión en asuntos de restitución; B, vigilar la eficiencia de un servicio público en un asunto ambiental. ¿Cómo se asignan?",
     "opciones": {
-      "a": "Comparten todo el artículo 24; el ambiental se distingue solo por el artículo 31.",
-      "b": "Comparten art. 24.8 y 12; Restitución suma las visitas del art. 24.6.",
-      "c": "Comparten art. 26.10; el ambiental no recibe competencias del artículo 24.",
-      "d": "Comparten art. 24.1, 2, 5, 6 y 7; el ambiental suma 24.8, 24.12 y 26.10."
+      "a": "A, Delegada ambiental; B, Delegada de Restitución de Tierras.",
+      "b": "A y B, Delegada de Restitución de Tierras por el carácter preventivo.",
+      "c": "A y B, Delegada ambiental por tratarse de actuaciones sobre gestión pública.",
+      "d": "A, Delegada de Restitución de Tierras; B, Delegada ambiental."
     },
     "respuesta": "d",
-    "explicacion": "Los numerales 2.2 y 3.2 comparten cinco funciones preventivas, cada una dentro de su materia. El 3.2 agrega vigilancia de bienes y recursos nacionales, prestación eficiente de servicios públicos y promoción de acciones conducentes.",
+    "explicacion": "Las visitas preventivas forman parte de las herramientas de ambas delegadas en sus respectivas materias. La vigilancia de la prestación eficiente de servicios públicos es una facultad adicional de la Delegada ambiental.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
-    "referencia_normativa": "Resolución 377 de 2022, art. 9, nums. 2.2 y 3.2."
+    "referencia_normativa": "Resolución 377 de 2022, art. 9, nums. 2.2 y 3.2.; Decreto Ley 262 de 2000, art. 24, nums. 6 y 12."
   }
 ]
