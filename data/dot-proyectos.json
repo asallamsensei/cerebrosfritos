@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-08",
   "proyectos": [
     {
       "id": "canciones",
@@ -8,7 +8,7 @@
       "estado": "Disponible",
       "titulo": "Idiomas con canciones",
       "resumen": "Practica con canciones japonesas, chinas, coreanas e inglesas.",
-      "listo": "Catálogo entregado: 1.050 fichas en HTML y PDF con índice. Incluye 873 en japonés y 177 en mandarín, coreano e inglés.",
+      "listo": "Revisión editorial entregada: 1.050 fichas en HTML y PDF con índice. Las 873 entradas japonesas incluyen hoja de kanji con el estilo aprobado de Kimi no Kasa; las otras 177 son de mandarín, coreano e inglés.",
       "paso": "Tanda cerrada. Para usar el catálogo, elegir un género o una época y preparar una muestra de clase.",
       "enlace": [
         "Practicar canciones y series",
@@ -22,11 +22,15 @@
       "estado": "Disponible",
       "titulo": "Ruta de japonés",
       "resumen": "Pasa de reconocer kana a leer kanji y practicar para el JLPT.",
-      "listo": "Ejercicios de kana, kanji y vocabulario, con modos de práctica y repaso.",
+      "listo": "Mapa de práctica de kana, kanji y vocabulario. La portada general ya se puede leer en español, inglés y japonés; los aplicativos conservan su propio idioma.",
       "paso": "Armar una ruta de repaso que vaya de kana a vocabulario N5.",
       "enlace": [
         "Explorar japonés",
         "https://asallamsensei.com/japones.html"
+      ],
+      "alternativo": [
+        "Abrir la portada trilingüe",
+        "https://asallamsensei.com/"
       ]
     },
     {
@@ -35,12 +39,16 @@
       "categoria": "Idiomas",
       "estado": "Disponible",
       "titulo": "Japonés para turistas",
-      "resumen": "Practica situaciones de viaje y reconoce kanji útiles al moverte por Japón.",
-      "listo": "Audio de Emparejar y continuidad entre pestañas corregidos. Ya se puede repasar los errores.",
-      "paso": "La versión actual está aprobada. Más adelante: ampliar vocabulario y frases de viaje. La voz de Vocabulario Extra se revisará por separado.",
+      "resumen": "Estudia vocabulario y kanji útiles para viajar por Japón.",
+      "listo": "El vocabulario útil de viaje quedó reunido aquí. Las oraciones se practican en su aplicativo aparte. Emparejar conserva su secuencia de audio y está disponible el repaso de errores.",
+      "paso": "Mantener Turista centrado en vocabulario y kanji. Usar las oraciones para practicar situaciones completas.",
       "enlace": [
         "Practicar japonés de viaje",
         "https://asallamsensei.com/turista.html"
+      ],
+      "alternativo": [
+        "Practicar oraciones en japonés",
+        "https://asallamsensei.com/oraciones.html"
       ]
     },
     {
@@ -68,11 +76,15 @@
       "estado": "Disponible",
       "titulo": "Portugués para practicar",
       "resumen": "Repasa palabras por tema y practica recordarlas, reconocerlas y escribirlas.",
-      "listo": "Vocabulario organizado en bloques con actividades de práctica.",
-      "paso": "Elegir un bloque del curso y convertirlo en un repaso de cinco minutos.",
+      "listo": "El vocabulario del Kit de Brasil se incorporó a la práctica. Las palabras con grabación usan MP3; para las demás se mantiene el respaldo de voz brasileña cuando está disponible.",
+      "paso": "Completar las grabaciones por bloques con la lista ya preparada, priorizando los pilares en uso.",
       "enlace": [
         "Practicar portugués",
         "https://asallamsensei.com/portugues.html"
+      ],
+      "alternativo": [
+        "Abrir el Kit de Brasil",
+        "https://asallamsensei.com/brasil.html"
       ]
     },
     {
@@ -94,10 +106,10 @@
       "icono": "級",
       "categoria": "Simulacros",
       "estado": "Disponible",
-      "titulo": "Simulacro JLPT N5, N4 y N3",
+      "titulo": "Simulacro JLPT N5 a N1",
       "resumen": "Practica vocabulario, gramática, lectura y escucha con un banco distinto para cada nivel.",
-      "listo": "1.524 preguntas: 402 de N5, 510 de N4 y 612 de N3. Estudio, examen, solo escucha y repaso de errores. Las correcciones conocidas de los enunciados ya están incorporadas. La fuente japonesa ya está integrada para que los kanji no dependan de una fuente china del dispositivo.",
-      "paso": "Usar el banco para practicar. Como control puntual, escuchar dos grabaciones renovadas de N5; no hace falta rehacer el banco.",
+      "listo": "3.972 preguntas revisadas en cinco niveles. Cada banco tiene 6 veces las preguntas de un intento: N5 402, N4 510, N3 612, N2 642 y N1 606. Acceso sin clave, fuente japonesa, simulacro completo, repaso por tema, modo mixto y solo escucha.",
+      "paso": "Elegir un nivel y practicar. Es preparación no oficial; los bancos se dan por cerrados en tamaño.",
       "enlace": [
         "Abrir el simulacro JLPT",
         "https://asallamsensei.com/simulacro-jlpt.html"
@@ -114,11 +126,15 @@
       "estado": "Disponible",
       "titulo": "Procuraduría",
       "resumen": "Practica CPACA y Constitución y ambiente en un mismo simulador.",
-      "listo": "CPACA publicado. Constitución y ambiente integrado con 30 preguntas; se verificaron el temporizador del modo examen y las explicaciones del modo estudio.",
-      "paso": "Usar el simulacro ya publicado; repasar los temas donde haya más errores.",
+      "listo": "Siete simulacros temáticos nuevos integrados, con revisión editorial de 308 preguntas del conjunto. También está disponible la práctica de lógica transversal.",
+      "paso": "Empezar por la Resolución 377 o elegir el tema donde más cueste aplicar lo leído.",
       "enlace": [
         "Abrir simulacros de Procuraduría",
         "https://cerebrosfritos.com/simulacro.html"
+      ],
+      "alternativo": [
+        "Practicar lógica transversal",
+        "https://cerebrosfritos.com/simulacro-logica.html"
       ]
     },
     {
@@ -186,18 +202,18 @@
       "estado": "Material",
       "titulo": "Publicidad de cursos y materiales",
       "resumen": "Piezas con estética anime, crayón e híbrida para contar qué se aprende.",
-      "listo": "Material para cursos, simulacros y libros. La tanda de piezas para la segunda edición de Desapendéjate se cerró y entregó; no hay generación pendiente.",
-      "paso": "Escoger dos diseños de la tanda y comparar cuál comunica mejor el libro. No es necesario generar más piezas para hacer esa prueba."
+      "listo": "Tandas de campañas y láminas didácticas entregadas, incluidas 100 láminas de inglés, japonés, portugués, coreano y vida cotidiana. Las piezas entregadas no se publicaron en redes.",
+      "paso": "Escoger pocas piezas por servicio y revisar que la oferta y la llamada a la acción se lean bien en el celular."
     },
     {
       "id": "nhk-leccion-4",
       "icono": "文",
       "categoria": "Idiomas",
-      "estado": "Material",
-      "titulo": "NHK Easy Japanese · Lección 4",
-      "resumen": "Ficha de apoyo para seguir el diálogo y el video de la lección.",
-      "listo": "Word y PDF finales entregados: 18 fichas en dos páginas. Kane («dinero») y kin («oro») quedaron en fichas distintas.",
-      "paso": "Lección 4 cerrada. Las fichas no repiten contenido de las lecciones 1–3 con la misma función."
+      "estado": "En curso",
+      "titulo": "NHK Easy Japanese · Fichas de apoyo",
+      "resumen": "Vocabulario y notas para seguir los diálogos de NHK, con fichas listas para imprimir.",
+      "listo": "Lecciones 1 a 12 entregadas en Word y PDF. La lección 5 y su plantilla TXT fijan el estilo de las siguientes: japonés a 45 pt, furigana cercano y tablas claras.",
+      "paso": "Continuar desde la lección 13, en orden. Revisar contenido y maquetación de cada lección antes de entregar."
     },
     {
       "id": "cerebros-fritos-studio",
@@ -208,6 +224,44 @@
       "resumen": "Generador modular para convertir listas de palabras en actividades didácticas.",
       "listo": "Prototipo local v0.1.0 entregado. Genera seis tipos de actividades y exporta a HTML. La prueba en Linux Mint sigue pendiente.",
       "paso": "Abrir la versión existente en Linux Mint y generar un crucigrama y una sopa de letras con la misma lista de vocabulario."
+    },
+    {
+      "id": "kit-brasil",
+      "icono": "BR",
+      "categoria": "Libros",
+      "estado": "Disponible",
+      "titulo": "Kit de supervivencia en Brasil",
+      "resumen": "Guía de portugués brasileño para situaciones reales, con lectura web y material imprimible.",
+      "listo": "Edición web revisada, con portada nueva, índice en una columna por pilares y descargas en PDF por sección o del libro completo.",
+      "paso": "Completar audios por bloque y reutilizar las grabaciones en el libro y la práctica donde coincidan.",
+      "enlace": [
+        "Abrir el Kit de Brasil",
+        "https://asallamsensei.com/brasil.html"
+      ]
+    },
+    {
+      "id": "oido-absoluto",
+      "icono": "♪",
+      "categoria": "Herramientas",
+      "estado": "En revisión",
+      "titulo": "Oído Absoluto",
+      "resumen": "Entrenamiento para reconocer notas y ubicarlas en un teclado.",
+      "listo": "Auditoría de los cuatro modos terminada. Las propuestas todavía no están implementadas.",
+      "paso": "Corregir primero la reproducción en Comparar, el cierre de ronda y el teclado en celular; después probar rondas cortas por dominio.",
+      "enlace": [
+        "Abrir Oído Absoluto",
+        "https://asallamsensei.com/oido-absoluto.html"
+      ]
+    },
+    {
+      "id": "conversacion-japones",
+      "icono": "話",
+      "categoria": "Idiomas",
+      "estado": "Material",
+      "titulo": "Conversación cotidiana en japonés",
+      "resumen": "Frases comunes que se reutilizan al conversar, con kanji, ejercicios y audio.",
+      "listo": "Primera ficha, «¿Quedamos para comer?», entregada en PDF con un MP3 del diálogo completo.",
+      "paso": "Probar la ficha en clase y usar la misma estructura para la próxima conversación."
     }
   ],
   "hitos": [
@@ -481,6 +535,62 @@
       "texto": "Se verificaron los kanji en el texto, los enunciados y las opciones, sin cambiar las preguntas ni los audios.",
       "proyecto": "simulacro-jlpt",
       "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-07",
+      "titulo": "JLPT completo de N5 a N1",
+      "texto": "Cinco bancos revisados y publicados con 6× preguntas por intento, sin clave.",
+      "proyecto": "simulacro-jlpt",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-07",
+      "titulo": "Kit de Brasil en web",
+      "texto": "Se publicó la edición revisada con descargas en PDF. El índice por pilares se afinó después.",
+      "proyecto": "kit-brasil",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-07",
+      "titulo": "Auditoría de Oído Absoluto",
+      "texto": "Se revisaron cuatro modos. Los ajustes de audio, cierre de ronda y teclado móvil están pendientes.",
+      "proyecto": "oido-absoluto",
+      "tipo": "Revisión"
+    },
+    {
+      "fecha": "2026-12-08",
+      "titulo": "Portada en tres idiomas",
+      "texto": "Español por defecto, con opciones de inglés y japonés. No se cambió el idioma de los aplicativos.",
+      "proyecto": "japones",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-08",
+      "titulo": "Turista y Oraciones por separado",
+      "texto": "Turista queda para vocabulario y kanji. Las oraciones de viaje se practican en su aplicativo.",
+      "proyecto": "turista",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-08",
+      "titulo": "Primera ficha de conversación con audio",
+      "texto": "PDF y un MP3 de «¿Quedamos para comer?», con frases habituales, kanji y ejercicios.",
+      "proyecto": "conversacion-japones",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-08",
+      "titulo": "NHK: lecciones 1 a 12 entregadas",
+      "texto": "Las fichas nuevas siguen la plantilla de la lección 5. Se revisa cada Word y PDF antes de entregar.",
+      "proyecto": "nhk-leccion-4",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-08",
+      "titulo": "Material visual entregado",
+      "texto": "100 láminas didácticas en cinco series, además de las tandas de anuncios. Sin publicaciones en redes.",
+      "proyecto": "publicidad",
+      "tipo": "Entrega o prueba"
     }
   ],
   "ideas": [
@@ -706,16 +816,29 @@
         "Abrir Tarjetitas",
         "https://asallamsensei.com/tarjetitas.html"
       ]
+    },
+    {
+      "id": "inventario-web-diciembre",
+      "fecha": "2026-12-08",
+      "titulo": "Asallam Sensei y Cerebros Fritos",
+      "tipo": "Contenido y funcionamiento",
+      "estado": "Auditoría entregada",
+      "alcance": "59 páginas inventariadas: 50 de Asallam Sensei y 9 de Cerebros Fritos. Se revisaron navegación, duplicados, contenido y audio.",
+      "pendiente": "Priorizar por módulo. No retirar una página solo por no estar enlazada: puede haberse compartido por fuera."
     }
   ],
   "retomar": [
     {
-      "id": "cerebros-fritos-studio",
-      "motivo": "Probar el prototipo existente con una lista real de clase."
+      "id": "oido-absoluto",
+      "motivo": "Corregir audio y cierre de ronda antes de ampliar los ejercicios."
     },
     {
-      "id": "turista",
-      "motivo": "Más adelante: ampliar vocabulario y frases. No quedan pendientes los arreglos de audio y continuidad de la sesión."
+      "id": "kit-brasil",
+      "motivo": "Completar las grabaciones de portugués de los bloques que se están usando."
+    },
+    {
+      "id": "cerebros-fritos-studio",
+      "motivo": "Probar el prototipo existente con una lista real de clase."
     }
   ]
 }

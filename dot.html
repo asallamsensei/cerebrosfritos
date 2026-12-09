@@ -408,7 +408,7 @@ function conectarControles(){
 
 async function cargar(){
  try{
- const r=await fetch('./data/dot-proyectos.json?v=20261203');if(!r.ok)throw new Error(r.status);const d=await r.json();
+ const r=await fetch('./data/dot-proyectos.json?v=20261208');if(!r.ok)throw new Error(r.status);const d=await r.json();
  corteCatalogo=d.actualizado;proyectos=d.proyectos;ideas=d.ideas;auditorias=d.auditorias.slice().sort((a,b)=>b.fecha.localeCompare(a.fecha));consultas=d.consultas.slice().sort((a,b)=>b.fecha.localeCompare(a.fecha));hitos=d.hitos.slice().sort((a,b)=>b.fecha.localeCompare(a.fecha));
  for(const h of hitos)if(!fechas.has(h.proyecto))fechas.set(h.proyecto,h.fecha);
  for(const s of new Set(hitos.map(h=>lunes(h.fecha))))opcion('semanas',s,semana(s));
