@@ -3,8 +3,8 @@
     "id": "pgn-constitucion-01",
     "tipo_pregunta": "conocimiento",
     "categoria": "Ministerio Público",
-    "tema": "Art. 118 · Composición",
-    "pregunta": "¿Cuál grupo está integrado exclusivamente por autoridades o funcionarios expresamente mencionados en el artículo 118 como ejercientes del Ministerio Público?",
+    "tema": "Composición",
+    "pregunta": "Una cartilla confunde al Ministerio Público con otros órganos del Estado. ¿Cuál grupo debe aparecer completo en la sección «Quiénes ejercen el Ministerio Público»?",
     "opciones": {
       "a": "Defensor del Pueblo, alcaldes y procuradores delegados.",
       "b": "Procurador general, Defensor del Pueblo y personeros municipales.",
@@ -14,13 +14,14 @@
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 118. El artículo 118 incluye al procurador, al defensor, a los procuradores delegados, a los agentes del Ministerio Público ante las autoridades jurisdiccionales y a los personeros, entre otros funcionarios que determine la ley. Fiscalía y Contraloría no integran esa enumeración.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 118"
+    "referencia": "Constitución Política de Colombia, art. 118",
+    "referencia_normativa": "Constitución Política de Colombia, art. 118"
   },
   {
     "id": "pgn-constitucion-02",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Ministerio Público",
-    "tema": "Art. 118 · Finalidad",
+    "tema": "Finalidad",
     "pregunta": "Una personería recibe quejas por un trato discriminatorio de funcionarios municipales. Un funcionario sostiene que la protección de derechos humanos corresponde exclusivamente a la Defensoría. ¿Qué valoración es correcta?",
     "opciones": {
       "a": "La personería puede vigilar la conducta oficial, pero debe dejar la protección de derechos a la Defensoría.",
@@ -31,13 +32,14 @@
     "respuesta": "d",
     "explicacion": "Constitución Política, art. 118. El artículo 118 atribuye al Ministerio Público la guarda y promoción de derechos humanos, la protección del interés público y la vigilancia de la conducta oficial. Los personeros municipales lo ejercen, dentro de sus competencias.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 118"
+    "referencia": "Constitución Política de Colombia, art. 118",
+    "referencia_normativa": "Constitución Política de Colombia, art. 118"
   },
   {
     "id": "pgn-constitucion-03",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Ministerio Público",
-    "tema": "Art. 118 · Diferenciación institucional",
+    "tema": "Diferenciación institucional",
     "pregunta": "Un informe de la Procuraduría evalúa la conducta de servidores que omitieron tramitar solicitudes de una comunidad. ¿Qué función general del Ministerio Público se relaciona más directamente con este informe?",
     "opciones": {
       "a": "Control de legalidad de los actos administrativos.",
@@ -48,30 +50,32 @@
     "respuesta": "c",
     "explicacion": "Constitución Política, art. 118. El artículo 118 distingue la vigilancia de la conducta oficial como misión del Ministerio Público. No equivale al control fiscal, la persecución penal ni la función de juzgar.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 118"
+    "referencia": "Constitución Política de Colombia, art. 118",
+    "referencia_normativa": "Constitución Política de Colombia, art. 118"
   },
   {
     "id": "pgn-constitucion-04",
     "tipo_pregunta": "conocimiento",
     "categoria": "Función administrativa",
-    "tema": "Art. 209 · Principios constitucionales",
-    "pregunta": "¿Cuál conjunto contiene únicamente principios expresamente enunciados por el artículo 209 de la Constitución?",
+    "tema": "Principios constitucionales",
+    "pregunta": "Una entidad quiere aplicar el mismo criterio a casos equivalentes, impedir el uso del cargo en beneficio personal, lograr que el trámite cumpla su finalidad, evitar gastos innecesarios y difundir sus decisiones. ¿Qué principios corresponden, en ese orden?",
     "opciones": {
-      "a": "Moralidad, celeridad, transparencia, igualdad y economía.",
-      "b": "Igualdad, participación, coordinación, responsabilidad y eficacia.",
+      "a": "Igualdad, moralidad, economía, eficacia y publicidad.",
+      "b": "Igualdad, moralidad, eficacia, celeridad y publicidad.",
       "c": "Igualdad, moralidad, eficacia, economía y publicidad.",
-      "d": "Imparcialidad, buena fe, contradicción, eficiencia y publicidad."
+      "d": "Igualdad, moralidad, eficacia, economía y coordinación."
     },
     "respuesta": "c",
-    "explicacion": "El artículo 209 enumera igualdad, moralidad, eficacia, economía, celeridad, imparcialidad y publicidad. También ordena coordinar actuaciones, pero no incluye la coordinación en esa enumeración de principios.",
+    "explicacion": "Cada medida apunta a un principio distinto: trato equivalente (igualdad), integridad pública (moralidad), logro del fin (eficacia), uso razonable de recursos (economía) y difusión de decisiones (publicidad).",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 209"
+    "referencia": "Constitución Política de Colombia, art. 209",
+    "referencia_normativa": "Constitución Política de Colombia, art. 209"
   },
   {
     "id": "pgn-constitucion-05",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Función administrativa",
-    "tema": "Art. 209 · Moralidad e interés general",
+    "tema": "Moralidad e interés general",
     "pregunta": "Una oficina debe distribuir recursos para restaurar varias cuencas. El director propone favorecer una zona por vínculos personales, aunque los criterios técnicos muestran otra prioridad. ¿Cómo debe proceder la administración?",
     "opciones": {
       "a": "Asignar los recursos por criterios técnicos al servicio del interés general.",
@@ -82,14 +86,15 @@
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 209. El artículo 209 orienta la función administrativa al interés general y exige moralidad e imparcialidad. La divulgación de la decisión no corrige un criterio de favoritismo.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 209"
+    "referencia": "Constitución Política de Colombia, art. 209",
+    "referencia_normativa": "Constitución Política de Colombia, art. 209"
   },
   {
     "id": "pgn-constitucion-06",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Función administrativa",
-    "tema": "Art. 209 · Coordinación",
-    "pregunta": "Dos autoridades con competencias distintas sobre una cuenca reciben informes de contaminación. Cada una espera que la otra actúe y se duplican requerimientos a la comunidad. ¿Qué exige el artículo 209?",
+    "tema": "Coordinación",
+    "pregunta": "Dos autoridades con competencias distintas sobre una cuenca reciben informes de contaminación. Cada una espera que la otra actúe y se duplican requerimientos a la comunidad. ¿Cómo deben proceder para corregirlo?",
     "opciones": {
       "a": "Acumular los trámites en la autoridad que recibió primero los informes de contaminación.",
       "b": "Encargar a una autoridad la decisión de fondo para evitar duplicidad, aunque no tenga todas las competencias.",
@@ -99,14 +104,15 @@
     "respuesta": "c",
     "explicacion": "Constitución Política, art. 209. La coordinación administrativa busca el cumplimiento adecuado de los fines estatales. No implica que una entidad se apropie de competencias ajenas ni que la Procuraduría sustituya a la administración.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 209"
+    "referencia": "Constitución Política de Colombia, art. 209",
+    "referencia_normativa": "Constitución Política de Colombia, art. 209"
   },
   {
     "id": "pgn-constitucion-07",
     "tipo_pregunta": "conocimiento",
     "categoria": "Función administrativa",
-    "tema": "Art. 209 · Organización y control interno",
-    "pregunta": "¿Qué afirmación corresponde al diseño de la función administrativa previsto en el artículo 209?",
+    "tema": "Organización y control interno",
+    "pregunta": "Una entidad territorial reorganiza sus funciones y propone prescindir del control interno porque ya existe vigilancia externa. ¿Qué esquema de organización y control debe respetar?",
     "opciones": {
       "a": "Se desarrolla mediante descentralización, delegación y desconcentración, con control interno en todos los órdenes.",
       "b": "Se desarrolla mediante desconcentración y control judicial, con control interno reservado a organismos autónomos.",
@@ -116,14 +122,15 @@
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 209. El artículo 209 contempla descentralización, delegación y desconcentración de funciones. Además exige control interno de la administración pública en todos sus órdenes, conforme a la ley.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 209"
+    "referencia": "Constitución Política de Colombia, art. 209",
+    "referencia_normativa": "Constitución Política de Colombia, art. 209"
   },
   {
     "id": "pgn-constitucion-08",
     "tipo_pregunta": "conocimiento",
     "categoria": "Ministerio Público",
-    "tema": "Art. 275 · Dirección del Ministerio Público",
-    "pregunta": "De acuerdo con el artículo 275, ¿quién ostenta la dirección suprema del Ministerio Público?",
+    "tema": "Dirección del Ministerio Público",
+    "pregunta": "En una inducción se distingue entre ejercer funciones del Ministerio Público y dirigirlo a nivel nacional. ¿Quién tiene esa dirección suprema?",
     "opciones": {
       "a": "El presidente del Consejo de Estado.",
       "b": "El defensor del pueblo.",
@@ -133,13 +140,14 @@
     "respuesta": "d",
     "explicacion": "Constitución Política, art. 275. El artículo 275 atribuye la dirección suprema del Ministerio Público al procurador general. La pertenencia de otras autoridades al Ministerio Público no les confiere esa dirección suprema.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 275"
+    "referencia": "Constitución Política de Colombia, art. 275",
+    "referencia_normativa": "Constitución Política de Colombia, art. 275"
   },
   {
     "id": "pgn-constitucion-09",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Ministerio Público",
-    "tema": "Art. 275 · Dirección y composición",
+    "tema": "Dirección y composición",
     "pregunta": "En una capacitación se afirma que solo la Procuraduría puede ejercer el Ministerio Público porque el procurador general es su director supremo. ¿Cómo debe corregirse esa afirmación?",
     "opciones": {
       "a": "Reconocer que cada órgano del Ministerio Público ejerce dirección suprema en los asuntos de su competencia.",
@@ -150,13 +158,14 @@
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 275 y 118. La dirección prevista en el artículo 275 no elimina la pluralidad de autoridades del artículo 118 ni convierte todas sus competencias en atribuciones exclusivas de la Procuraduría.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, arts. 118 y 275"
+    "referencia": "Constitución Política de Colombia, arts. 118 y 275",
+    "referencia_normativa": "Constitución Política de Colombia, arts. 118 y 275"
   },
   {
     "id": "pgn-constitucion-10",
     "tipo_pregunta": "conocimiento",
     "categoria": "Ministerio Público",
-    "tema": "Art. 276 · Elección y período",
+    "tema": "Elección y período",
     "pregunta": "¿Qué combinación de órgano elector y duración del período del procurador general establece la Constitución?",
     "opciones": {
       "a": "Congreso en pleno, cinco años.",
@@ -167,14 +176,15 @@
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 276. El artículo 276 dispone que el Senado elige al procurador general para un período de cuatro años. No confiere la elección al Congreso en pleno ni al Consejo de Estado.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 276"
+    "referencia": "Constitución Política de Colombia, art. 276",
+    "referencia_normativa": "Constitución Política de Colombia, art. 276"
   },
   {
     "id": "pgn-constitucion-11",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Ministerio Público",
-    "tema": "Art. 276 · Integración de la terna",
-    "pregunta": "En la preparación de una elección del procurador general se propone una terna conformada por candidatos de tres instituciones. ¿Cuál propuesta se ajusta al artículo 276?",
+    "tema": "Integración de la terna",
+    "pregunta": "El Senado se prepara para elegir al procurador general. ¿De cuáles tres autoridades deben provenir las candidaturas de la terna?",
     "opciones": {
       "a": "Presidente de la República, Corte Suprema de Justicia y Consejo de Estado.",
       "b": "Presidente de la República, Corte Suprema de Justicia y Corte Constitucional.",
@@ -184,13 +194,14 @@
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 276. La terna se integra con candidatos del presidente de la República, de la Corte Suprema de Justicia y del Consejo de Estado. El Senado realiza la elección, no la integración de la terna.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 276"
+    "referencia": "Constitución Política de Colombia, art. 276",
+    "referencia_normativa": "Constitución Política de Colombia, art. 276"
   },
   {
     "id": "pgn-constitucion-12",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 277 · Vigilancia normativa",
+    "tema": "Vigilancia normativa",
     "pregunta": "Una autoridad agraria no ha adoptado las medidas ordenadas en una sentencia. La Procuraduría verifica el estado de cumplimiento, sin asumir el trámite judicial de ejecución. ¿Qué atribución ejerce principalmente?",
     "opciones": {
       "a": "Vigilar el cumplimiento de la sentencia por la autoridad obligada.",
@@ -201,14 +212,15 @@
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 277, numeral 1. El numeral 1 del artículo 277 permite vigilar la observancia de normas, actos y decisiones judiciales. Verificar cumplimiento no convierte a la Procuraduría en juez de ejecución.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 277, numeral 1"
+    "referencia": "Constitución Política de Colombia, art. 277, numeral 1",
+    "referencia_normativa": "Constitución Política de Colombia, art. 277, numeral 1"
   },
   {
     "id": "pgn-constitucion-13",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 277 · Derechos humanos e intereses sociales",
-    "pregunta": "En una zona de conflicto por tierras, una comunidad denuncia amenazas que dificultan el ejercicio de sus derechos. ¿Qué actuación encaja mejor en las funciones de protección del artículo 277?",
+    "tema": "Derechos humanos e intereses sociales",
+    "pregunta": "En una zona de conflicto por tierras, una comunidad denuncia amenazas que dificultan el ejercicio de sus derechos. ¿Qué actuación corresponde a la Procuraduría en materia de protección de derechos humanos?",
     "opciones": {
       "a": "Solicitar una decisión agraria provisional que defina quién tiene la titularidad de los predios.",
       "b": "Acompañar a la Defensoría, pero limitar la actuación de la Procuraduría al trámite disciplinario.",
@@ -218,13 +230,14 @@
     "respuesta": "c",
     "explicacion": "Constitución Política, art. 277, numerales 2 y 3. Los numerales 2 y 3 habilitan la protección de derechos humanos con auxilio del defensor del pueblo y la defensa de los intereses de la sociedad. No requieren convertir toda actuación en un expediente disciplinario.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 277, numerales 2 y 3"
+    "referencia": "Constitución Política de Colombia, art. 277, numerales 2 y 3",
+    "referencia_normativa": "Constitución Política de Colombia, art. 277, numerales 2 y 3"
   },
   {
     "id": "pgn-constitucion-14",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 277 · Defensa de intereses colectivos",
+    "tema": "Defensa de intereses colectivos",
     "pregunta": "Una asociación informa que la degradación de un humedal afecta a varias comunidades, pero aún no identifica a un funcionario que haya cometido una falta. ¿Qué fundamento permite actuar a la Procuraduría?",
     "opciones": {
       "a": "La vigilancia disciplinaria, condicionada a establecer antes una falta atribuible a un servidor público.",
@@ -235,14 +248,15 @@
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 277, numeral 4; 79. El numeral 4 del artículo 277 consagra la defensa del ambiente como interés colectivo. Esta misión es distinta de investigar y sancionar una falta disciplinaria; no atribuye por sí sola potestades de administración ambiental.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 277, numeral 4; 79"
+    "referencia": "Constitución Política de Colombia, art. 277, numeral 4; 79",
+    "referencia_normativa": "Constitución Política de Colombia, art. 277, numeral 4; 79"
   },
   {
     "id": "pgn-constitucion-15",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 277 · Diligencia y eficiencia",
-    "pregunta": "En una entidad se acumulan expedientes agrarios por falta de organización. Todavía no se ha establecido una conducta disciplinariamente relevante. ¿Cuál actuación se corresponde mejor con el numeral 5 del artículo 277?",
+    "tema": "Diligencia y eficiencia",
+    "pregunta": "En una entidad se acumulan expedientes agrarios por falta de organización. Todavía no se ha establecido una conducta disciplinariamente relevante. ¿Cómo puede actuar la Procuraduría para mejorar la gestión sin sustituir a la entidad?",
     "opciones": {
       "a": "Hacer seguimiento a la gestión para que los expedientes se tramiten con diligencia y eficiencia.",
       "b": "Fijar desde la Procuraduría el orden de los expedientes más antiguos.",
@@ -252,13 +266,14 @@
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 277, numeral 5; 209. El numeral 5 faculta a la Procuraduría para velar por el desempeño diligente y eficiente de la administración. El seguimiento no sustituye a la autoridad competente ni presupone que toda demora constituya falta.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 277, numeral 5; 209"
+    "referencia": "Constitución Política de Colombia, art. 277, numeral 5; 209",
+    "referencia_normativa": "Constitución Política de Colombia, art. 277, numeral 5; 209"
   },
   {
     "id": "pgn-constitucion-16",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 277 · Poder disciplinario preferente",
+    "tema": "Poder disciplinario preferente",
     "pregunta": "La oficina disciplinaria de una entidad territorial investiga la posible alteración de informes ambientales por un empleado público. ¿Qué atribución constitucional es pertinente para la Procuraduría?",
     "opciones": {
       "a": "Ejercer preferentemente el poder disciplinario y asumir la investigación conforme a la ley.",
@@ -269,14 +284,15 @@
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 277, numeral 6. El numeral 6 prevé la vigilancia superior de la conducta oficial, el poder disciplinario preferente, las investigaciones y las sanciones sujetas a la ley. La preferencia no elimina las garantías procesales.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 277, numeral 6"
+    "referencia": "Constitución Política de Colombia, art. 277, numeral 6",
+    "referencia_normativa": "Constitución Política de Colombia, art. 277, numeral 6"
   },
   {
     "id": "pgn-constitucion-17",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 277 · Intervención judicial",
-    "pregunta": "En un proceso judicial sobre restitución de tierras se advierte un riesgo para los derechos fundamentales de las personas afectadas. ¿Cuál actuación corresponde al Ministerio Público en virtud del numeral 7?",
+    "tema": "Intervención judicial",
+    "pregunta": "En un proceso judicial sobre restitución de tierras se advierte un riesgo para los derechos fundamentales de las personas afectadas. ¿Qué puede hacer el Ministerio Público sin asumir el papel del juez?",
     "opciones": {
       "a": "Abrir una investigación disciplinaria como vía principal para gestionar el riesgo advertido en el expediente.",
       "b": "Intervenir ante la autoridad agraria para que esta decida sobre el riesgo ya debatido en sede judicial.",
@@ -286,13 +302,14 @@
     "respuesta": "d",
     "explicacion": "Constitución Política, art. 277, numeral 7. El numeral 7 permite intervenir en procesos cuando resulte necesario para defender el orden jurídico, el patrimonio público o los derechos y garantías fundamentales. Intervenir no equivale a decidir como juez.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 277, numeral 7"
+    "referencia": "Constitución Política de Colombia, art. 277, numeral 7",
+    "referencia_normativa": "Constitución Política de Colombia, art. 277, numeral 7"
   },
   {
     "id": "pgn-constitucion-18",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 277 · Intervención administrativa",
+    "tema": "Intervención administrativa",
     "pregunta": "En una actuación administrativa minera se discute una decisión con posibles efectos sobre el patrimonio público. La Procuraduría presenta argumentos jurídicos en el expediente, sin resolver el trámite. ¿Cómo se clasifica esa actuación?",
     "opciones": {
       "a": "Vigilancia de la actividad administrativa, limitada a solicitar informes fuera del expediente.",
@@ -303,14 +320,15 @@
     "respuesta": "d",
     "explicacion": "Constitución Política, art. 277, numeral 7. El numeral 7 no restringe la intervención al ámbito judicial: también permite actuar ante autoridades administrativas para los fines constitucionales indicados. El interés patrimonial no convierte automáticamente la intervención en control fiscal.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 277, numeral 7"
+    "referencia": "Constitución Política de Colombia, art. 277, numeral 7",
+    "referencia_normativa": "Constitución Política de Colombia, art. 277, numeral 7"
   },
   {
     "id": "pgn-constitucion-19",
     "tipo_pregunta": "conocimiento",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 277 · Información y rendición de cuentas",
-    "pregunta": "¿Qué relación entre rendición de informes y obtención de información corresponde al artículo 277?",
+    "tema": "Información y rendición de cuentas",
+    "pregunta": "La Procuraduría prepara su informe anual y necesita reunir información para cumplir sus funciones. ¿A quién presenta el informe y de quién puede requerir la información necesaria?",
     "opciones": {
       "a": "Informe semestral al Senado y facultad de requerir información únicamente con autorización judicial.",
       "b": "Informe anual al Congreso y facultad de requerir información a servidores públicos y particulares.",
@@ -320,13 +338,14 @@
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 277, numerales 8 y 9. Los numerales 8 y 9 contemplan un informe anual al Congreso y la posibilidad de exigir la información necesaria a funcionarios públicos y particulares, en el marco de las competencias y límites aplicables.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 277, numerales 8 y 9"
+    "referencia": "Constitución Política de Colombia, art. 277, numerales 8 y 9",
+    "referencia_normativa": "Constitución Política de Colombia, art. 277, numerales 8 y 9"
   },
   {
     "id": "pgn-constitucion-20",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 277 · Vigilancia, disciplina e intervención",
+    "tema": "Vigilancia, disciplina e intervención",
     "pregunta": "En tres actuaciones independientes la Procuraduría (I) verifica el cumplimiento de un acto administrativo, (II) investiga una posible falta de un servidor y (III) participa ante un juez para proteger garantías fundamentales. ¿Cómo se clasifican, respectivamente?",
     "opciones": {
       "a": "Vigilancia normativa, intervención administrativa y ejercicio disciplinario.",
@@ -337,14 +356,15 @@
     "respuesta": "c",
     "explicacion": "Constitución Política, art. 277, numerales 1, 6, 7 y párrafo final. Los numerales 1, 6 y 7 permiten diferenciar esos tres ámbitos. El párrafo final del artículo 277 reconoce atribuciones de policía judicial y la posibilidad de interponer acciones necesarias; no transforma todas las actuaciones en procesos disciplinarios.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 277, numerales 1, 6, 7 y párrafo final"
+    "referencia": "Constitución Política de Colombia, art. 277, numerales 1, 6, 7 y párrafo final",
+    "referencia_normativa": "Constitución Política de Colombia, art. 277, numerales 1, 6, 7 y párrafo final"
   },
   {
     "id": "pgn-constitucion-21",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 278 · Desvinculación directa",
-    "pregunta": "Se estudia la aplicación de la atribución directa del procurador general respecto de un funcionario público que habría obtenido un beneficio patrimonial evidente e indebido mediante su cargo. ¿Qué exige expresamente el numeral 1 antes de desvincularlo?",
+    "tema": "Desvinculación directa",
+    "pregunta": "El procurador general estudia la desvinculación directa de un funcionario que habría obtenido un beneficio patrimonial evidente e indebido mediante su cargo. Si se reúnen los requisitos aplicables, ¿qué garantías debe respetar para adoptar esa decisión?",
     "opciones": {
       "a": "Dar audiencia previa al funcionario y motivar la decisión de desvinculación.",
       "b": "Oír al superior inmediato y solicitar ratificación del Congreso.",
@@ -354,14 +374,15 @@
     "respuesta": "a",
     "explicacion": "Constitución Política, art. 278, numeral 1. El numeral 1 del artículo 278 establece audiencia previa y motivación para la desvinculación por las causales constitucionales. No autoriza a prescindir del debido proceso ni de los límites legales y jurisprudenciales.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 278, numeral 1"
+    "referencia": "Constitución Política de Colombia, art. 278, numeral 1",
+    "referencia_normativa": "Constitución Política de Colombia, art. 278, numeral 1"
   },
   {
     "id": "pgn-constitucion-22",
     "tipo_pregunta": "conocimiento",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 278 · Fuero especial",
-    "pregunta": "¿Qué función directa establece el artículo 278 respecto de los procesos disciplinarios contra funcionarios sometidos a fuero especial?",
+    "tema": "Fuero especial",
+    "pregunta": "En un proceso disciplinario contra un funcionario sometido a fuero especial, ¿qué actuación asigna directamente la Constitución al procurador general?",
     "opciones": {
       "a": "Adelantar siempre el juzgamiento disciplinario definitivo.",
       "b": "Remover al funcionario por el solo hecho de existir el proceso.",
@@ -371,14 +392,15 @@
     "respuesta": "c",
     "explicacion": "Constitución Política, art. 278, numeral 2. El numeral 2 atribuye al procurador general la emisión de conceptos en dichos procesos. No establece que por esa sola disposición se convierta en autoridad de juzgamiento de todos los funcionarios aforados.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 278, numeral 2"
+    "referencia": "Constitución Política de Colombia, art. 278, numeral 2",
+    "referencia_normativa": "Constitución Política de Colombia, art. 278, numeral 2"
   },
   {
     "id": "pgn-constitucion-23",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 278 · Iniciativa y exhortación legislativa",
-    "pregunta": "El procurador general identifica un vacío normativo en una materia de su competencia y, además, considera insuficiente la legislación de protección de derechos humanos. ¿Qué combinación de actuaciones contempla el artículo 278?",
+    "tema": "Iniciativa y exhortación legislativa",
+    "pregunta": "El procurador general identifica un vacío normativo en una materia de su competencia y, además, considera insuficiente la legislación de protección de derechos humanos. ¿Qué puede hacer frente a esos dos problemas?",
     "opciones": {
       "a": "Exhortar al Congreso en derechos humanos, pero presentar proyectos de ley solo mediante el Gobierno.",
       "b": "Presentar proyectos de ley sobre cualquier materia y ordenar al Congreso darles prioridad de trámite.",
@@ -388,13 +410,14 @@
     "respuesta": "d",
     "explicacion": "Constitución Política, art. 278, numerales 3 y 4. Los numerales 3 y 4 permiten iniciativa legislativa en asuntos de su competencia y exhortación al Congreso en derechos humanos, además de exigir su cumplimiento a las autoridades competentes. La Procuraduría no se convierte en legislador.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 278, numerales 3 y 4"
+    "referencia": "Constitución Política de Colombia, art. 278, numerales 3 y 4",
+    "referencia_normativa": "Constitución Política de Colombia, art. 278, numerales 3 y 4"
   },
   {
     "id": "pgn-constitucion-24",
     "tipo_pregunta": "conocimiento",
     "categoria": "Atribuciones de la Procuraduría",
-    "tema": "Art. 278 · Funciones directas del procurador",
+    "tema": "Funciones directas del procurador",
     "pregunta": "¿Cuál par de actuaciones aparece expresamente entre las funciones directas del procurador general?",
     "opciones": {
       "a": "Rendir concepto en control de constitucionalidad y ratificar el nombramiento del Defensor del Pueblo.",
@@ -405,14 +428,15 @@
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 278, numerales 5 y 6. Los numerales 5 y 6 comprenden el concepto en procesos de control de constitucionalidad y la administración de su propio personal conforme a la ley. Rendir concepto no equivale a resolver el proceso constitucional.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 278, numerales 5 y 6"
+    "referencia": "Constitución Política de Colombia, art. 278, numerales 5 y 6",
+    "referencia_normativa": "Constitución Política de Colombia, art. 278, numerales 5 y 6"
   },
   {
     "id": "pgn-constitucion-25",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Ambiente y recursos naturales",
-    "tema": "Art. 79 · Participación ambiental",
-    "pregunta": "Una autoridad tramita un proyecto susceptible de afectar un río del que depende una comunidad. Afirma que basta con un estudio técnico y que la participación ciudadana es innecesaria. ¿Qué exige el artículo 79?",
+    "tema": "Participación ambiental",
+    "pregunta": "Una autoridad tramita un proyecto susceptible de afectar un río del que depende una comunidad. Afirma que basta con un estudio técnico y que la participación ciudadana es innecesaria. ¿Qué debe garantizar antes de decidir?",
     "opciones": {
       "a": "Vincular únicamente a propietarios que acrediten una afectación directa en sus predios.",
       "b": "Exponer el estudio técnico para que la comunidad lo conozca una vez tomada la decisión administrativa.",
@@ -422,13 +446,14 @@
     "respuesta": "d",
     "explicacion": "Constitución Política, art. 79, inciso primero. El derecho a un ambiente sano se acompaña de la garantía legal de participación en decisiones que puedan afectarlo. Participar no significa disponer automáticamente de un poder de veto ni reemplazar la decisión de la autoridad.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 79, inciso primero"
+    "referencia": "Constitución Política de Colombia, art. 79, inciso primero",
+    "referencia_normativa": "Constitución Política de Colombia, art. 79, inciso primero"
   },
   {
     "id": "pgn-constitucion-26",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Ambiente y recursos naturales",
-    "tema": "Art. 79 · Conservación y educación ambiental",
+    "tema": "Conservación y educación ambiental",
     "pregunta": "Una administración plantea reducir los programas de conservación de un ecosistema de especial importancia ecológica porque no produce ingresos y eliminar la educación ambiental asociada. ¿Qué criterio constitucional debe tener en cuenta?",
     "opciones": {
       "a": "Proteger la diversidad, conservar las áreas de especial importancia ecológica y fomentar la educación para esos fines.",
@@ -439,13 +464,14 @@
     "respuesta": "a",
     "explicacion": "El segundo inciso del artículo 79 ordena proteger la diversidad e integridad del ambiente, conservar las áreas de especial importancia ecológica y fomentar la educación para esos fines. Los deberes no dependen de rentabilidad económica.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 79, inciso segundo"
+    "referencia": "Constitución Política de Colombia, art. 79, inciso segundo",
+    "referencia_normativa": "Constitución Política de Colombia, art. 79, inciso segundo"
   },
   {
     "id": "pgn-constitucion-27",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Ambiente y recursos naturales",
-    "tema": "Art. 79 · Titularidad del derecho ambiental",
+    "tema": "Titularidad del derecho ambiental",
     "pregunta": "Vecinos que no son propietarios de terrenos cercanos a una explotación denuncian contaminación del aire. Se argumenta que no pueden invocar el derecho constitucional ambiental por no tener títulos de propiedad. ¿Qué respuesta es correcta?",
     "opciones": {
       "a": "El derecho se reconoce a los propietarios afectados y se extiende a terceros solo mediante autorización judicial.",
@@ -456,14 +482,15 @@
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 79; 277, numeral 4. El artículo 79 reconoce el derecho a todas las personas. El numeral 4 del artículo 277 fundamenta la defensa de los intereses colectivos ambientales por la Procuraduría, dentro de sus atribuciones.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 79; 277, numeral 4"
+    "referencia": "Constitución Política de Colombia, art. 79; 277, numeral 4",
+    "referencia_normativa": "Constitución Política de Colombia, art. 79; 277, numeral 4"
   },
   {
     "id": "pgn-constitucion-28",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Ambiente y recursos naturales",
-    "tema": "Art. 80 · Planificación y sostenibilidad",
-    "pregunta": "Una entidad propone autorizar un aprovechamiento de recursos naturales evaluando solo el beneficio económico inmediato, sin considerar la recuperación futura del recurso. ¿Qué enfoque exige el artículo 80?",
+    "tema": "Planificación y sostenibilidad",
+    "pregunta": "Una entidad propone autorizar un aprovechamiento de recursos naturales evaluando solo el beneficio económico inmediato, sin considerar la recuperación futura del recurso. ¿Qué enfoque debe aplicar al planificar su aprovechamiento?",
     "opciones": {
       "a": "Planificar el aprovechamiento según el rendimiento económico y revisar la restauración al concluir el proyecto.",
       "b": "Planificar el aprovechamiento con criterios de sostenibilidad, conservación, restauración o sustitución.",
@@ -473,14 +500,15 @@
     "respuesta": "b",
     "explicacion": "Constitución Política, art. 80, inciso primero. El primer inciso del artículo 80 exige planificación estatal para compatibilizar el aprovechamiento con la sostenibilidad y la conservación, restauración o sustitución del recurso. No impone una prohibición absoluta de aprovechamiento.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 80, inciso primero"
+    "referencia": "Constitución Política de Colombia, art. 80, inciso primero",
+    "referencia_normativa": "Constitución Política de Colombia, art. 80, inciso primero"
   },
   {
     "id": "pgn-constitucion-29",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Ambiente y recursos naturales",
-    "tema": "Art. 80 · Prevención, sanción y reparación",
-    "pregunta": "Una empresa causa deterioro de una quebrada. La autoridad ambiental competente impone una multa y considera innecesario exigir reparación porque ya sancionó la conducta. ¿Qué criterio impone el artículo 80?",
+    "tema": "Prevención, sanción y reparación",
+    "pregunta": "Una empresa deteriora una quebrada. La autoridad ambiental impone una multa y considera que con eso ya no debe exigir reparación. ¿Qué debe hacer frente al daño?",
     "opciones": {
       "a": "Exigir reparación solo cuando la multa resulte insuficiente para disuadir al responsable de otra infracción.",
       "b": "Exigir reparación si así lo decide la autoridad judicial que revise la legalidad de la sanción impuesta.",
@@ -490,13 +518,14 @@
     "respuesta": "d",
     "explicacion": "El artículo 80 distingue la prevención y el control del deterioro, la sanción legal y la exigencia de reparación del daño. La multa no reemplaza la reparación de la quebrada.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 80, inciso segundo"
+    "referencia": "Constitución Política de Colombia, art. 80, inciso segundo",
+    "referencia_normativa": "Constitución Política de Colombia, art. 80, inciso segundo"
   },
   {
     "id": "pgn-constitucion-30",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "Ambiente y recursos naturales",
-    "tema": "Art. 80 · Cooperación fronteriza",
+    "tema": "Cooperación fronteriza",
     "pregunta": "Un ecosistema compartido con un país vecino presenta deterioro que no puede controlarse adecuadamente mediante medidas aisladas de Colombia. ¿Qué deber constitucional resulta directamente pertinente?",
     "opciones": {
       "a": "Acordar límites territoriales nuevos como requisito previo para adoptar medidas de protección conjunta.",
@@ -507,6 +536,7 @@
     "respuesta": "c",
     "explicacion": "Constitución Política, art. 80, inciso tercero. El último inciso del artículo 80 ordena cooperación internacional para proteger ecosistemas fronterizos. La cooperación complementa las obligaciones estatales y no implica renunciar a la responsabilidad nacional.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/constitucion_politica_1991.htm",
-    "referencia": "Constitución Política de Colombia, art. 80, inciso tercero"
+    "referencia": "Constitución Política de Colombia, art. 80, inciso tercero",
+    "referencia_normativa": "Constitución Política de Colombia, art. 80, inciso tercero"
   }
 ]

@@ -14,7 +14,8 @@
     "respuesta": "c",
     "explicacion": "La defensa y la contradicción deben garantizarse en la actuación. La procedencia oficial de la prueba no sustituye la oportunidad de controvertirla.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 3.1"
+    "referencia": "Ley 1437 de 2011, art. 3.1",
+    "referencia_normativa": "Ley 1437 de 2011, art. 3.1"
   },
   {
     "id": "pgn-cpaca-2",
@@ -31,7 +32,8 @@
     "respuesta": "a",
     "explicacion": "El artículo 3.2 exige dar protección especial a las personas que, por su condición económica, física o mental, estén en debilidad manifiesta. El apoyo para participar no implica conceder la solicitud de fondo.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 3.2"
+    "referencia": "Ley 1437 de 2011, art. 3.2",
+    "referencia_normativa": "Ley 1437 de 2011, art. 3.2"
   },
   {
     "id": "pgn-cpaca-3",
@@ -48,14 +50,15 @@
     "respuesta": "d",
     "explicacion": "La imparcialidad impide orientar el procedimiento por afectos, intereses o motivaciones subjetivas.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 3.3"
+    "referencia": "Ley 1437 de 2011, art. 3.3",
+    "referencia_normativa": "Ley 1437 de 2011, art. 3.3"
   },
   {
     "id": "pgn-cpaca-4",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "CPACA",
     "tema": "Principios",
-    "pregunta": "Una persona pide consultar una actuación sin reserva legal y, en otro caso, la entidad difunde sus decisiones sin esperar solicitudes. ¿Qué principios del artículo 3 ilustra más directamente cada hecho, respectivamente?",
+    "pregunta": "Una persona pide consultar una actuación sin reserva legal y, en otro caso, la entidad difunde sus decisiones sin esperar solicitudes. ¿Qué principios ilustra más directamente cada hecho, respectivamente?",
     "opciones": {
       "a": "Responsabilidad y economía.",
       "b": "Transparencia y publicidad.",
@@ -65,7 +68,8 @@
     "respuesta": "b",
     "explicacion": "La transparencia permite conocer las actuaciones salvo reserva legal. La publicidad exige que la autoridad dé a conocer sus decisiones en la forma prevista por la ley, sin esperar una petición.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 3.8 y 3.9"
+    "referencia": "Ley 1437 de 2011, art. 3.8 y 3.9",
+    "referencia_normativa": "Ley 1437 de 2011, art. 3.8 y 3.9"
   },
   {
     "id": "pgn-cpaca-5",
@@ -82,7 +86,8 @@
     "respuesta": "b",
     "explicacion": "La coordinación exige concertar las actividades de las autoridades para cumplir sus funciones y reconocer los derechos, sin reasignar competencias.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 3.10"
+    "referencia": "Ley 1437 de 2011, art. 3.10",
+    "referencia_normativa": "Ley 1437 de 2011, art. 3.10"
   },
   {
     "id": "pgn-cpaca-6",
@@ -99,7 +104,8 @@
     "respuesta": "c",
     "explicacion": "La eficacia busca que el procedimiento cumpla su finalidad. Exige remover obstáculos puramente formales y sanear las irregularidades cuando la ley lo permita.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 3.11"
+    "referencia": "Ley 1437 de 2011, art. 3.11",
+    "referencia_normativa": "Ley 1437 de 2011, art. 3.11"
   },
   {
     "id": "pgn-cpaca-7",
@@ -116,7 +122,8 @@
     "respuesta": "a",
     "explicacion": "La celeridad comprende el impulso oficioso y el cumplimiento diligente de los términos legales.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 3.13"
+    "referencia": "Ley 1437 de 2011, art. 3.13",
+    "referencia_normativa": "Ley 1437 de 2011, art. 3.13"
   },
   {
     "id": "pgn-cpaca-8",
@@ -133,7 +140,8 @@
     "respuesta": "d",
     "explicacion": "La reposición la resuelve quien expidió el acto. Puede aclararlo, modificarlo, adicionarlo o revocarlo.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 74.1"
+    "referencia": "Ley 1437 de 2011, art. 74.1",
+    "referencia_normativa": "Ley 1437 de 2011, art. 74.1"
   },
   {
     "id": "pgn-cpaca-9",
@@ -150,7 +158,8 @@
     "respuesta": "c",
     "explicacion": "La apelación directa se presenta ante el funcionario que expidió el acto. La decide su inmediato superior administrativo o funcional, según corresponda. La reposición no es obligatoria.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 74.2 y 76"
+    "referencia": "Ley 1437 de 2011, art. 74.2 y 76",
+    "referencia_normativa": "Ley 1437 de 2011, art. 74.2 y 76"
   },
   {
     "id": "pgn-cpaca-10",
@@ -167,14 +176,15 @@
     "respuesta": "d",
     "explicacion": "El artículo 74 excluye la apelación contra actos de los representantes legales y jefes superiores de entidades y organismos territoriales.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 74.2"
+    "referencia": "Ley 1437 de 2011, art. 74.2",
+    "referencia_normativa": "Ley 1437 de 2011, art. 74.2"
   },
   {
     "id": "pgn-cpaca-11",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "CPACA",
     "tema": "Recursos administrativos",
-    "pregunta": "Se notifica el rechazo de una apelación. ¿Qué combinación identifica el recurso procedente, la autoridad y su término según el artículo 74?",
+    "pregunta": "A una persona le notifican que rechazaron su apelación contra un acto administrativo. Quiere impugnar ese rechazo. ¿Qué recurso puede presentar, ante quién y en qué plazo?",
     "opciones": {
       "a": "Queja ante el superior, dentro de cinco días de la notificación.",
       "b": "Queja ante el superior, dentro de diez días de la notificación.",
@@ -184,7 +194,8 @@
     "respuesta": "a",
     "explicacion": "La queja es facultativa y se interpone directamente ante el superior dentro de los cinco días siguientes a la notificación. Debe adjuntarse copia de la decisión que rechazó la apelación.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 74.3"
+    "referencia": "Ley 1437 de 2011, art. 74.3",
+    "referencia_normativa": "Ley 1437 de 2011, art. 74.3"
   },
   {
     "id": "pgn-cpaca-12",
@@ -201,7 +212,8 @@
     "respuesta": "b",
     "explicacion": "Por regla general tampoco hay recurso contra los actos generales, de trámite o de ejecución. El artículo 75 admite excepciones cuando exista norma expresa.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 75"
+    "referencia": "Ley 1437 de 2011, art. 75",
+    "referencia_normativa": "Ley 1437 de 2011, art. 75"
   },
   {
     "id": "pgn-cpaca-13",
@@ -218,7 +230,8 @@
     "respuesta": "d",
     "explicacion": "Los diez días se cuentan desde que queda surtida la notificación por aviso en los términos del artículo 69, no desde la expedición del acto. El término de cinco días corresponde a la queja contra el rechazo de una apelación.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 76"
+    "referencia": "Ley 1437 de 2011, art. 76",
+    "referencia_normativa": "Ley 1437 de 2011, art. 76"
   },
   {
     "id": "pgn-cpaca-14",
@@ -235,14 +248,15 @@
     "respuesta": "b",
     "explicacion": "Para los actos presuntos el artículo 76 no aplica el término ordinario desde una notificación. Permite recurrir en cualquier tiempo salvo si ya se acudió al juez.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 76"
+    "referencia": "Ley 1437 de 2011, art. 76",
+    "referencia_normativa": "Ley 1437 de 2011, art. 76"
   },
   {
     "id": "pgn-cpaca-15",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "CPACA",
     "tema": "Recursos administrativos",
-    "pregunta": "Frente a un acto definitivo apelable, la autoridad competente se niega a recibir el escrito de apelación. ¿Qué vía contempla el artículo 76 para lograr que sea recibido y tramitado?",
+    "pregunta": "Frente a un acto definitivo apelable, la autoridad se niega a recibir el escrito de apelación. No ha dictado una decisión de rechazo. ¿Ante quién puede presentar el escrito para que se ordene recibirlo y tramitarlo?",
     "opciones": {
       "a": "Presentar el escrito al procurador regional o al personero municipal.",
       "b": "Presentar el escrito al defensor regional o al contralor municipal.",
@@ -252,7 +266,8 @@
     "respuesta": "a",
     "explicacion": "La persona puede presentar el escrito ante el procurador regional o el personero municipal para que ordene su recepción y trámite e imponga las sanciones si hay lugar. Negarse a recibir el escrito no equivale a rechazar formalmente la apelación.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 76"
+    "referencia": "Ley 1437 de 2011, art. 76",
+    "referencia_normativa": "Ley 1437 de 2011, art. 76"
   },
   {
     "id": "pgn-cpaca-16",
@@ -269,14 +284,15 @@
     "respuesta": "c",
     "explicacion": "El Ministerio Público puede actuar como demandante o sujeto procesal especial e intervenir en procesos e incidentes para defender el orden jurídico, el patrimonio público y los derechos y garantías fundamentales.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 303, inciso primero"
+    "referencia": "Ley 1437 de 2011, art. 303, inciso primero",
+    "referencia_normativa": "Ley 1437 de 2011, art. 303, inciso primero"
   },
   {
     "id": "pgn-cpaca-17",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "CPACA",
     "tema": "Ministerio Público",
-    "pregunta": "En un proceso ejecutivo contencioso-administrativo, ¿qué decisiones señala el artículo 303 para notificación personal al Ministerio Público?",
+    "pregunta": "Una oficina judicial prepara las notificaciones personales al Ministerio Público en un proceso ejecutivo contencioso-administrativo. ¿Qué decisiones debe incluir?",
     "opciones": {
       "a": "El mandamiento de pago, la sentencia y el primer auto de segunda instancia.",
       "b": "El mandamiento de pago, la liquidación del crédito y la sentencia de primera instancia.",
@@ -286,7 +302,8 @@
     "respuesta": "a",
     "explicacion": "En los ejecutivos el artículo 303 enumera el mandamiento de pago, la sentencia y el primer auto de segunda instancia.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 303, inciso segundo"
+    "referencia": "Ley 1437 de 2011, art. 303, inciso segundo",
+    "referencia_normativa": "Ley 1437 de 2011, art. 303, inciso segundo"
   },
   {
     "id": "pgn-cpaca-18",
@@ -303,14 +320,15 @@
     "respuesta": "b",
     "explicacion": "El Ministerio Público puede solicitar la vinculación del servidor o exservidor por conducta dolosa o gravemente culposa en el supuesto descrito. Quien decide la solicitud es el juez.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 303.1"
+    "referencia": "Ley 1437 de 2011, art. 303.1",
+    "referencia_normativa": "Ley 1437 de 2011, art. 303.1"
   },
   {
     "id": "pgn-cpaca-19",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "CPACA",
     "tema": "Ministerio Público",
-    "pregunta": "Al intervenir en un proceso, el Ministerio Público encuentra razones para cuestionar un acto administrativo y un contrato estatal. ¿Qué par de pretensiones le atribuyen expresamente los numerales 2 y 3 del artículo 303?",
+    "pregunta": "Al intervenir en un proceso, el Ministerio Público encuentra razones para cuestionar la validez de un acto administrativo y de un contrato estatal. ¿Qué declaración puede pedirle al juez en cada caso?",
     "opciones": {
       "a": "La inaplicación del acto administrativo y la revocación directa del contrato estatal.",
       "b": "La nulidad del acto y la suspensión de la ejecución del contrato.",
@@ -320,7 +338,8 @@
     "respuesta": "c",
     "explicacion": "El Ministerio Público está facultado para solicitar la nulidad de actos administrativos y la nulidad absoluta de contratos estatales. El juez decide sobre estas solicitudes.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 303.2 y 303.3"
+    "referencia": "Ley 1437 de 2011, art. 303.2 y 303.3",
+    "referencia_normativa": "Ley 1437 de 2011, art. 303.2 y 303.3"
   },
   {
     "id": "pgn-cpaca-20",
@@ -337,7 +356,8 @@
     "respuesta": "d",
     "explicacion": "El artículo 303.4 permite recurrir los autos que aprueban o imprueban acuerdos de conciliación judicial. Debe usarse el recurso procedente, en función de los fines de la intervención del Ministerio Público; el Consejo de Estado distingue la carga de justificar el interés para recurrir cuando se actúa en audiencia de conciliación.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 303.4"
+    "referencia": "Ley 1437 de 2011, art. 303.4",
+    "referencia_normativa": "Ley 1437 de 2011, art. 303.4"
   },
   {
     "id": "pgn-cpaca-21",
@@ -354,7 +374,8 @@
     "respuesta": "b",
     "explicacion": "La economía exige usar los recursos con austeridad y eficiencia, sin reducir la calidad de la actuación ni la protección de derechos.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 3.12"
+    "referencia": "Ley 1437 de 2011, art. 3.12",
+    "referencia_normativa": "Ley 1437 de 2011, art. 3.12"
   },
   {
     "id": "pgn-cpaca-22",
@@ -371,31 +392,33 @@
     "respuesta": "d",
     "explicacion": "Cuando procede la apelación, el artículo 76 exige interponerla para acceder a la jurisdicción en el supuesto planteado. Puede interponerse directamente o como subsidiaria. La reposición y la queja son facultativas.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 76"
+    "referencia": "Ley 1437 de 2011, art. 76",
+    "referencia_normativa": "Ley 1437 de 2011, art. 76"
   },
   {
     "id": "pgn-cpaca-23",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "CPACA",
     "tema": "Ministerio Público",
-    "pregunta": "Además de intervenir en un proceso, ¿qué facultades especiales de carácter procesal reconoce el artículo 303 al Ministerio Público?",
+    "pregunta": "En un asunto contencioso-administrativo, el Ministerio Público estudia vías excepcionales para actuar frente a providencias judiciales. ¿Qué par de herramientas puede usar si se cumplen sus requisitos?",
     "opciones": {
       "a": "Interponer recursos extraordinarios y solicitar la revisión eventual de providencias.",
       "b": "Interponer recursos extraordinarios y decidir por sí mismo la revisión eventual.",
-      "c": "Solicitar la extensión de jurisprudencia, pero no la revisión eventual de providencias.",
+      "c": "Solicitar la extensión de jurisprudencia y ordenar la revisión eventual.",
       "d": "Solicitar la revisión eventual, pero reservar los recursos extraordinarios a las partes."
     },
     "respuesta": "a",
     "explicacion": "Puede interponer los recursos extraordinarios del Código y solicitar la extensión de jurisprudencia y la aplicación del mecanismo de revisión eventual. No le corresponde resolver esas solicitudes.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 303.5 y 303.6"
+    "referencia": "Ley 1437 de 2011, art. 303.5 y 303.6",
+    "referencia_normativa": "Ley 1437 de 2011, art. 303.5 y 303.6"
   },
   {
     "id": "pgn-cpaca-24",
     "tipo_pregunta": "juicio_situacional",
     "categoria": "CPACA",
     "tema": "Ministerio Público",
-    "pregunta": "En una conciliación prejudicial, el agente del Ministerio Público confirma que hay jurisprudencia unificada aplicable y la autoridad convocada se niega a conciliar. ¿Qué debe hacer el agente según el artículo 303?",
+    "pregunta": "En una conciliación prejudicial, el agente del Ministerio Público confirma que hay jurisprudencia unificada aplicable y la autoridad convocada se niega a conciliar. ¿Qué actuación corresponde ante esa negativa?",
     "opciones": {
       "a": "Reanudar la audiencia para que el juez ordene acoger la propuesta de la parte convocante.",
       "b": "Declarar concluida la audiencia para que el comité notifique que no habrá arreglo.",
@@ -405,6 +428,7 @@
     "respuesta": "c",
     "explicacion": "Confirmada la jurisprudencia unificada aplicable y ante la negativa de la entidad, el agente suspende la audiencia para que el comité reconsidere su posición. Al reconsiderar, el comité de conciliación puede proponer una fórmula de arreglo o explicar por qué considera inaplicable la jurisprudencia unificada. El Decreto 42 de 2026 exige dejar en el acta las razones de la solicitud de reconsideración y que el comité se pronuncie sobre cada una.",
     "fuente_conceptual": "https://apps.procuraduria.gov.co/gi/gi/docs/ley_1437_2011.htm",
-    "referencia": "Ley 1437 de 2011, art. 303, parágrafo; concordancias: Ley 2220 de 2022, art. 98.8 y Decreto 42 de 2026"
+    "referencia": "Ley 1437 de 2011, art. 303, parágrafo; concordancias: Ley 2220 de 2022, art. 98.8 y Decreto 42 de 2026",
+    "referencia_normativa": "Ley 1437 de 2011, art. 303, parágrafo; concordancias: Ley 2220 de 2022, art. 98.8 y Decreto 42 de 2026"
   }
 ]

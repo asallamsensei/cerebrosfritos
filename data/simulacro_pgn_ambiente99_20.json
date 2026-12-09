@@ -55,7 +55,7 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "SINA: jerarquía institucional",
-    "pregunta": "Al organizar una guía sobre el orden descendente previsto para el SINA, el equipo propone cuatro esquemas. ¿Cuál reproduce el orden del artículo 4?",
+    "pregunta": "Una guía del SINA necesita mostrar su jerarquía institucional de mayor a menor. No busca asignar el permiso de un proyecto concreto. ¿Qué orden debe mostrar?",
     "opciones": {
       "a": "Ministerio, departamentos, corporaciones autónomas regionales, distritos o municipios.",
       "b": "Corporaciones autónomas regionales, Ministerio, departamentos, distritos o municipios.",
@@ -89,7 +89,7 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "CAR: ordenamiento territorial",
-    "pregunta": "En la revisión del ordenamiento territorial se debe incorporar información ambiental sobre una zona de recarga. ¿Cómo interviene la CAR conforme al numeral 5?",
+    "pregunta": "En la revisión del ordenamiento territorial se debe incorporar información ambiental sobre una zona de recarga. ¿Qué papel cumple la CAR frente a las autoridades que conducen esa revisión?",
     "opciones": {
       "a": "Delegar la valoración ambiental al equipo municipal que prepara el plan.",
       "b": "Participar con los demás órganos para incorporar el factor ambiental.",
@@ -174,7 +174,7 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "CAR: investigación ambiental",
-    "pregunta": "La CAR quiere identificar por qué disminuyó una especie nativa pese a que el ecosistema mantiene su extensión. Una universidad y un instituto científico ofrecen aportar datos. ¿Qué actuación encaja en el numeral 7 del artículo 31?",
+    "pregunta": "La CAR quiere identificar por qué disminuyó una especie nativa pese a que el ecosistema mantiene su extensión. Una universidad y un instituto científico ofrecen aportar datos. ¿Qué puede hacer la CAR para investigar el problema?",
     "opciones": {
       "a": "Encargar el diagnóstico al municipio, pues la CAR se limita a divulgarlo.",
       "b": "Condicionar el estudio científico a que exista un permiso en trámite.",
@@ -191,7 +191,7 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "CAR: riesgo en cauces",
-    "pregunta": "Un municipio enfrenta erosión creciente y alto riesgo de inundación en un sector urbano. Solicita apoyo a la CAR. ¿Qué oferta se ajusta al numeral 23?",
+    "pregunta": "Un municipio enfrenta erosión creciente y alto riesgo de inundación en un sector urbano. Solicita apoyo a la CAR. ¿Qué tipo de apoyo puede ofrecerle la corporación?",
     "opciones": {
       "a": "Coordinar prevención y apoyar manejo de cauces y control de erosión.",
       "b": "Asumir en exclusiva el mando de todos los organismos de emergencia.",
@@ -327,7 +327,7 @@
     "tipo_pregunta": "opcion_multiple",
     "categoria": "Conocimientos específicos",
     "tema": "EIA: ausencia de términos genéricos",
-    "pregunta": "El interesado radica una solicitud de términos de referencia específicos para elaborar el EIA porque no existen términos genéricos aplicables. ¿Qué plazo tiene la autoridad ambiental según el artículo 57?",
+    "pregunta": "El interesado radica una solicitud de términos de referencia específicos para su EIA porque no existen términos genéricos aplicables. ¿En qué plazo debe fijarlos la autoridad ambiental?",
     "opciones": {
       "a": "Quince días hábiles siguientes a la radicación de la solicitud.",
       "b": "Quince días calendario siguientes a la radicación de la solicitud.",
