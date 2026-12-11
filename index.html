@@ -231,11 +231,26 @@ footer{
 .practice-links span{display:block;font-size:13px;font-weight:400;margin-top:3px}
 @media(max-width:570px){.practice-links{grid-template-columns:1fr}}
 </style>
-</head>
+<style>
+.site-lang {display:inline-flex;gap:.2rem;align-items:center;justify-content:center;flex:none;}
+.site-lang a {display:grid;place-items:center;min-width:2.25rem;min-height:2.25rem;padding:0 .3rem;border:1px solid transparent;border-radius:.55rem;text-decoration:none;color:inherit;font:600 .8rem system-ui;white-space:nowrap;}
+.site-lang a[aria-current="true"] {border-color:currentColor;}
+.site-lang a:focus-visible {outline:2px solid currentColor;outline-offset:2px;}
+.site-lang small{font-size:.7rem;}
+.site-languages-note[hidden]{display:none;} .site-languages-note{grid-column:1/-1;text-align:center;margin:.25rem 0 1rem;font-size:.82rem;opacity:.88;}
+.wrap > .site-lang {display:flex;margin-top:.75rem;}
+@media(max-width:680px){
+  .topbar>.site-lang{width:100%;order:9;margin-top:.45rem;margin-bottom:.1rem}
+  .topbar{flex-wrap:wrap;height:auto;min-height:65px;padding-bottom:.35rem;}
+}
+</style></head>
 
 <body>
 
-<div class="wrap">
+<div class="wrap"><nav class="site-lang" aria-label="Selector de idioma">
+<a href="index.html" data-ui-lang="es" lang="es" hreflang="es" aria-label="Español" aria-current="true">🇨🇴 <small aria-hidden="true">ES</small></a>
+<a href="index.html?lang=en" data-ui-lang="en" lang="en" hreflang="en" aria-label="English">🇬🇧 <small aria-hidden="true">EN</small></a>
+<a href="index.html?lang=ja" data-ui-lang="ja" lang="ja" hreflang="ja" aria-label="日本語">🇯🇵 <small aria-hidden="true">JA</small></a></nav>
 
   <h1>🧠✨ Japonés para Cerebros Fritos ✨🧠</h1>
 
@@ -301,7 +316,7 @@ footer{
       <a href="oido-absoluto.html">Oído Absoluto<span>Entrena tu oído nota por nota.</span></a>
       <a href="velocidad.html">Velocidad · Math Command<span>Practica cálculo mental contra el reloj.</span></a>
     </div>
-  </section>
+  <p class="site-languages-note" hidden>Las actividades enlazadas pueden estar en español.</p></section>
   <footer>
     © Cerebros Fritos
   </footer>
@@ -309,6 +324,53 @@ footer{
 </div>
 
 <script>
+const siteUI=(()=>{
+  'use strict';
+  const current=new URL(location.href), supplied=current.searchParams.get('lang');
+  const lang=['en','ja'].includes(supplied)?supplied:'es';
+  const terms={"Selector de idioma": ["Language selector", "表示言語"], "Las actividades enlazadas pueden estar en español.": ["Linked activities may be in Spanish.", "リンク先の練習ツールはスペイン語の場合があります。"], "Japonés para Cerebros Fritos": ["Japanese for Fried Brains", "「Cerebros Fritos」の日本語講座"], "🧠✨ Japonés para Cerebros Fritos ✨🧠": ["🧠✨ Japanese for Fried Brains ✨🧠", "🧠✨「Cerebros Fritos」の日本語講座 ✨🧠"], "Al mismo precio de las Galletas Ángulo": ["The same price as Ángulo cookies", "Ánguloのクッキーと同じ値段"], "Galletas Ángulo": ["Ángulo cookies", "Ánguloのクッキー"], "Donación obligatoria 😂": ["Mandatory donation 😂", "寄付は必須です 😂"], "Fecha": ["Date", "日程"], "Domingo 14 de Junio de 2026": ["Sunday, June 14, 2026", "2026年6月14日（日）"], "Pago": ["Payment", "お支払い"], "PayPal / moneda local": ["PayPal / local currency", "PayPal／現地通貨"], "Contacto": ["Contact", "お問い合わせ"], "Pagar por PayPal": ["Pay with PayPal", "PayPalで支払う"], "WhatsApp Colombia": ["WhatsApp (Colombia)", "WhatsApp（コロンビア）"], "En moneda local puede variar por comisiones y costos extras más allá de nuestro control.": ["The amount in local currency may vary due to fees and charges we do not control.", "手数料などにより、現地通貨でのお支払い額が変わる場合があります。"], "Herramientas de práctica": ["Practice tools", "練習ツール"], "Oído Absoluto": ["Absolute Pitch", "絶対音感"], "Entrena tu oído nota por nota.": ["Train your ear one note at a time.", "一音ずつ聞いて音感を鍛えましょう。"], "Velocidad · Math Command": ["Speed · Math Command", "スピード暗算 · Math Command"], "Practica cálculo mental contra el reloj.": ["Practice mental arithmetic against the clock.", "制限時間内に暗算を練習しましょう。"]};
+  const t=s=>lang==='es'||!Object.prototype.hasOwnProperty.call(terms,s)?s:terms[s][lang==='en'?0:1];
+  const coverage=(a,b)=> {
+    const nf=new Intl.NumberFormat(lang);
+    if(lang==='ja') return `全${nf.format(b)}項目中${nf.format(a)}項目に解答`;
+    if(lang==='en') return `${nf.format(a)} of ${nf.format(b)} answered`;
+    return a+' de '+b+' trabajados';
+  };
+  const queries=(url,selected)=>{if(selected==='es')url.searchParams.delete('lang'); else url.searchParams.set('lang',selected);return url;};
+  function apply(){
+    if(lang!=='es')for(const a of document.querySelectorAll('.practice-links a')){
+      const u=new URL(a.href);u.searchParams.set('lang',lang);a.href=u.href;
+    }
+    document.documentElement.lang=lang;
+    document.title=t(document.title);
+    const desc=document.querySelector('meta[name="description"]');
+    if(desc)desc.content=t(desc.content);
+    const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:n=>n.parentElement?.closest('script,style,[aria-hidden="true"],body [lang]')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT
+    });
+    for(let n=walk.nextNode();n;n=walk.nextNode()){
+      const k=n.data.trim(), value=t(k);
+      if(k!==value)n.data=n.data.replace(k,value);
+    }
+    for(const el of document.querySelectorAll('body [aria-label],body [alt],body [title]')){
+      if(el.hasAttribute('data-ui-lang'))continue;
+      for(const name of ['aria-label','alt','title'])if(el.hasAttribute(name))el.setAttribute(name,t(el.getAttribute(name)));
+    }
+    for(const a of document.querySelectorAll('.site-lang a')){
+      a.href=queries(new URL(location.href),a.dataset.uiLang).href;
+      if(a.dataset.uiLang===lang)a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    }
+    const notice=document.querySelector('.site-languages-note'); if(notice)notice.hidden=lang==='es';
+    if(lang!=='es'&&false){
+      for(const a of document.querySelectorAll('a.brand,a.nav-home')){
+        if(a.getAttribute('href')==='index.html')a.href=queries(new URL(a.href),lang).href;
+      }
+    }
+  }
+  return {t,coverage,apply};
+})();
+</script><script>siteUI.apply()</script><script>
 const ruta = `data/curso${numerocurso}.jpg`;
 
 console.log("Cargando:", ruta);
