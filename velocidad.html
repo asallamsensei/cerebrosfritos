@@ -858,9 +858,100 @@
 }
   
 </style>
-</head>
+<style>.site-lang{display:inline-flex;gap:.18rem;align-items:center;justify-content:center;flex:none;margin-inline:.45rem}.site-lang a{display:inline-flex;align-items:center;gap:.2rem;min-height:2.15rem;padding:0 .35rem;border-radius:.55rem;border:1px solid transparent;color:inherit;text-decoration:none;font:600 .75rem system-ui}.site-lang a[aria-current="true"]{border-color:currentColor}.site-lang a:focus-visible{outline:2px solid currentColor;outline-offset:2px}.site-lang small{font-size:.7rem}.topbar>.site-lang{margin-inline:auto}.topbar{flex-wrap:wrap}.site-lang-head{display:flex;gap:.4rem;align-items:center;justify-content:space-between;flex-wrap:wrap}.site-lang-head>.site-lang{color:#eee4ff}@media(max-width:720px){.topbar>.site-lang{width:100%;order:8}.site-lang-head{justify-content:center}}</style><script>const localeUI=(()=>{
+  const current=new URL(location.href), requested=current.searchParams.get('lang');
+  const lang=['en','ja'].includes(requested)?requested:'es';
+  const dict={"Volver a Cerebros Fritos": ["Back to Cerebros Fritos", "Cerebros Fritosに戻る"], "Selector de idioma": ["Language selector", "表示言語"], "Teclado": ["Keyboard", "鍵盤"], "Mejor racha": ["Best streak", "最多連続正解数"], "No": ["No", "いいえ"], "Velocidad · Math Command · Cerebros Fritos": ["Speed · Math Command · Cerebros Fritos", "スピード暗算 · Math Command · Cerebros Fritos"], "por Asallam Sensei": ["by Asallam Sensei", "制作：Asallam Sensei"], "🚨 ALERTA 🚨": ["🚨 ALERT 🚨", "🚨 警報 🚨"], "¡PRESENTARSE!": ["REPORT FOR DUTY!", "出動せよ！"], "RANGER MATEMÁTICO": ["MATH RANGER", "暗算レンジャー"], "🚨 IMPACTO INMINENTE 🚨": ["🚨 IMPACT IMMINENT 🚨", "🚨 衝突まであとわずか 🚨"], "LA 🌍 ESTÁ EN PELIGRO": ["🌍 EARTH IS IN DANGER", "🌍 地球が危ない"], "¡RESUELVE LAS OPERACIONES!": ["SOLVE THE EQUATIONS!", "計算問題を解け！"], "¡JUGAR!": ["PLAY!", "ゲーム開始！"], "Teclado numérico": ["Numeric keypad", "数字キーパッド"], "Game Over": ["Game Over", "ゲームオーバー"], "Presiona Iniciar para volver.": ["Press Play to try again.", "「ゲーム開始」で再挑戦。"], "Puntaje:": ["Score:", "スコア："], "Mejor racha:": ["Best streak:", "最多連続正解："], "♫ Música: activada": ["♫ Music: on", "♫ 音楽：オン"], "♫ Música: silenciada": ["♫ Music: muted", "♫ 音楽：オフ"]};
+  const col=lang==='en'?0:1;
+  const pair=(en,ja)=>col?ja:en;
+  const patterns=[
+    [/^Racha • (\d+ \/ \d+)$/,m=>pair('Streak • '+m[1],'連続正解 '+m[1])],
+    [/^Nivel (\d+) • (.+)$/,m=>pair('Level '+m[1]+' • '+m[2],'レベル '+m[1]+' • '+m[2])],
+    [/^Vidas: (.+)$/,m=>pair('Lives: '+m[1],'残機：'+m[1])],
+    [/^(\d+) pts$/,m=>pair(m[1]+' pts',m[1]+'点')],
+    [/^Estudiante: (.+)$/,m=>pair('Student: '+m[1],'受講者：'+m[1])],
+    [/^(\d+) notas? activas?$/,m=>pair(m[1]+(m[1]==='1'?' active note':' active notes'),'練習中の音：'+m[1]+'音')],
+    [/^Escúchala varias veces\. Debes completar al menos\s+(\d+) escuchas\.$/,m=>pair('Listen at least '+m[1]+' times.','少なくとも'+m[1]+'回聞きましょう。')],
+    [/^✔ Correcto: (?:era )?(.+)$/,m=>pair('✔ Correct: '+m[1],'✔ 正解：'+m[1])],
+    [/^✘ Era (.+)$/,m=>pair('✘ The answer was '+m[1],'✘ 正解は'+m[1]+'でした')],
+    [/^Pregunta (\d+) de (\d+)$/,m=>pair(`Question ${m[1]} of ${m[2]}`,`全${m[2]}問のうち${m[1]}問目`)],
+    [/^Pregunta (\d+) · sin límite$/,m=>pair('Question '+m[1]+' · unlimited',m[1]+'問目・無制限')],
+    [/^Esta sesión · (\d+) sin responder$/,m=>pair('This session · '+m[1]+' skipped','今回の練習・未解答'+m[1]+'問')],
+    [/^(.+?) · Repaso$/,m=>pair(t(m[1])+' · Review',t(m[1])+'・復習')],
+    [/^(\d+) pendientes$/,m=>pair(m[1]+' to review','復習'+m[1]+'項目')],
+    [/^(\d+(?: \/ \d+| de \d+)?) (parejas|preguntas)$/,m=>{const a=m[1].replace(' de ',' / '),b=m[2]==='parejas';return pair(a+(b?' pairs':' questions'),a+(b?'組':'問'));}],
+    [/^(\d+) en tu selección$/,m=>pair(m[1]+' selected',m[1]+'項目を選択中')],
+    [/^(Tu lista|Lista del sitio|Lista incluida) · (\d+) hiragana y (\d+) katakana\.$/,m=>{const n=['Tu lista','Lista del sitio','Lista incluida'].indexOf(m[1]);return pair(['Your list','Site list','Included list'][n]+` · ${m[2]} hiragana and ${m[3]} katakana.`,['自分のリスト','サイトのリスト','内蔵リスト'][n]+`・ひらがな${m[2]}項目、カタカナ${m[3]}項目。`)}],
+    [/^Une (\d+) kana con su(?:s)? lectura(?:s)?\.$/,m=>pair('Match '+m[1]+' kana to their readings.','かな'+m[1]+'個と読み方を組み合わせましょう。')],
+    [/^Tablero (\d+)$/,m=>pair('Board '+m[1],m[1]+'面目')],
+    [/^¡Pareja encontrada! (.+)$/,m=>pair('Match found! '+m[1],'ペア完成！ '+m[1])],
+    [/^(.+), pareja encontrada$/,m=>pair(m[1]+', matched',m[1]+'、ペア成立')],
+    [/^(.+?)(?:\. Pendiente de repaso)?\. Escuchar$/,m=>{
+      const due=m[0].includes('Pendiente');return pair(m[1]+(due?'. Due for review. Listen.':'. Listen.'),m[1]+(due?'。要復習。聞く。':'。聞く。'))}],
+    [/^(\d+) resultados · (.+)$/,m=>pair(m[1]+' results · '+t(m[2]),m[1]+'件・'+t(m[2]))],
+    [/^(\d+) (parejas|preguntas) · (\d+:\d+)(?: · (\d+) sin responder)?$/,m=>{const b=m[2]==='parejas';return pair(m[1]+(b?' pairs':' questions')+' · '+m[3]+(m[4]?' · '+m[4]+' skipped':''),m[1]+(b?'組':'問')+'・'+m[3]+(m[4]?'・未解答'+m[4]+'問':''));}],
+    [/^Repasar fallos \((\d+)\)$/,m=>pair('Review mistakes ('+m[1]+')','間違いを復習（'+m[1]+'）')],
+    [/^(.+) · Escribiste: (.+)$/,m=>pair(m[1]+' · You typed: '+m[2],m[1]+'・入力：'+m[2])],
+    [/^(.+)\. No hay una voz japonesa disponible en este dispositivo\.$/,m=>pair(m[1]+'. No Japanese voice is available on this device.',m[1]+'。この端末では日本語音声を利用できません。')],
+    [/^Lista cargada: (\d+) entradas\.$/,m=>pair('List loaded: '+m[1]+' items.','リストを読み込みました（'+m[1]+'項目）。')],
+    [/^Repasos registrados: (\d+)$/,m=>pair('Recorded reviews: '+m[1],'復習記録：'+m[1]+'回')],
+  ];
+  function t(s){
+    if(lang==='es'||!s)return s;
+    if(Object.prototype.hasOwnProperty.call(dict,s))return dict[s][col];
+    for(const [re,f] of patterns){const m=s.match(re);if(m)return f(m);}
+    return s;
+  }
+  function text(n){
+    if(n.parentElement?.closest('script,style,code,body [lang],#prompt,.tile-content,.tile-romaji,.expr,.px,.shotNum,.shotGhost'))return;
+    const old=n.data.trim();if(!old)return;
+    const translated=t(old);
+    if(translated!==old)n.data=n.data.replace(old,translated);
+  }
+  const attrs=['aria-label','aria-valuetext','title','placeholder','alt'];
+  function attributes(el){for(const a of attrs)if(el.hasAttribute(a)){
+    const val=el.getAttribute(a),localized=t(val);
+    if(val!==localized)el.setAttribute(a,localized);
+  }}
+  function node(root){
+    if(root.nodeType===3)return text(root);
+    if(root.nodeType!==1||root.closest('script,style,body [lang],.px,.shotNum,.shotGhost,.meteor'))return;
+    attributes(root);
+    const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+    for(let n=w.nextNode();n;n=w.nextNode())text(n);
+    for(const e of root.querySelectorAll(attrs.map(s=>'['+s+']').join(',')))attributes(e);
+  }
+  return {t,apply(){
+    document.documentElement.lang=lang;
+    document.title=t(document.title);
+    const desc=document.querySelector('meta[name="description"]'); if(desc)desc.content=t(desc.content);
+    for(const a of document.querySelectorAll('[data-ui-lang]')){
+      const u=new URL(location.href), pick=a.dataset.uiLang;
+      if(pick==='es')u.searchParams.delete('lang');else u.searchParams.set('lang',pick);
+      a.href=u.href;
+      if(pick===lang)a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    }
+    for(const a of document.querySelectorAll('[data-ui-parent]')){
+      const u=new URL(a.href);
+      if(lang!=='es')u.searchParams.set('lang',lang);
+      a.href=u.href;
+    }
+    if(lang==='es')return;
+    node(document.body);
+    const updates=new MutationObserver(events=>{
+      for(const e of events){
+        if(e.type==='attributes')attributes(e.target);
+        else if(e.type==='characterData')text(e.target);
+        else for(const n of e.addedNodes)node(n);
+      }
+    });
+    updates.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:attrs,characterData:true});
+  }};
+})();
+</script><style>body{flex-direction:column;justify-content:flex-start}.site-lang-head{width:min(1100px,100%);justify-content:space-between}.wrap{width:min(1100px,100%);flex:none}@media(max-width:560px){.topBar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.topBar .pill{text-align:center;white-space:normal}.game .modal{max-height:100%;overflow:auto}}</style></head>
 <body>
-<nav aria-label="Volver a Cerebros Fritos" style="max-width:1160px;margin:0 auto 12px;padding:7px 14px"><a href="./" style="color:#ddd2ff;font:600 14px system-ui">‹ Cerebros Fritos</a></nav>
+<nav class="site-lang-head" aria-label="Volver a Cerebros Fritos" style="max-width:1160px;margin:0 auto 12px;padding:7px 14px"><a data-ui-parent href="./" style="color:#ddd2ff;font:600 14px system-ui">‹ Cerebros Fritos</a><span class="site-lang" role="group" aria-label="Selector de idioma"><a href="velocidad.html" data-ui-lang="es" lang="es" hreflang="es" aria-label="Español" aria-current="true">🇨🇴 <small aria-hidden="true">ES</small></a><a href="velocidad.html?lang=en" data-ui-lang="en" lang="en" hreflang="en" aria-label="English">🇬🇧 <small aria-hidden="true">EN</small></a><a href="velocidad.html?lang=ja" data-ui-lang="ja" lang="ja" hreflang="ja" aria-label="日本語">🇯🇵 <small aria-hidden="true">JA</small></a></span></nav>
 
 <div class="wrap">
 
@@ -2389,5 +2480,5 @@ function nextLevel() {
   setDisplay();
 })();
 </script>
-</body>
+<script>localeUI.apply()</script></body>
 </html>
