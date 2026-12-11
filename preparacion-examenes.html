@@ -13,7 +13,18 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--blue);outline-offset:4px
 @keyframes exam-shine{to{left:150%}}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.exam:hover::before{animation:exam-shine 1s ease}}
 @media(prefers-reduced-motion:no-preference){.exam:focus-visible::before{animation:exam-shine 1s ease}.exam.exam-touch::before{animation:exam-shine 300ms ease-out}}
-</style></head><body><header class="shell"><a class="home-link" href="https://asallamsensei.com/">← Asallam Sensei</a><a class="honor-link" href="./">Cerebros Fritos</a></header><main class="shell"><section class="intro"><h1>Preparación para exámenes</h1><p class="exam-list">Concursos de mérito · ICFES · UNAL · UNAM · JLPT y más</p><p class="lead">Practica con simulacros y respuestas explicadas. Repasa por tema o haz un simulacro completo para saber qué reforzar.</p></section><section class="exams" aria-label="Tipos de examen"><a class="exam gold" href="simulacro.html"><span class="badge" aria-hidden="true">01</span><h2>Concursos de mérito</h2><p>Práctica para concursos de empleo público en Colombia.</p><span class="action">Abrir simulacros (con acceso) <span aria-hidden="true">→</span></span></a>
+</style><style>
+.site-lang {display:inline-flex;gap:.2rem;align-items:center;justify-content:center;flex:none;}
+.site-lang a {display:grid;place-items:center;min-width:2.25rem;min-height:2.25rem;padding:0 .3rem;border:1px solid transparent;border-radius:.55rem;text-decoration:none;color:inherit;font:600 .8rem system-ui;white-space:nowrap;}
+.site-lang a[aria-current="true"] {border-color:currentColor;}
+.site-lang a:focus-visible {outline:2px solid currentColor;outline-offset:2px;}
+.site-lang small{font-size:.7rem;}
+.site-languages-note[hidden]{display:none;} .site-languages-note{grid-column:1/-1;text-align:center;margin:.25rem 0 1rem;font-size:.82rem;opacity:.88;}
+.wrap > .site-lang {display:flex;margin-top:.75rem;}
+@media(max-width:430px){header.shell{flex-wrap:wrap}.site-lang{width:100%;margin:.4rem auto 0}}</style></head><body><header class="shell"><a class="home-link" href="https://asallamsensei.com/">← Asallam Sensei</a><a class="honor-link" href="./">Cerebros Fritos</a><nav class="site-lang" aria-label="Selector de idioma">
+<a href="preparacion-examenes.html" data-ui-lang="es" lang="es" hreflang="es" aria-label="Español" aria-current="true">🇨🇴 <small aria-hidden="true">ES</small></a>
+<a href="preparacion-examenes.html?lang=en" data-ui-lang="en" lang="en" hreflang="en" aria-label="English">🇬🇧 <small aria-hidden="true">EN</small></a>
+<a href="preparacion-examenes.html?lang=ja" data-ui-lang="ja" lang="ja" hreflang="ja" aria-label="日本語">🇯🇵 <small aria-hidden="true">JA</small></a></nav></header><main class="shell"><section class="intro"><h1>Preparación para exámenes</h1><p class="exam-list">Concursos de mérito · ICFES · UNAL · UNAM · JLPT y más</p><p class="lead">Practica con simulacros y respuestas explicadas. Repasa por tema o haz un simulacro completo para saber qué reforzar.</p></section><section class="exams" aria-label="Tipos de examen"><a class="exam gold" href="simulacro.html"><span class="badge" aria-hidden="true">01</span><h2>Concursos de mérito</h2><p>Práctica para concursos de empleo público en Colombia.</p><span class="action">Abrir simulacros (con acceso) <span aria-hidden="true">→</span></span></a>
 <a class="exam blue" href="https://wa.me/573217876009?text=Hola%2C%20Asallam.%20Quisiera%20consultar%20por%20preparaci%C3%B3n%20para%20ICFES%20Saber%2011." target="_blank" rel="noopener noreferrer"><span class="badge" aria-hidden="true">02</span><h2>ICFES</h2><p>Preparación para Saber 11.</p><span class="action">Consultar por WhatsApp <span aria-hidden="true">↗</span></span></a>
 <a class="exam pink" href="https://wa.me/573217876009?text=Hola%2C%20Asallam.%20Quisiera%20consultar%20por%20preparaci%C3%B3n%20para%20el%20examen%20de%20admisi%C3%B3n%20de%20la%20UNAL." target="_blank" rel="noopener noreferrer"><span class="badge" aria-hidden="true">03</span><h2>UNAL</h2><p>Examen de admisión de la Universidad Nacional de Colombia.</p><span class="action">Consultar por WhatsApp <span aria-hidden="true">↗</span></span></a>
 <a class="exam violet" href="unam-area4.html"><span class="badge" aria-hidden="true">04</span><h2>UNAM</h2><p>Preparación para el examen de ingreso, Área 4.</p><span class="action">Abrir simulacros (con acceso) <span aria-hidden="true">→</span></span></a>
@@ -32,4 +43,17 @@ grid.addEventListener('click',e=>{const link=e.target.closest('.exam');if(!link|
 });
 })();
 </script>
-</body></html>
+<script>
+(()=>{const u=new URL(location.href), lang=document.documentElement.lang;
+  const labels={es:'Selector de idioma',en:'Language selector',ja:'表示言語'};
+  const nav=document.querySelector('.site-lang');nav.setAttribute('aria-label',labels[lang]||labels.es);
+  for(const a of nav.querySelectorAll('a')){
+    const next=new URL(u);const pick=a.dataset.uiLang;
+    if(pick==='es')next.searchParams.delete('lang');else next.searchParams.set('lang',pick);
+    a.href=next;if(pick===lang)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+  }
+  if(lang==='es')return;
+  const home=document.querySelector('.honor-link'); const target=new URL(home.href);
+  target.searchParams.set('lang',lang);home.href=target;
+})();
+</script></body></html>
