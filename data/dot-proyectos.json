@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-11",
   "proyectos": [
     {
       "id": "canciones",
@@ -20,17 +20,17 @@
       "icono": "あ",
       "categoria": "Idiomas",
       "estado": "Disponible",
-      "titulo": "Ruta de japonés",
+      "titulo": "Japonés · Portal de práctica",
       "resumen": "Pasa de reconocer kana a leer kanji y practicar para el JLPT.",
-      "listo": "Mapa de práctica de kana, kanji y vocabulario. La portada general ya se puede leer en español, inglés y japonés; los aplicativos conservan su propio idioma.",
-      "paso": "Armar una ruta de repaso que vaya de kana a vocabulario N5.",
+      "listo": "Ocho accesos, de lo básico a lo avanzado, con Canciones en el mismo tablero. Mi progreso se rehízo con gráficos y sigue solo las herramientas del portal. Los recursos retirados del menú no se borraron.",
+      "paso": "Elegir una herramienta según el objetivo y consultar Mi progreso para decidir qué repasar.",
       "enlace": [
         "Explorar japonés",
         "https://asallamsensei.com/japones.html"
       ],
       "alternativo": [
-        "Abrir la portada trilingüe",
-        "https://asallamsensei.com/"
+        "Ver Mi progreso",
+        "https://asallamsensei.com/progreso.html"
       ]
     },
     {
@@ -73,18 +73,14 @@
       "id": "portugues",
       "icono": "Pt",
       "categoria": "Idiomas",
-      "estado": "Disponible",
+      "estado": "Cerrado",
       "titulo": "Portugués para practicar",
       "resumen": "Repasa palabras por tema y practica recordarlas, reconocerlas y escribirlas.",
-      "listo": "El vocabulario del Kit de Brasil se incorporó a la práctica. Las palabras con grabación usan MP3; para las demás se mantiene el respaldo de voz brasileña cuando está disponible.",
-      "paso": "Completar las grabaciones por bloques con la lista ya preparada, priorizando los pilares en uso.",
+      "listo": "El catálogo actual tiene 875 entradas con MP3 comprobado en 14 categorías. Se retiró el sintetizador; si falla la reproducción, el ejercicio permite reintentar sin marcar un error de aprendizaje.",
+      "paso": "No faltan grabaciones del catálogo actual. Si se añade vocabulario, publicar y comprobar los MP3 nuevos.",
       "enlace": [
         "Practicar portugués",
         "https://asallamsensei.com/portugues.html"
-      ],
-      "alternativo": [
-        "Abrir el Kit de Brasil",
-        "https://asallamsensei.com/brasil.html"
       ]
     },
     {
@@ -108,7 +104,7 @@
       "estado": "Disponible",
       "titulo": "Simulacro JLPT N5 a N1",
       "resumen": "Practica vocabulario, gramática, lectura y escucha con un banco distinto para cada nivel.",
-      "listo": "3.972 preguntas revisadas en cinco niveles. Cada banco tiene 6 veces las preguntas de un intento: N5 402, N4 510, N3 612, N2 642 y N1 606. Acceso sin clave, fuente japonesa, simulacro completo, repaso por tema, modo mixto y solo escucha.",
+      "listo": "2.772 preguntas en los bancos publicados: N5 402, N4 510, N3 612, N2 642 y N1 606. Cada nivel tiene 6 veces las preguntas de un intento. Acceso sin clave, fuente japonesa, simulacro completo, repaso por tema, modo mixto y escucha.",
       "paso": "Elegir un nivel y practicar. Es preparación no oficial; los bancos se dan por cerrados en tamaño.",
       "enlace": [
         "Abrir el simulacro JLPT",
@@ -126,15 +122,11 @@
       "estado": "Disponible",
       "titulo": "Procuraduría",
       "resumen": "Practica CPACA y Constitución y ambiente en un mismo simulador.",
-      "listo": "Siete simulacros temáticos nuevos integrados, con revisión editorial de 308 preguntas del conjunto. También está disponible la práctica de lógica transversal.",
-      "paso": "Empezar por la Resolución 377 o elegir el tema donde más cueste aplicar lo leído.",
+      "listo": "Siete simulacros temáticos integrados. Lógica transversal ya vive dentro del simulador general, con 20 preguntas y modos examen y estudio; se retiró la página separada.",
+      "paso": "Practicar cómo se aplican las reglas en casos, no memorizar números de artículos. Usar Lógica para reforzar inferencias y descarte de opciones.",
       "enlace": [
         "Abrir simulacros de Procuraduría",
         "https://cerebrosfritos.com/simulacro.html"
-      ],
-      "alternativo": [
-        "Practicar lógica transversal",
-        "https://cerebrosfritos.com/simulacro-logica.html"
       ]
     },
     {
@@ -202,18 +194,18 @@
       "estado": "Material",
       "titulo": "Publicidad de cursos y materiales",
       "resumen": "Piezas con estética anime, crayón e híbrida para contar qué se aprende.",
-      "listo": "Tandas de campañas y láminas didácticas entregadas, incluidas 100 láminas de inglés, japonés, portugués, coreano y vida cotidiana. Las piezas entregadas no se publicaron en redes.",
-      "paso": "Escoger pocas piezas por servicio y revisar que la oferta y la llamada a la acción se lean bien en el celular."
+      "listo": "Tandas de anuncios y láminas didácticas entregadas, incluida la campaña nocturna de Chino con canciones recopilada en nueve ZIP. La entrega no implica publicación en redes.",
+      "paso": "Elegir unas pocas piezas por campaña y revisar el contacto y la llamada a la acción en celular."
     },
     {
       "id": "nhk-leccion-4",
       "icono": "文",
       "categoria": "Idiomas",
-      "estado": "En curso",
+      "estado": "Entregado",
       "titulo": "NHK Easy Japanese · Fichas de apoyo",
       "resumen": "Vocabulario y notas para seguir los diálogos de NHK, con fichas listas para imprimir.",
-      "listo": "Lecciones 1 a 12 entregadas en Word y PDF. La lección 5 y su plantilla TXT fijan el estilo de las siguientes: japonés a 45 pt, furigana cercano y tablas claras.",
-      "paso": "Continuar desde la lección 13, en orden. Revisar contenido y maquetación de cada lección antes de entregar."
+      "listo": "48 lecciones en Word y PDF, con índice y ZIP. Las primeras cuatro se ajustaron al estilo de la lección 5: japonés a 45 pt, furigana cercano y tablas centradas.",
+      "paso": "Serie principal cerrada. Si se amplía, cotejar por separado los videos complementarios, que no se verificaron palabra por palabra."
     },
     {
       "id": "cerebros-fritos-studio",
@@ -232,8 +224,8 @@
       "estado": "Disponible",
       "titulo": "Kit de supervivencia en Brasil",
       "resumen": "Guía de portugués brasileño para situaciones reales, con lectura web y material imprimible.",
-      "listo": "Edición web revisada, con portada nueva, índice en una columna por pilares y descargas en PDF por sección o del libro completo.",
-      "paso": "Completar audios por bloque y reutilizar las grabaciones en el libro y la práctica donde coincidan.",
+      "listo": "La introducción del Pilar 1 y sus bloques 1 y 2 tienen PDF individual alineado con el HTML y 114 botones de audio enlazados a MP3. El PDF integral es anterior a esos ajustes.",
+      "paso": "Seguir con Números: cotejar y reutilizar MP3 del banco. Actualizar el PDF integral cuando se cierre la siguiente revisión.",
       "enlace": [
         "Abrir el Kit de Brasil",
         "https://asallamsensei.com/brasil.html"
@@ -262,6 +254,62 @@
       "resumen": "Frases comunes que se reutilizan al conversar, con kanji, ejercicios y audio.",
       "listo": "Primera ficha, «¿Quedamos para comer?», entregada en PDF con un MP3 del diálogo completo.",
       "paso": "Probar la ficha en clase y usar la misma estructura para la próxima conversación."
+    },
+    {
+      "id": "portada-asallam",
+      "icono": "☆",
+      "categoria": "Sitios web",
+      "estado": "Cerrado",
+      "titulo": "Portada de Asallam Sensei",
+      "resumen": "Entrada trilingüe a cursos, herramientas, asesorías y preparación de exámenes.",
+      "listo": "Español por defecto, inglés y japonés. Ocho tarjetas de igual alto, WhatsApp por usuario, texto blanco o negro según el tema y acentos más intensos.",
+      "paso": "Sin ajustes pendientes para esta versión.",
+      "enlace": [
+        "Abrir la portada",
+        "https://asallamsensei.com/"
+      ]
+    },
+    {
+      "id": "cuentos-japoneses",
+      "icono": "物",
+      "categoria": "Idiomas",
+      "estado": "Cerrado",
+      "titulo": "Cuentos japoneses",
+      "resumen": "Practica japonés con vocabulario de tres cuentos.",
+      "listo": "Acceso sin clave. Emparejar abre por defecto, con cuatro parejas por tablero en dos columnas y meta inicial de 40. También hay Quiz, Escribir y Explorar. Se revisaron las lecturas y glosas de las 157 entradas.",
+      "paso": "La versión actual se dio por cerrada. Si se amplía, revisar las lecturas y audios del contenido nuevo.",
+      "enlace": [
+        "Practicar con cuentos",
+        "https://asallamsensei.com/cuentos.html"
+      ]
+    },
+    {
+      "id": "chino",
+      "icono": "中",
+      "categoria": "Idiomas",
+      "estado": "Disponible",
+      "titulo": "Chino · Portal de práctica",
+      "resumen": "Punto de entrada a las herramientas de mandarín y canciones.",
+      "listo": "Portal publicado. El esquema de audio prioriza MP3 con nombre en pinyin y deja la voz del navegador como alternativa cuando hay una voz china adecuada.",
+      "paso": "Cotejar los MP3 que consume cada herramienta antes de dar por cerrada su cobertura.",
+      "enlace": [
+        "Abrir las herramientas de chino",
+        "https://asallamsensei.com/chino-herramientas.html"
+      ]
+    },
+    {
+      "id": "preparacion-examenes",
+      "icono": "◎",
+      "categoria": "Simulacros",
+      "estado": "Disponible",
+      "titulo": "Preparación para exámenes",
+      "resumen": "Página de Cerebros Fritos para concursos de mérito, ICFES, UNAL, UNAM, JLPT y otros.",
+      "listo": "Tarjetas por tipo de examen y acceso desde la portada de Asallam Sensei. La página presenta la oferta; no todas las tarjetas implican que exista un simulacro independiente publicado.",
+      "paso": "Enlazar cada práctica conforme esté publicada y probada.",
+      "enlace": [
+        "Ver preparación para exámenes",
+        "https://cerebrosfritos.com/preparacion-examenes.html"
+      ]
     }
   ],
   "hitos": [
@@ -591,6 +639,84 @@
       "texto": "100 láminas didácticas en cinco series, además de las tandas de anuncios. Sin publicaciones en redes.",
       "proyecto": "publicidad",
       "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titulo": "NHK: 48 lecciones entregadas",
+      "texto": "Word, PDF, índice y ZIP. Los videos complementarios quedan para otra etapa.",
+      "proyecto": "nhk-leccion-4",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Portada aprobada y cerrada",
+      "texto": "Ocho tarjetas de igual alto y contraste comprobado en tema claro y oscuro.",
+      "proyecto": "portada-asallam",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Portugués: 875 MP3 y sin sintetizador",
+      "texto": "La práctica quedó cerrada para el catálogo actual. Los audios del libro se gestionan por separado.",
+      "proyecto": "portugues",
+      "tipo": "Publicado",
+      "auditoria": "portugues-mp3-diciembre"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Tres secciones del Pilar 1 con audio",
+      "texto": "Introducción, bloque 1 y bloque 2: 114 botones MP3 y PDF individuales alineados con el HTML.",
+      "proyecto": "kit-brasil",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Lógica integrada en Simulacros",
+      "texto": "20 preguntas y dos modos dentro del simulador. Se retiró la ruta independiente.",
+      "proyecto": "procuraduria",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Cuentos japoneses aprobados",
+      "texto": "Cuatro modos, Emparejar por defecto y 157 entradas revisadas.",
+      "proyecto": "cuentos-japoneses",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Campaña de Chino con canciones entregada",
+      "texto": "Tanda nocturna reunida en nueve ZIP. Sin publicación en redes.",
+      "proyecto": "publicidad",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Portal de japonés y Mi progreso",
+      "texto": "Ocho accesos en el portal y gráficos de progreso centrados en sus herramientas.",
+      "proyecto": "japones",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Portal de chino disponible",
+      "texto": "Página propia para acceder a sus herramientas. El cierre del inventario de audio va por herramienta.",
+      "proyecto": "chino",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Preparación para exámenes desde la portada",
+      "texto": "Acceso a las tarjetas de exámenes en Cerebros Fritos.",
+      "proyecto": "preparacion-examenes",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Recuento de los bancos publicados",
+      "texto": "Los cinco archivos activos suman 2.772 preguntas y mantienen 6× preguntas por intento.",
+      "proyecto": "simulacro-jlpt",
+      "tipo": "Revisión"
     }
   ],
   "ideas": [
@@ -825,6 +951,36 @@
       "estado": "Auditoría entregada",
       "alcance": "59 páginas inventariadas: 50 de Asallam Sensei y 9 de Cerebros Fritos. Se revisaron navegación, duplicados, contenido y audio.",
       "pendiente": "Priorizar por módulo. No retirar una página solo por no estar enlazada: puede haberse compartido por fuera."
+    },
+    {
+      "id": "portugues-mp3-diciembre",
+      "fecha": "2026-12-11",
+      "titulo": "Portugués: cobertura MP3",
+      "proyecto": "portugues",
+      "tipo": "Audio y funcionamiento",
+      "estado": "Cerrado para el catálogo actual",
+      "alcance": "14 categorías. Se probaron rutas públicas, opciones, dictado y reintento.",
+      "mp3": "875 rutas MP3 disponibles.",
+      "voz": "Se retiró el sintetizador del aplicativo.",
+      "enlace": [
+        "Abrir Portugués",
+        "https://asallamsensei.com/portugues.html"
+      ]
+    },
+    {
+      "id": "cuentos-diciembre",
+      "fecha": "2026-12-11",
+      "titulo": "Cuentos: navegación y vocabulario",
+      "proyecto": "cuentos-japoneses",
+      "tipo": "Contenido y funcionamiento",
+      "estado": "Versión aprobada",
+      "alcance": "Tres cuentos, 157 entradas y cuatro modos de práctica.",
+      "mp3": "135 rutas únicas disponibles en el inventario revisado.",
+      "pendiente": "La comprobación de rutas no verifica palabra por palabra lo que se oye.",
+      "enlace": [
+        "Abrir Cuentos",
+        "https://asallamsensei.com/cuentos.html"
+      ]
     }
   ],
   "retomar": [
@@ -834,7 +990,7 @@
     },
     {
       "id": "kit-brasil",
-      "motivo": "Completar las grabaciones de portugués de los bloques que se están usando."
+      "motivo": "Seguir con Números y reutilizar los MP3 que coincidan. Las tres primeras secciones ya están al día."
     },
     {
       "id": "cerebros-fritos-studio",
