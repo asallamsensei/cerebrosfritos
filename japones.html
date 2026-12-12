@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japonés para Cerebros Fritos</title>
+<link rel="canonical" href="https://cerebrosfritos.com/japones.html">
+
+<script>
+const numerocurso = Math.random() < 0.5 ? 1 : 2;
+</script>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  color:white;
+  text-align:center;
+  min-height:100vh;
+  padding:24px 14px 50px;
+  background:
+    radial-gradient(circle at 18% 10%, rgba(220,38,38,.24), transparent 28%),
+    radial-gradient(circle at 82% 12%, rgba(124,58,237,.24), transparent 32%),
+    radial-gradient(circle at 50% 90%, rgba(37,99,235,.18), transparent 34%),
+    linear-gradient(160deg,#08040f,#1b102e 55%,#050510);
+}
+
+.wrap{
+  max-width:980px;
+  margin:auto;
+}
+
+h1{
+  display:inline-block;
+  font-size:clamp(28px,5vw,44px);
+  line-height:1.12;
+  margin:16px 0 24px;
+  padding:12px 22px;
+  border-radius:22px;
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:
+    0 0 18px rgba(220,38,38,.26),
+    0 0 34px rgba(124,58,237,.20);
+  text-shadow:
+    0 0 10px rgba(220,38,38,.55),
+    0 0 20px rgba(37,99,235,.35);
+}
+
+.main-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+  align-items:stretch;
+}
+
+.card{
+  position:relative;
+  overflow:hidden;
+  background:rgba(255,255,255,0.065);
+  border:1px solid rgba(255,255,255,0.16);
+  border-radius:18px;
+  padding:16px;
+  box-shadow:0 14px 34px rgba(0,0,0,0.38);
+}
+
+.card:hover{
+  transform:translateY(-4px);
+  border-color:#dc2626;
+  box-shadow:
+    0 16px 38px rgba(0,0,0,.45),
+    0 0 22px rgba(124,58,237,.22);
+}
+
+.image-card{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:430px;
+}
+
+.image-card img{
+  width:100%;
+  height:100%;
+  max-height:500px;
+  object-fit:contain;
+  display:block;
+  border-radius:14px;
+}
+  
+.cookie-title{
+  margin:0 0 12px;
+  font-size:clamp(17px,2.4vw,23px);
+  line-height:1.15;
+  color:#ff6b6b;
+  text-shadow:
+    0 0 10px rgba(220,38,38,.45),
+    0 0 18px rgba(124,58,237,.25);
+}
+
+.cookie-card img{
+  width:100%;
+  max-height:360px;
+  object-fit:contain;
+  display:block;
+  border-radius:14px;
+  margin:auto;
+}
+
+.summary{
+  display:inline-block;
+  width:fit-content;
+  max-width:100%;
+  margin-top:18px;
+  text-align:left;
+}
+
+.row{
+  display:flex;
+  justify-content:space-between;
+  gap:22px;
+  padding:12px 0;
+  border-bottom:1px solid rgba(255,255,255,.12);
+  font-size:17px;
+}
+
+.row:last-child{
+  border-bottom:0;
+}
+
+.label{
+  color:#c7d2fe;
+  font-weight:bold;
+}
+
+.value{
+  text-align:right;
+  font-weight:bold;
+}
+
+.price{
+  color:#ff6b6b;
+  font-size:22px;
+  text-shadow:0 0 12px rgba(220,38,38,.35);
+}
+
+.btn-group{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:14px;
+}
+  
+.btn{
+  width:fit-content;
+  padding:14px 24px;
+  border-radius:14px;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  border:1px solid rgba(255,255,255,.18);
+  text-align:center;
+}
+
+.paypal{
+  display:block;
+  margin:14px auto 0;
+}
+  
+.paypal{
+  background:linear-gradient(135deg,#2563eb,#1e1b4b);
+  box-shadow:0 0 20px rgba(37,99,235,.25);
+}
+
+.wa{
+  background:linear-gradient(135deg,#dc2626,#7c3aed);
+  box-shadow:0 0 20px rgba(124,58,237,.25);
+}
+
+.note{
+  margin-top:12px;
+  color:#c7d2fe;
+  font-size:14px;
+  line-height:1.45;
+  text-align:center;
+}
+
+footer{
+  margin-top:20px;
+  color:#aaa;
+  font-size:13px;
+}
+
+@media(max-width:800px){
+  .main-grid{
+    grid-template-columns:1fr;
+  }
+
+  .image-card{
+    height:auto;
+  }
+
+  .image-card img,
+  .cookie-card img{
+    max-height:80vh;
+    height:auto;
+  }
+
+  .summary{
+    display:block;
+    width:100%;
+    min-width:0;
+  }
+
+  .row{
+    flex-direction:column;
+    gap:4px;
+  }
+
+  .value{
+    text-align:left;
+  }
+}
+</style>
+<style>
+.site-lang {display:inline-flex;gap:.2rem;align-items:center;justify-content:center;flex:none;}
+.site-lang a {display:grid;place-items:center;min-width:2.25rem;min-height:2.25rem;padding:0 .3rem;border:1px solid transparent;border-radius:.55rem;text-decoration:none;color:inherit;font:600 .8rem system-ui;white-space:nowrap;}
+.site-lang a[aria-current="true"] {border-color:currentColor;}
+.site-lang a:focus-visible {outline:2px solid currentColor;outline-offset:2px;}
+.site-lang small{font-size:.7rem;}
+.site-languages-note[hidden]{display:none;} .site-languages-note{grid-column:1/-1;text-align:center;margin:.25rem 0 1rem;font-size:.82rem;opacity:.88;}
+.nav-home{display:inline-block;margin-top:12px;color:#fff;text-underline-offset:.23em}.nav-home:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.wrap > .site-lang {display:flex;margin-top:.75rem;}
+@media(max-width:680px){
+  .topbar>.site-lang{width:100%;order:9;margin-top:.45rem;margin-bottom:.1rem}
+  .topbar{flex-wrap:wrap;height:auto;min-height:65px;padding-bottom:.35rem;}
+}
+</style></head>
+
+<body>
+
+<div class="wrap"><nav class="site-lang" aria-label="Selector de idioma">
+<a href="japones.html" data-ui-lang="es" lang="es" hreflang="es" aria-label="Español" aria-current="true">🇨🇴 <small aria-hidden="true">ES</small></a>
+<a href="japones.html?lang=en" data-ui-lang="en" lang="en" hreflang="en" aria-label="English">🇬🇧 <small aria-hidden="true">EN</small></a>
+<a href="japones.html?lang=ja" data-ui-lang="ja" lang="ja" hreflang="ja" aria-label="日本語">🇯🇵 <small aria-hidden="true">JA</small></a></nav>
+
+  <a class="nav-home" href="index.html">← Cerebros Fritos</a><br>
+  <h1>🧠✨ Japonés para Cerebros Fritos ✨🧠</h1>
+
+  <div class="main-grid">
+
+    <div class="card image-card">
+      <img id="curso" alt="Japonés para Cerebros Fritos">
+    </div>
+
+    <div class="card cookie-card">
+      <h2 class="cookie-title">Al mismo precio de las Galletas Ángulo</h2>
+      <img src="data/angulo.png" alt="Galletas Ángulo">
+    </div>
+
+  </div>
+
+  <div class="card summary">
+
+    <div class="row">
+      <div class="label">Donación obligatoria 😂</div>
+      <div class="value price">USD $1.50</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Fecha</div>
+      <div class="value">Domingo 14 de Junio de 2026</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Pago</div>
+      <div class="value">PayPal / moneda local</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Contacto</div>
+      <div class="value">
+        +573217876009<br>
+      </div>
+    </div>
+
+    <a class="btn paypal" href="https://paypal.me/asallamsensei" target="_blank" rel="noopener noreferrer">
+      Pagar por PayPal
+    </a>
+
+<div class="btn-group">
+
+  <a class="btn wa"
+     href="https://wa.me/573217876009?text=Hola,%20quiero%20inscribirme%20a%20Japon%C3%A9s%20para%20Cerebros%20Fritos"
+     target="_blank" rel="noopener noreferrer">
+     WhatsApp Colombia
+  </a>
+
+</div>
+
+    <p class="note">
+      En moneda local puede variar por comisiones y costos extras más allá de nuestro control.
+    </p>
+  </div>
+  <footer>
+    © Cerebros Fritos
+  </footer>
+
+</div>
+
+<script>
+const siteUI=(()=>{
+  'use strict';
+  const current=new URL(location.href), supplied=current.searchParams.get('lang');
+  const lang=['en','ja'].includes(supplied)?supplied:'es';
+  const terms={"Selector de idioma": ["Language selector", "表示言語"], "Japonés para Cerebros Fritos": ["Japanese for Fried Brains", "「Cerebros Fritos」の日本語講座"], "🧠✨ Japonés para Cerebros Fritos ✨🧠": ["🧠✨ Japanese for Fried Brains ✨🧠", "🧠✨「Cerebros Fritos」の日本語講座 ✨🧠"], "Al mismo precio de las Galletas Ángulo": ["The same price as Ángulo cookies", "Ánguloのクッキーと同じ値段"], "Galletas Ángulo": ["Ángulo cookies", "Ánguloのクッキー"], "Donación obligatoria 😂": ["Mandatory donation 😂", "寄付は必須です 😂"], "Fecha": ["Date", "日程"], "Domingo 14 de Junio de 2026": ["Sunday, June 14, 2026", "2026年6月14日（日）"], "Pago": ["Payment", "お支払い"], "PayPal / moneda local": ["PayPal / local currency", "PayPal／現地通貨"], "Contacto": ["Contact", "お問い合わせ"], "Pagar por PayPal": ["Pay with PayPal", "PayPalで支払う"], "WhatsApp Colombia": ["WhatsApp (Colombia)", "WhatsApp（コロンビア）"], "En moneda local puede variar por comisiones y costos extras más allá de nuestro control.": ["The amount in local currency may vary due to fees and charges we do not control.", "手数料などにより、現地通貨でのお支払い額が変わる場合があります。"]};
+  const t=s=>lang==='es'||!Object.prototype.hasOwnProperty.call(terms,s)?s:terms[s][lang==='en'?0:1];
+  const coverage=(a,b)=> {
+    const nf=new Intl.NumberFormat(lang);
+    if(lang==='ja') return `全${nf.format(b)}項目中${nf.format(a)}項目に解答`;
+    if(lang==='en') return `${nf.format(a)} of ${nf.format(b)} answered`;
+    return a+' de '+b+' trabajados';
+  };
+  const queries=(url,selected)=>{if(selected==='es')url.searchParams.delete('lang'); else url.searchParams.set('lang',selected);return url;};
+  function apply(){
+    document.documentElement.lang=lang;
+    document.title=t(document.title);
+    const desc=document.querySelector('meta[name="description"]');
+    if(desc)desc.content=t(desc.content);
+    const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:n=>n.parentElement?.closest('script,style,[aria-hidden="true"],body [lang]')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT
+    });
+    for(let n=walk.nextNode();n;n=walk.nextNode()){
+      const k=n.data.trim(), value=t(k);
+      if(k!==value)n.data=n.data.replace(k,value);
+    }
+    for(const el of document.querySelectorAll('body [aria-label],body [alt],body [title]')){
+      if(el.hasAttribute('data-ui-lang'))continue;
+      for(const name of ['aria-label','alt','title'])if(el.hasAttribute(name))el.setAttribute(name,t(el.getAttribute(name)));
+    }
+    for(const a of document.querySelectorAll('.site-lang a')){
+      a.href=queries(new URL(location.href),a.dataset.uiLang).href;
+      if(a.dataset.uiLang===lang)a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    }
+    if(lang!=='es'){
+      for(const a of document.querySelectorAll('a.brand,a.nav-home')){
+        if(a.getAttribute('href')==='index.html')a.href=queries(new URL(a.href),lang).href;
+      }
+    }
+  }
+  return {t,coverage,apply};
+})();
+</script><script>siteUI.apply()</script><script>
+document.getElementById('curso').src = `data/curso${numerocurso}.jpg`;
+</script>
+
+</body>
+</html>

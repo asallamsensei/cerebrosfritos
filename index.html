@@ -1,387 +1,69 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Japonés para Cerebros Fritos</title>
-
-<script>
-const numerocurso = Math.random() < 0.5 ? 1 : 2;
-</script>
-
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cerebros Fritos</title>
+<meta name="description" content="Practica para tus exámenes, reta tu cálculo mental con Velocidad y afina el oído nota por nota.">
+<meta name="theme-color" content="#160d29"><link rel="canonical" href="https://cerebrosfritos.com/">
+<link rel="icon" href="data/cerebros-portada.svg" type="image/svg+xml">
 <style>
-*{box-sizing:border-box}
-
-body{
-  margin:0;
-  font-family:Arial, sans-serif;
-  color:white;
-  text-align:center;
-  min-height:100vh;
-  padding:24px 14px 50px;
-  background:
-    radial-gradient(circle at 18% 10%, rgba(220,38,38,.24), transparent 28%),
-    radial-gradient(circle at 82% 12%, rgba(124,58,237,.24), transparent 32%),
-    radial-gradient(circle at 50% 90%, rgba(37,99,235,.18), transparent 34%),
-    linear-gradient(160deg,#08040f,#1b102e 55%,#050510);
-}
-
-.wrap{
-  max-width:980px;
-  margin:auto;
-}
-
-h1{
-  display:inline-block;
-  font-size:clamp(28px,5vw,44px);
-  line-height:1.12;
-  margin:16px 0 24px;
-  padding:12px 22px;
-  border-radius:22px;
-  background:rgba(255,255,255,.06);
-  border:1px solid rgba(255,255,255,.16);
-  box-shadow:
-    0 0 18px rgba(220,38,38,.26),
-    0 0 34px rgba(124,58,237,.20);
-  text-shadow:
-    0 0 10px rgba(220,38,38,.55),
-    0 0 20px rgba(37,99,235,.35);
-}
-
-.main-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:18px;
-  align-items:stretch;
-}
-
-.card{
-  position:relative;
-  overflow:hidden;
-  background:rgba(255,255,255,0.065);
-  border:1px solid rgba(255,255,255,0.16);
-  border-radius:18px;
-  padding:16px;
-  box-shadow:0 14px 34px rgba(0,0,0,0.38);
-}
-
-.card:hover{
-  transform:translateY(-4px);
-  border-color:#dc2626;
-  box-shadow:
-    0 16px 38px rgba(0,0,0,.45),
-    0 0 22px rgba(124,58,237,.22);
-}
-
-.image-card{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  height:430px;
-}
-
-.image-card img{
-  width:100%;
-  height:100%;
-  max-height:500px;
-  object-fit:contain;
-  display:block;
-  border-radius:14px;
-}
-  
-.cookie-title{
-  margin:0 0 12px;
-  font-size:clamp(17px,2.4vw,23px);
-  line-height:1.15;
-  color:#ff6b6b;
-  text-shadow:
-    0 0 10px rgba(220,38,38,.45),
-    0 0 18px rgba(124,58,237,.25);
-}
-
-.cookie-card img{
-  width:100%;
-  max-height:360px;
-  object-fit:contain;
-  display:block;
-  border-radius:14px;
-  margin:auto;
-}
-
-.summary{
-  display:inline-block;
-  width:fit-content;
-  max-width:100%;
-  margin-top:18px;
-  text-align:left;
-}
-
-.row{
-  display:flex;
-  justify-content:space-between;
-  gap:22px;
-  padding:12px 0;
-  border-bottom:1px solid rgba(255,255,255,.12);
-  font-size:17px;
-}
-
-.row:last-child{
-  border-bottom:0;
-}
-
-.label{
-  color:#c7d2fe;
-  font-weight:bold;
-}
-
-.value{
-  text-align:right;
-  font-weight:bold;
-}
-
-.price{
-  color:#ff6b6b;
-  font-size:22px;
-  text-shadow:0 0 12px rgba(220,38,38,.35);
-}
-
-.btn-group{
-  display:flex;
-  justify-content:center;
-  gap:12px;
-  flex-wrap:wrap;
-  margin-top:14px;
-}
-  
-.btn{
-  width:fit-content;
-  padding:14px 24px;
-  border-radius:14px;
-  color:white;
-  text-decoration:none;
-  font-weight:bold;
-  border:1px solid rgba(255,255,255,.18);
-  text-align:center;
-}
-
-.paypal{
-  display:block;
-  margin:14px auto 0;
-}
-  
-.paypal{
-  background:linear-gradient(135deg,#2563eb,#1e1b4b);
-  box-shadow:0 0 20px rgba(37,99,235,.25);
-}
-
-.wa{
-  background:linear-gradient(135deg,#dc2626,#7c3aed);
-  box-shadow:0 0 20px rgba(124,58,237,.25);
-}
-
-.note{
-  margin-top:12px;
-  color:#c7d2fe;
-  font-size:14px;
-  line-height:1.45;
-  text-align:center;
-}
-
-footer{
-  margin-top:20px;
-  color:#aaa;
-  font-size:13px;
-}
-
-@media(max-width:800px){
-  .main-grid{
-    grid-template-columns:1fr;
-  }
-
-  .image-card{
-    height:auto;
-  }
-
-  .image-card img,
-  .cookie-card img{
-    max-height:80vh;
-    height:auto;
-  }
-
-  .summary{
-    display:block;
-    width:100%;
-    min-width:0;
-  }
-
-  .row{
-    flex-direction:column;
-    gap:4px;
-  }
-
-  .value{
-    text-align:left;
-  }
-}
-.practice-tools{margin:26px 0 14px;padding:18px;border:1px solid #ffffff35;border-radius:15px}
-.practice-tools h2{margin:0 0 10px;font-size:19px}
-.practice-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-.practice-links a{display:block;padding:9px 12px;border:1px solid #ffffff46;border-radius:10px;color:inherit;text-decoration:none;font-weight:700}
-.practice-links a:hover,.practice-links a:focus-visible{background:#ffffff18;text-decoration:underline}
-.practice-links span{display:block;font-size:13px;font-weight:400;margin-top:3px}
-@media(max-width:570px){.practice-links{grid-template-columns:1fr}}
-</style>
-<style>
-.site-lang {display:inline-flex;gap:.2rem;align-items:center;justify-content:center;flex:none;}
-.site-lang a {display:grid;place-items:center;min-width:2.25rem;min-height:2.25rem;padding:0 .3rem;border:1px solid transparent;border-radius:.55rem;text-decoration:none;color:inherit;font:600 .8rem system-ui;white-space:nowrap;}
-.site-lang a[aria-current="true"] {border-color:currentColor;}
-.site-lang a:focus-visible {outline:2px solid currentColor;outline-offset:2px;}
-.site-lang small{font-size:.7rem;}
-.site-languages-note[hidden]{display:none;} .site-languages-note{grid-column:1/-1;text-align:center;margin:.25rem 0 1rem;font-size:.82rem;opacity:.88;}
-.wrap > .site-lang {display:flex;margin-top:.75rem;}
-@media(max-width:680px){
-  .topbar>.site-lang{width:100%;order:9;margin-top:.45rem;margin-bottom:.1rem}
-  .topbar{flex-wrap:wrap;height:auto;min-height:65px;padding-bottom:.35rem;}
-}
-</style></head>
-
-<body>
-
-<div class="wrap"><nav class="site-lang" aria-label="Selector de idioma">
-<a href="index.html" data-ui-lang="es" lang="es" hreflang="es" aria-label="Español" aria-current="true">🇨🇴 <small aria-hidden="true">ES</small></a>
-<a href="index.html?lang=en" data-ui-lang="en" lang="en" hreflang="en" aria-label="English">🇬🇧 <small aria-hidden="true">EN</small></a>
-<a href="index.html?lang=ja" data-ui-lang="ja" lang="ja" hreflang="ja" aria-label="日本語">🇯🇵 <small aria-hidden="true">JA</small></a></nav>
-
-  <h1>🧠✨ Japonés para Cerebros Fritos ✨🧠</h1>
-
-  <div class="main-grid">
-
-    <div class="card image-card">
-      <img id="curso" alt="Japonés para Cerebros Fritos">
-    </div>
-
-    <div class="card cookie-card">
-      <h2 class="cookie-title">Al mismo precio de las Galletas Ángulo</h2>
-      <img src="data/angulo.png" alt="Galletas Ángulo">
-    </div>
-
-  </div>
-
-  <div class="card summary">
-
-    <div class="row">
-      <div class="label">Donación obligatoria 😂</div>
-      <div class="value price">USD $1.50</div>
-    </div>
-
-    <div class="row">
-      <div class="label">Fecha</div>
-      <div class="value">Domingo 14 de Junio de 2026</div>
-    </div>
-
-    <div class="row">
-      <div class="label">Pago</div>
-      <div class="value">PayPal / moneda local</div>
-    </div>
-
-    <div class="row">
-      <div class="label">Contacto</div>
-      <div class="value">
-        +573217876009<br>
-      </div>
-    </div>
-
-    <a class="btn paypal" href="https://paypal.me/asallamsensei" target="_blank">
-      Pagar por PayPal
-    </a>
-
-<div class="btn-group">
-
-  <a class="btn wa"
-     href="https://wa.me/573217876009?text=Hola,%20quiero%20inscribirme%20a%20Japon%C3%A9s%20para%20Cerebros%20Fritos"
-     target="_blank">
-     WhatsApp Colombia
-  </a>
-
+:root{color-scheme:dark;--ink:#170e25;--paper:#fff6e7;--white:#fff;--acid:#d7ff64;--pink:#ffa2da;--cyan:#78ecff;--violet:#ae83ff}
+*{box-sizing:border-box}body{margin:0;color:var(--paper);background:radial-gradient(ellipse at 84% 0,#442156,transparent 46%),radial-gradient(ellipse at 3% 64%,#2e1550,transparent 52%),#160d29;font:1rem/1.5 system-ui,sans-serif}
+a{color:inherit}a:focus-visible{outline:3px solid var(--white);outline-offset:5px}.shell{width:min(1060px,calc(100% - 40px));margin:auto}
+.skip{position:absolute;inset:10px auto auto 10px;transform:translateY(-160%);z-index:5;background:#fff;color:var(--ink);padding:.6rem}.skip:focus{transform:none}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid #ffffff38}
+.logo{display:inline-flex;align-items:center;gap:9px;font-weight:900;text-decoration:none;color:white}.logo span{display:grid;place-items:center;width:37px;height:37px;background:#e2bfff;border-radius:11px;color:var(--ink);font-size:21px}
+.langs{display:flex;gap:5px}.langs a{min-width:46px;min-height:41px;display:grid;place-items:center;border:1px solid transparent;border-radius:9px;text-decoration:none;font-weight:800;font-size:.82rem;color:#fff}.langs a[aria-current=true]{background:var(--acid);color:#160d29;border-color:var(--acid)}.langs a:not([aria-current=true]):hover{border-color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;gap:16px;padding:26px 0 18px;min-height:345px}
+.kicker{display:inline-block;transform:rotate(-3deg);margin:0 0 15px;padding:5px 12px;background:var(--acid);color:#170e25;font-size:.77rem;font-weight:950;letter-spacing:.1em;border:2px solid #191024;box-shadow:3px 3px #fff2df}
+h1{margin:0;color:#fff7ec;font-size:clamp(3rem,8.8vw,7.15rem);font-weight:1000;font-family:system-ui,sans-serif;line-height:.83;letter-spacing:-.078em}
+h1 span{display:block;color:var(--pink);text-shadow:3px 4px #612c75,5px 7px #140b21}
+.tag{margin:21px 0 4px;color:#fff;font-weight:850;font-size:clamp(1.02rem,2.1vw,1.34rem)}.lead{margin:0;color:var(--paper);max-width:46ch}
+.hero img{display:block;width:min(100%,490px);height:auto;margin:auto}
+.tools{padding:7px 0 12px}h2{margin:0 0 14px;color:#fff;font-weight:900;font-size:clamp(1.45rem,3.5vw,2.05rem);letter-spacing:-.025em}.tools h2:before{content:"✦";color:var(--acid);margin-right:.45ch}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;list-style:none;margin:0;padding:0}.cards li{min-width:0}
+.card{--tint:var(--acid);position:relative;isolation:isolate;overflow:hidden;min-height:166px;height:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:start;gap:11px;padding:16px 17px;border-radius:16px;text-decoration:none;color:var(--ink);background:var(--tint);border:2px solid #170e25;box-shadow:4px 5px 0 var(--tint);transition:transform .18s,box-shadow .18s}
+.card2{--tint:var(--cyan)}.card3{--tint:var(--pink)}.card>div{grid-column:1/-1}.card h3{margin:0 0 3px;font-size:clamp(1.08rem,1.9vw,1.38rem);font-weight:950;line-height:1.13}.card p{margin:0;font-size:.94rem;font-weight:560;line-height:1.35}.symbol{display:grid;place-items:center;height:36px;width:36px;background:var(--ink);color:#fff;border-radius:10px}.symbol svg{width:22px;height:22px}.arrow{font-size:23px;font-weight:900;line-height:1.1}
+.card:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 34%,#fff7 49%,transparent 63%);transform:translateX(-115%);transition:transform .45s}
+.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:5px 9px 0 var(--tint)}.card:hover:before,.card:focus-visible:before{transform:translateX(115%)}
+.note{margin:16px 0 0;font-size:.85rem;color:#fff}.note[hidden]{display:none}
+.course{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:13px;margin:16px 0 23px;padding:13px 15px;border:1px solid #bb89ff;border-radius:13px;background:#301d48;text-decoration:none}
+.course:hover,.course:focus-visible{background:#523175}.course b{display:block;color:white;font-size:1.02rem}.course small{display:block;color:var(--paper);font-size:.89rem}.course .jp{font-size:1.4rem;color:#fff}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid #ffffff38;padding:13px 0 21px;font-size:.86rem;color:#fff}footer a{text-underline-offset:3px}
+@media(max-width:820px){.cards{gap:12px}.card{padding:14px 13px}}
+@media(max-width:650px){.shell{width:calc(100% - 32px)}.hero{position:relative;display:block;min-height:0;padding:23px 0 10px}.hero img{width:min(74%,335px);margin:-4px auto -6px}.kicker{font-size:.7rem}h1{font-size:clamp(3.1rem,13.5vw,5.9rem)}.tag{margin-top:17px}.cards{grid-template-columns:1fr;gap:12px}.card{min-height:0;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:11px}.card>div{grid-row:1;grid-column:2}.card .arrow{grid-column:3}}
+@media(prefers-reduced-motion:reduce){*,*:before{transition:none!important}.card:hover,.card:focus-visible{transform:none}}
+</style></head><body>
+<a class="skip" href="#herramientas" data-copy="skip">Saltar a las herramientas</a>
+<div class="shell">
+<header><a class="logo" href="./" data-carry><span aria-hidden="true">🧠</span>Cerebros Fritos</a>
+<nav class="langs" data-label="languages" aria-label="Selector de idioma"><a href="./" data-lang="es" lang="es" hreflang="es" aria-label="Español" aria-current="true">🇨🇴 ES</a><a href="?lang=en" data-lang="en" lang="en" hreflang="en" aria-label="English">🇬🇧 EN</a><a href="?lang=ja" data-lang="ja" lang="ja" hreflang="ja" aria-label="日本語">🇯🇵 JA</a></nav></header>
+<main>
+<div class="hero"><div><p data-copy="eyebrow" class="kicker">GIMNASIO PARA LA MENTE</p><h1>Cerebros <span>Fritos</span></h1><p data-copy="tag" class="tag">Para las ganas de aprender que no se quedan quietas.</p><p data-copy="lead" class="lead">Ponte a prueba, calcula contra el reloj o afina el oído.</p></div>
+<img src="data/cerebros-portada.svg" width="490" height="405" alt="" fetchpriority="high"></div>
+<section class="tools" id="herramientas" aria-labelledby="retos"><h2 data-copy="heading" id="retos">Elige tu reto</h2><ul class="cards">
+<li><a class="card card1" href="simulacro.html"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M7 5h10m-8-2h6l1 4H8l1-4Z M6 5H4v16h16V5h-2M8 13l2 2 5-5m-7 8h8"/></svg></span><div><h3 data-copy="c1">Simulacros</h3><p data-copy="d1">Practica para tus exámenes y repasa tus respuestas.</p></div><span class="arrow" aria-hidden="true">↗</span></a></li>
+<li><a class="card card2" href="velocidad.html" data-carry><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m13 2-9 12h7l-1 8 10-12h-7l1-8Z"/></svg></span><div><h3 data-copy="c2">Velocidad · Math Command</h3><p data-copy="d2">Resuelve cálculos mentales antes de que se acabe el tiempo.</p></div><span class="arrow" aria-hidden="true">↗</span></a></li>
+<li><a class="card card3" href="oido-absoluto.html" data-carry><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 17V5l10-2v12M10 8l10-2"/><ellipse cx="7" cy="17" rx="3" ry="2.7"/><ellipse cx="17" cy="15" rx="3" ry="2.7"/></svg></span><div><h3 data-copy="c3">Oído Absoluto</h3><p data-copy="d3">Escucha e identifica notas, una por una.</p></div><span class="arrow" aria-hidden="true">↗</span></a></li>
+</ul><p data-copy="note" class="note" hidden>El simulacro abre en español.</p></section>
+<a class="course" href="japones.html" data-carry><span class="jp" aria-hidden="true" lang="ja">あ</span><div><b data-copy="course">Japonés para Cerebros Fritos</b><small data-copy="cd">La página del curso, ahora en su propio espacio.</small></div><span class="arrow" aria-hidden="true">↗</span></a>
+</main>
+<footer><span>© Cerebros Fritos</span><a href="https://asallamsensei.com/" data-carry>Asallam Sensei ↗</a></footer>
 </div>
-
-    <p class="note">
-      En moneda local puede variar por comisiones y costos extras más allá de nuestro control.
-    </p>
-  </div>
-
-  <section class="practice-tools" aria-labelledby="practiceHeading">
-    <h2 id="practiceHeading">Herramientas de práctica</h2>
-    <div class="practice-links">
-      <a href="oido-absoluto.html">Oído Absoluto<span>Entrena tu oído nota por nota.</span></a>
-      <a href="velocidad.html">Velocidad · Math Command<span>Practica cálculo mental contra el reloj.</span></a>
-    </div>
-  <p class="site-languages-note" hidden>Las actividades enlazadas pueden estar en español.</p></section>
-  <footer>
-    © Cerebros Fritos
-  </footer>
-
-</div>
-
 <script>
-const siteUI=(()=>{
-  'use strict';
-  const current=new URL(location.href), supplied=current.searchParams.get('lang');
-  const lang=['en','ja'].includes(supplied)?supplied:'es';
-  const terms={"Selector de idioma": ["Language selector", "表示言語"], "Las actividades enlazadas pueden estar en español.": ["Linked activities may be in Spanish.", "リンク先の練習ツールはスペイン語の場合があります。"], "Japonés para Cerebros Fritos": ["Japanese for Fried Brains", "「Cerebros Fritos」の日本語講座"], "🧠✨ Japonés para Cerebros Fritos ✨🧠": ["🧠✨ Japanese for Fried Brains ✨🧠", "🧠✨「Cerebros Fritos」の日本語講座 ✨🧠"], "Al mismo precio de las Galletas Ángulo": ["The same price as Ángulo cookies", "Ánguloのクッキーと同じ値段"], "Galletas Ángulo": ["Ángulo cookies", "Ánguloのクッキー"], "Donación obligatoria 😂": ["Mandatory donation 😂", "寄付は必須です 😂"], "Fecha": ["Date", "日程"], "Domingo 14 de Junio de 2026": ["Sunday, June 14, 2026", "2026年6月14日（日）"], "Pago": ["Payment", "お支払い"], "PayPal / moneda local": ["PayPal / local currency", "PayPal／現地通貨"], "Contacto": ["Contact", "お問い合わせ"], "Pagar por PayPal": ["Pay with PayPal", "PayPalで支払う"], "WhatsApp Colombia": ["WhatsApp (Colombia)", "WhatsApp（コロンビア）"], "En moneda local puede variar por comisiones y costos extras más allá de nuestro control.": ["The amount in local currency may vary due to fees and charges we do not control.", "手数料などにより、現地通貨でのお支払い額が変わる場合があります。"], "Herramientas de práctica": ["Practice tools", "練習ツール"], "Oído Absoluto": ["Absolute Pitch", "絶対音感"], "Entrena tu oído nota por nota.": ["Train your ear one note at a time.", "一音ずつ聞いて音感を鍛えましょう。"], "Velocidad · Math Command": ["Speed · Math Command", "スピード暗算 · Math Command"], "Practica cálculo mental contra el reloj.": ["Practice mental arithmetic against the clock.", "制限時間内に暗算を練習しましょう。"]};
-  const t=s=>lang==='es'||!Object.prototype.hasOwnProperty.call(terms,s)?s:terms[s][lang==='en'?0:1];
-  const coverage=(a,b)=> {
-    const nf=new Intl.NumberFormat(lang);
-    if(lang==='ja') return `全${nf.format(b)}項目中${nf.format(a)}項目に解答`;
-    if(lang==='en') return `${nf.format(a)} of ${nf.format(b)} answered`;
-    return a+' de '+b+' trabajados';
-  };
-  const queries=(url,selected)=>{if(selected==='es')url.searchParams.delete('lang'); else url.searchParams.set('lang',selected);return url;};
-  function apply(){
-    if(lang!=='es')for(const a of document.querySelectorAll('.practice-links a')){
-      const u=new URL(a.href);u.searchParams.set('lang',lang);a.href=u.href;
-    }
-    document.documentElement.lang=lang;
-    document.title=t(document.title);
-    const desc=document.querySelector('meta[name="description"]');
-    if(desc)desc.content=t(desc.content);
-    const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
-      acceptNode:n=>n.parentElement?.closest('script,style,[aria-hidden="true"],body [lang]')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT
-    });
-    for(let n=walk.nextNode();n;n=walk.nextNode()){
-      const k=n.data.trim(), value=t(k);
-      if(k!==value)n.data=n.data.replace(k,value);
-    }
-    for(const el of document.querySelectorAll('body [aria-label],body [alt],body [title]')){
-      if(el.hasAttribute('data-ui-lang'))continue;
-      for(const name of ['aria-label','alt','title'])if(el.hasAttribute(name))el.setAttribute(name,t(el.getAttribute(name)));
-    }
-    for(const a of document.querySelectorAll('.site-lang a')){
-      a.href=queries(new URL(location.href),a.dataset.uiLang).href;
-      if(a.dataset.uiLang===lang)a.setAttribute('aria-current','true');
-      else a.removeAttribute('aria-current');
-    }
-    const notice=document.querySelector('.site-languages-note'); if(notice)notice.hidden=lang==='es';
-    if(lang!=='es'&&false){
-      for(const a of document.querySelectorAll('a.brand,a.nav-home')){
-        if(a.getAttribute('href')==='index.html')a.href=queries(new URL(a.href),lang).href;
-      }
-    }
-  }
-  return {t,coverage,apply};
+(()=>{const dict={"skip":["Saltar a las herramientas","Skip to tools","ツールへ移動"],"languages":["Selector de idioma","Language selector","表示言語"],"eyebrow":["GIMNASIO PARA LA MENTE","A GYM FOR YOUR BRAIN","頭のトレーニングジム"],"tag":["Para las ganas de aprender que no se quedan quietas.","For curious minds that never sit still.","学びたい気持ちが止まらない人へ。"],"lead":["Ponte a prueba, calcula contra el reloj o afina el oído.","Test yourself, race the clock with mental math, or train your ear.","模擬試験、タイムアタック暗算、音感トレーニングに挑戦。"],"heading":["Elige tu reto","Pick your challenge","チャレンジを選ぶ"],"c1":["Simulacros","Practice exams","模擬試験"],"d1":["Practica para tus exámenes y repasa tus respuestas.","Get ready for exams and review your answers.","模擬試験で練習し、解答を振り返ろう。"],"c2":["Velocidad · Math Command","Speed · Math Command","スピード暗算 · Math Command"],"d2":["Resuelve cálculos mentales antes de que se acabe el tiempo.","Solve mental math problems before time runs out.","制限時間内に暗算で答えよう。"],"c3":["Oído Absoluto","Absolute Pitch","絶対音感"],"d3":["Escucha e identifica notas, una por una.","Listen and identify notes one at a time.","音を一つずつ聞いて、音名を当てよう。"],"course":["Japonés para Cerebros Fritos","Japanese for Cerebros Fritos","Cerebros Fritosの日本語講座"],"cd":["La página del curso, ahora en su propio espacio.","The course now has a page of its own.","日本語講座の専用ページはこちら。"],"note":["El simulacro abre en español.","Practice exams open in Spanish.","模擬試験はスペイン語で表示されます。"]};
+const page=new URL(location.href), lang=page.searchParams.get('lang'), i=['es','en','ja'].indexOf(lang);
+const active=i>0?lang:'es', col=i>0?i:0;
+document.documentElement.lang=active;
+for(const el of document.querySelectorAll('[data-copy]'))el.textContent=dict[el.dataset.copy][col];
+for(const el of document.querySelectorAll('[data-label]'))el.setAttribute('aria-label',dict[el.dataset.label][col]);
+for(const link of document.querySelectorAll('[data-lang]')){
+ const url=new URL(page.href); if(link.dataset.lang==='es')url.searchParams.delete('lang');else url.searchParams.set('lang',link.dataset.lang);
+ link.href=url.href;
+ if(link.dataset.lang===active)link.setAttribute('aria-current','true');else link.removeAttribute('aria-current');
+}
+if(i>0){
+ for(const link of document.querySelectorAll('[data-carry]')){const url=new URL(link.href);url.searchParams.set('lang',lang);link.href=url.href;}
+ document.querySelector('.note').hidden=false;
+}
 })();
-</script><script>siteUI.apply()</script><script>
-const ruta = `data/curso${numerocurso}.jpg`;
-
-console.log("Cargando:", ruta);
-
-const img = document.getElementById("curso");
-
-img.onload = () => console.log("Imagen cargada");
-img.onerror = () => console.log("ERROR cargando imagen");
-
-img.src = ruta;
-</script>
-
-</body>
-</html>
+</script></body></html>
