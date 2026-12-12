@@ -1,0 +1,41 @@
+CASILLA 1.1 · Entrenador de ajedrez
+Edición portátil con tablero, reglas, Stockfish, bancos, piezas, licencias y código editable.
+
+PROBAR EN LINUX MINT
+1. En Nemo, haz clic derecho sobre el ZIP y elige «Extraer aquí». Dentro encontrarás la carpeta ajedrez. Ábrela y comprueba que ves index.html.
+2. Haz clic derecho en un espacio vacío de esa carpeta y elige «Abrir en una terminal».
+3. Ejecuta en esa terminal:
+   python3 -m http.server 8765 --bind 127.0.0.1
+4. En Firefox abre http://localhost:8765/ y conserva esa dirección como marcador. Python solo sirve los archivos a tu equipo. El motor, las fuentes de datos y todas las imágenes están en el ZIP.
+5. Para detener el servidor pulsa Ctrl+C en su terminal. Una vez que veas «Disponible sin conexión» en el pie de la página, Firefox puede reabrir tu marcador desde su caché. Si limpias los datos del sitio, vuelve a iniciar el servidor para preparar otra copia.
+
+CAMBIAR EL ASPECTO
+Pulsa «Apariencia», debajo del tablero. Elige Chessnut, Clásicas o Geométricas. Prueba una de las cinco paletas o cambia por separado los dos colores de las casillas y los de los dos bandos. Ajusta el tamaño de las piezas, las coordenadas y la última jugada resaltada. La muestra cambia en vivo. «Restablecer apariencia» recupera el diseño inicial. Los ajustes se guardan automáticamente en este navegador y viajan con la copia exportada del historial.
+
+PUBLICAR JUNTO A TUS OTRAS APPS
+1. Abre el repositorio que ya publica tu dominio en GitHub. Comprueba qué rama y carpeta usa en Settings > Pages. Si publicas con GitHub Actions, usa la misma carpeta de origen que tus otras apps estáticas.
+2. En el nivel donde tienes la portada pública, añade la carpeta ajedrez completa. En GitHub web, usa Add file > Upload files y arrastra desde Nemo la carpeta ajedrez que extrajiste. Si tu sitio se publica desde docs/, entra primero a docs/. En una copia Git local también puedes copiar la carpeta dentro de la fuente y hacer tu commit y push habituales.
+3. Antes de confirmar, comprueba que el resultado incluye ajedrez/index.html, ajedrez/sw.js, ajedrez/GUIA.txt y los subdirectorios modules, data y vendor. Confirma con Commit changes. El index.html de la portada se mantiene en su ubicación.
+4. Cuando termine el despliegue de Pages, entra a https://asallamsensei.com/ajedrez/ si usaste el repositorio de ese dominio. Puedes enlazarlo en tus menús como ajedrez/. Un repositorio nuevo que solo contenga la app puede servir directamente el contenido de ajedrez/ desde su raíz.
+5. Si quieres llevar los intentos de Sites o localhost a tu dominio, en el origen abre Historial > Exportar progreso y en el destino Historial > Importar progreso. Cada navegador y dirección conserva su propia copia.
+Referencia oficial de GitHub:
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+CÓDIGO Y ACTUALIZACIONES
+El ZIP contiene los mismos módulos que ejecuta el navegador y el motor ya compilado. Puedes abrir index.html, style.css, modules/ y data/ con tu editor. Las fuentes correspondientes del motor están enlazadas en vendor/CREDITOS.txt. En la app también puedes guardar otra edición desde el botón de información y descargas.
+
+ORGANIZACIÓN
+- modules/appearance.js reúne las paletas, los estilos de piezas y la personalización.
+
+- modules/board.js controla piezas, interacción, legalidad, promociones y notación española.
+- modules/engine.js limita Stockfish a un hilo, 16 MiB de tabla de búsqueda y búsquedas de 1,8 s o 10 s. El límite de la tabla no es un límite total de memoria.
+- modules/progress.js guarda ajustes y un registro por intento con fecha, resultado, errores, número de jugadas y tiempo activo. Mantén el prefijo casilla.v1 y los identificadores para conservar el progreso. En Historial se puede exportar o combinar una copia JSON. El navegador almacena los datos por sitio.
+- modules/app.js coordina modos, revisión, historial y reloj. style.css define la apariencia. Las piezas se encuentran en vendor/pieces/.
+- data/tactics.json almacena puzzles de Lichess con ID estable, posición FEN del turno del alumno, rating, level, solution (secuencia UCI alternada hasta terminar con la jugada del alumno), themes, nota y URL de fuente. Los niveles de esta edición comienzan en 1000 y aumentan de 50 en 50.
+- data/positions.json contiene posiciones reales, ID, FEN, nivel estimado 0–3, nota específica, fuente, jugada de la partida y candidatas de Stockfish. Cada candidata incluye move, cp desde el punto de vista del bando al turno y pv en UCI. La primera es la mejor analizada. Guarda las mejores tres con el mismo presupuesto de búsqueda. El motor compara una jugada nueva con estas referencias. Si tu jugada difiere hasta 45 centipeones de la primera se acepta como buena alternativa. Un análisis más largo puede cambiar el orden.
+- data/FUENTES.txt y vendor/CREDITOS.txt identifican las fuentes y licencias. Conserva las licencias, créditos y el enlace al código fuente del motor.
+
+ACTUALIZAR LOS BANCOS
+Para ampliar un banco, añade registros con nuevos identificadores y movimientos legales. Mantén el sentido del enunciado si conservas un ID. Si cambias una posición o el motor, actualiza la versión del prefijo de caché de evaluación en app.js. Si añades recursos, incorpora sus rutas relativas en offline-files.json. Para publicar cualquier modificación incrementa VERSION en sw.js para renovar la copia sin conexión. Cierra las pestañas anteriores tras la actualización y vuelve a abrir.
+Los rangos tácticos se descubren a partir de los datos. Se eligen ejercicios pendientes primero y luego los menos recientes. Las repeticiones normales cuentan para el avance automático. Los repasos desde el historial se registran aparte. Un salto, un repaso o una bajada de precisión por sí solos no cambian la dificultad.
+

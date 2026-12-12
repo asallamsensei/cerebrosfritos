@@ -1,0 +1,23 @@
+Casilla · Créditos de software y piezas
+
+Stockfish 19 · Motor local de análisis
+Stockfish.js 19.0.2, compilación WebAssembly ligera de un solo hilo. Copyright de los autores de Stockfish y de Chess.com, LLC (adaptación de navegador). Red neuronal de Chris Bao. Distribuido con licencia GNU GPLv3. Los dos archivos binarios publicados por el proyecto se distribuyen sin cambios. La licencia completa está en engine/Copying.txt.
+Código fuente correspondiente, con instrucciones de compilación para esta misma versión:
+https://github.com/nmrugg/stockfish.js/tree/6ab3d63f7fe06d609b113f1caff2eac039542843
+Distribución original:
+https://www.npmjs.com/package/stockfish/v/19.0.2
+
+chess.js 1.4.0 · Validación de jugadas y notación
+Copyright © 2025 Jeff Hlywa. Licencia BSD de dos cláusulas. La licencia completa está en chess-LICENSE.txt. Se distribuye el módulo ECMAScript de la versión oficial, con extensión .mjs y sin el comentario que apunta al mapa de código fuente.
+https://www.npmjs.com/package/chess.js/v/1.4.0
+https://github.com/jhlywa/chess.js
+
+Chessnut · Piezas vectoriales 2D
+Ilustraciones de Alexis Luengas. Licencia Apache 2.0. Las doce imágenes SVG se reproducen sin modificaciones. Los avisos originales y la licencia completa están en pieces/COPYRIGHT.txt y pieces/LICENSE.txt.
+https://github.com/LexLuengas/chessnut-pieces/tree/2b8eaf14a31edad7e9deb53b1473e1d4857868a9
+
+Clásicas · Colin M. L. Burnett
+Juego Cburnett, GPL versión 2 o posterior. Los SVG son el código fuente editable de las imágenes. Consulta pieces/classic/CREDITOS.txt y pieces/classic/LICENSE.txt.
+
+Geométricas · Casilla
+Ilustraciones originales dedicadas al dominio público bajo CC0 1.0. Consulta pieces/geom/CREDITOS.txt y pieces/geom/LICENSE.txt.

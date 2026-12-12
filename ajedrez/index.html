@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#14161e" />
+    <meta
+      name="description"
+      content="Entrena táctica y decisiones de partida a tu ritmo con Asallam Sensei."
+    />
+    <title>Casilla · Estudio de ajedrez</title>
+    <link rel="icon" href="./casilla.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="top-inner">
+        <a href="#practica" class="brand" aria-label="Casilla, inicio"
+          ><img src="./casilla.svg" alt="" /><span>Casilla</span></a
+        >
+        <nav aria-label="Principal">
+          <button id="nav-practice" class="nav active">
+            <i data-icon="board"></i>Entrenar</button
+          ><button id="nav-history" class="nav">
+            <i data-icon="history"></i>Historial
+          </button>
+        </nav>
+        <span class="author">Asallam Sensei</span
+        ><button
+          id="about"
+          class="icon-only"
+          title="Información y descargas"
+          aria-label="Información y descargas"
+        >
+          <i data-icon="info"></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div id="boot" role="status">Preparando el tablero…</div>
+      <section id="practice" hidden>
+        <div class="section-head">
+          <div>
+            <div class="kicker"><span></span> ESTUDIO DE AJEDREZ</div>
+            <h1>Sala de práctica</h1>
+          </div>
+          <div class="mode-switch" aria-label="Modo de entrenamiento">
+            <button id="tactics" aria-pressed="true">
+              <i data-icon="bolt"></i>Táctica</button
+            ><button id="ordinary" aria-pressed="false">
+              <i data-icon="focus"></i>Mejor jugada
+            </button>
+          </div>
+        </div>
+        <div class="workspace">
+          <section class="board-card">
+            <div class="board-toolbar">
+              <div class="turn">
+                <span id="turn-disc"></span
+                ><strong id="turn">Juegan blancas</strong>
+              </div>
+              <span id="clock" class="clock"
+                ><i data-icon="clock"></i
+                ><span id="clock-value">00:00</span></span
+              >
+            </div>
+            <div id="board" role="group" aria-label="Tablero de ajedrez"></div>
+            <div class="board-foot">
+              <span id="board-id"></span
+              ><button id="appearance-open" class="text-button" aria-haspopup="dialog"><i data-icon="palette"></i>Apariencia</button><button id="flip" class="text-button">
+                <i data-icon="rotate"></i>Girar tablero
+              </button>
+            </div>
+          </section>
+          <aside class="side">
+            <section class="card action-card">
+              <div class="card-heading">
+                <span class="card-icon"><i data-icon="target"></i></span>
+                <div>
+                  <div id="mode-caption" class="eyeline"></div>
+                  <h2 id="prompt">Encuentra la secuencia</h2>
+                </div>
+              </div>
+              <div id="status" class="status" aria-live="polite"></div>
+              <div id="review" hidden>
+                <div id="variation"></div>
+                <div class="review-buttons">
+                  <button id="back" class="small">Anterior</button
+                  ><span id="move-number"></span
+                  ><button id="forward" class="small">Siguiente</button>
+                </div>
+              </div>
+              <div id="source"></div>
+              <div class="actions">
+                <button id="next" class="primary" hidden>
+                  Siguiente ejercicio</button
+                ><button id="deep" class="secondary" hidden>
+                  <i data-icon="cpu"></i>Analizar 10 segundos</button
+                ><button id="reveal" class="secondary">
+                  <i data-icon="eye"></i>Ver solución</button
+                ><button id="skip" class="text-button">Saltar ejercicio</button>
+              </div>
+            </section>
+            <section class="card settings">
+              <div class="subheading">
+                <i data-icon="sliders"></i>
+                <h2>Dificultad</h2>
+              </div>
+              <label class="field"
+                ><span id="level-caption">Rango del puzzle</span
+                ><select id="level"></select
+              ></label>
+              <div class="field">
+                <label for="advance">Cambio de nivel</label
+                ><select id="advance">
+                  <option value="manual">Manual · nivel fijo</option>
+                  <option value="completed">Tras ejercicios completados</option>
+                  <option value="first">Tras aciertos al primer intento</option>
+                </select>
+              </div>
+              <div id="advance-options" hidden>
+                <label for="threshold">Cantidad para subir</label
+                ><input
+                  id="threshold"
+                  type="number"
+                  min="1"
+                  max="999"
+                  step="1"
+                  value="20"
+                /><span id="advance-count"></span>
+              </div>
+            </section>
+            <section class="card stats-card">
+              <div class="stats-heading">
+                <div class="subheading">
+                  <i data-icon="chart"></i>
+                  <h2>Mi progreso</h2>
+                </div>
+                <button id="history-link" class="text-button">
+                  Ver historial
+                </button>
+              </div>
+              <div class="stats">
+                <div><b id="st-done">0</b><span>Completados</span></div>
+                <div><b id="st-first">0</b><span>Al primer intento</span></div>
+                <div><b id="st-time">0 min</b><span>Tiempo activo</span></div>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </section>
+      <section id="history" hidden>
+        <div class="section-head">
+          <div>
+            <div class="kicker"><span></span> ESTUDIO DE AJEDREZ</div>
+            <h1>Mi historial</h1>
+          </div>
+          <button id="return" class="secondary">Volver al tablero</button>
+        </div>
+        <div class="card">
+          <div class="history-tools">
+            <label
+              >Mostrar
+              <select id="history-filter">
+                <option value="all">Todos los ejercicios</option>
+                <option value="tactics">Táctica</option>
+                <option value="ordinary">Mejor jugada</option>
+                <option value="errors">Para repasar</option>
+              </select></label
+            ><button id="export" class="small">Exportar progreso</button
+            ><button id="import" class="small">Importar progreso</button
+            ><input
+              type="file"
+              id="backup-file"
+              accept=".json,application/json"
+              hidden
+            />
+          </div>
+          <p id="history-summary"></p>
+          <div id="history-list"></div>
+        </div>
+      </section>
+      <footer>
+        <span class="footer-brand">Casilla <span> / </span> Asallam Sensei</span
+        ><span id="offline">Preparando uso sin conexión…</span>
+      </footer>
+    </main>
+    <svg class="piece-filters" width="0" height="0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <filter id="piece-tint-w" color-interpolation-filters="sRGB"><feColorMatrix id="matrix-w" type="matrix"/></filter>
+        <filter id="piece-tint-b" color-interpolation-filters="sRGB"><feColorMatrix id="matrix-b" type="matrix"/></filter>
+      </defs>
+    </svg>
+    <dialog id="appearance" aria-labelledby="appearance-title">
+      <div class="dialog-head"><h2 id="appearance-title">Apariencia del tablero</h2><button id="appearance-close" class="primary">Listo</button></div>
+      <div id="appearance-sample" aria-hidden="true">
+        <span class="light"><img class="piece" data-team="b" data-type="n" alt=""></span>
+        <span class="dark"><img class="piece" data-team="w" data-type="k" alt=""></span>
+        <span class="light"><img class="piece" data-team="b" data-type="r" alt=""></span>
+        <span class="dark"><img class="piece" data-team="w" data-type="n" alt=""></span>
+      </div>
+      <div class="appearance-selectors">
+        <label>Estilo de piezas<select id="piece-set"></select></label>
+        <label>Paleta del tablero<select id="palette"></select></label>
+      </div>
+      <div class="appearance-colors">
+        <label><input type="color" id="color-light">Casillas claras</label>
+        <label><input type="color" id="color-dark">Casillas oscuras</label>
+        <label><input type="color" id="color-white">Piezas blancas</label>
+        <label><input type="color" id="color-black">Piezas negras</label>
+      </div>
+      <label class="appearance-size" for="piece-size">Tamaño de las piezas <output id="size-value" for="piece-size"></output></label>
+      <input type="range" id="piece-size" min="68" max="100" value="88">
+      <label class="appearance-toggle"><input type="checkbox" id="show-coordinates">Mostrar coordenadas</label>
+      <label class="appearance-toggle"><input type="checkbox" id="show-last">Resaltar la última jugada</label>
+      <button id="appearance-reset" class="text-button">Restablecer apariencia</button>
+    </dialog>
+    <dialog id="promotion">
+      <h2>Elige la promoción</h2>
+      <div id="promotion-choices"></div>
+      <button id="promotion-cancel" class="small">Cancelar</button>
+    </dialog>
+    <dialog id="info">
+      <div class="dialog-head">
+        <h2>Acerca de Casilla</h2>
+        <button class="small" id="close-info">Cerrar</button>
+      </div>
+      <p>
+        Tu historial y tu tiempo activo se guardan en este navegador. Puedes
+        llevarlos a otro dispositivo desde Historial.
+      </p>
+      <h3>Para tu propia web</h3>
+      <p>
+        Descarga la edición estática para GitHub Pages o para usarla con un
+        servidor local. Incluye el tablero, los ejercicios, el motor y una guía
+        de actualización.
+      </p>
+      <button id="download" class="secondary">
+        Descargar edición para GitHub Pages
+      </button>
+      <p id="download-status" role="status"></p>
+      <h3>Datos y licencias</h3>
+      <p>
+        Los puzzles tienen solución precalculada. Las posiciones de partida se
+        valoran con Stockfish. El nivel de estas posiciones es una estimación
+        didáctica.
+      </p>
+      <div id="credits"></div>
+      <a href="./vendor/CREDITOS.txt" target="_blank" rel="noopener"
+        >Licencias de las piezas, el motor y las reglas</a
+      >
+    </dialog>
+    <script type="module" src="./modules/app.js"></script>
+  </body>
+</html>

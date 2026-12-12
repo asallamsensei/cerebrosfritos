@@ -1,0 +1,19 @@
+CASILLA · Fuentes del banco de entrenamiento
+
+Táctica
+Los ejercicios de tactics.json proceden de la base abierta de puzzles de Lichess.
+https://database.lichess.org/#puzzles
+https://database.lichess.org/lichess_db_puzzle.csv.zst
+Licencia de los datos: CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Cada registro conserva el identificador original tras el prefijo t-, el enlace al ejercicio, la valoración y los temas de la exportación. La posición inicial ya incluye la última jugada del rival. El primer elemento de solution es la primera jugada del usuario. Las soluciones se expresan en UCI. La valoración pertenece al ejercicio y corresponde a la copia seleccionada en diciembre de 2026.
+
+Posiciones de partida
+Las posiciones de positions.json proceden de partidas estándar reales del archivo de febrero de 2015 de Lichess, distribuido bajo CC0 1.0 Universal.
+https://database.lichess.org/#standard_games
+https://database.lichess.org/standard/lichess_db_standard_rated_2015-02.pgn.zst
+El campo sourceUrl enlaza la partida en la jugada concreta. El campo played es la jugada jugada en la partida. El nivel 0–3 es una estimación pedagógica de esta colección. Las notas en español se escribieron para este entrenador.
+
+Análisis de las posiciones comunes
+Las tres líneas guardadas fueron calculadas para este proyecto con Stockfish 19 Lite single-threaded (stockfish.js 19), en Node, una búsqueda MultiPV de tres candidatas y 240 000 nodos por posición. La red es la misma que incluye la edición web. Las puntuaciones son centipeones desde el punto de vista del bando al turno. Se conservan hasta nueve medias jugadas por línea. Las preferencias pueden variar con el tiempo de búsqueda y la versión del motor. Los resultados publicados por Lichess no intervinieron en esta selección.
+https://github.com/nmrugg/stockfish.js

@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "g-g1A9uGQa-10",
+    "fen": "r1bqkb1r/ppp3pp/2n2n2/3p1p2/8/2P1PN2/PP1P1PPP/RNBQKB1R w KQkq - 1 6",
+    "sourceUrl": "https://lichess.org/g1A9uGQa#10",
+    "game": "FinkelFrand – ChessDaddy",
+    "played": "d2d4",
+    "candidates": [
+      {
+        "move": "d2d4",
+        "cp": 108,
+        "pv": [
+          "d2d4",
+          "c8e6",
+          "d1b3",
+          "c6a5",
+          "b3a4",
+          "a5c6",
+          "f1e2",
+          "a7a6",
+          "f3e5"
+        ]
+      },
+      {
+        "move": "f1e2",
+        "cp": 89,
+        "pv": [
+          "f1e2",
+          "c8d7",
+          "c3c4",
+          "d5c4",
+          "e2c4",
+          "d8e7",
+          "b1c3",
+          "e8c8",
+          "d2d4"
+        ]
+      },
+      {
+        "move": "a2a3",
+        "cp": 86,
+        "pv": [
+          "a2a3",
+          "c8e6"
+        ]
+      }
+    ],
+    "level": 0,
+    "note": "El peón de d2 puede avanzar dos casillas con el apoyo de c3 y e3. También conviene sacar el alfil de f1 para acercar el enroque."
+  },
+  {
+    "id": "g-J5Ksi1Qs-9",
+    "fen": "rn1qkbnr/pp1b1ppp/4p3/2ppP3/3P4/2P2N2/PP3PPP/RNBQKB1R b KQkq - 0 5",
+    "sourceUrl": "https://lichess.org/J5Ksi1Qs#9",
+    "game": "bulenthoca – sherlock-holmes22",
+    "played": "a7a6",
+    "candidates": [
+      {
+        "move": "g8e7",
+        "cp": -39,
+        "pv": [
+          "g8e7",
+          "f1d3",
+          "b8c6",
+          "d4c5",
+          "e7g6",
+          "d3g6",
+          "h7g6",
+          "b2b4",
+          "d8c7"
+        ]
+      },
+      {
+        "move": "b8c6",
+        "cp": -40,
+        "pv": [
+          "b8c6",
+          "f1e2",
+          "g8e7",
+          "e1g1",
+          "c5d4",
+          "c3d4",
+          "e7f5",
+          "b1c3",
+          "a7a6"
+        ]
+      },
+      {
+        "move": "d8b6",
+        "cp": -43,
+        "pv": [
+          "d8b6",
+          "f1e2",
+          "g8e7",
+          "e1g1",
+          "c5d4",
+          "c3d4",
+          "b8c6",
+          "b1c3"
+        ]
+      }
+    ],
+    "level": 0,
+    "note": "El caballo de g8 puede desarrollarse por e7 y el de b8 por c6. Ambos planes ayudan a presionar el centro blanco, sostenido por la cadena c3–d4–e5."
+  },
+  {
+    "id": "g-CdFOPWmX-10",
+    "fen": "rn1qkb1r/pp2pppp/5n2/3p4/3P2b1/3B1N2/PPP2PPP/RNBQK2R w KQkq - 2 6",
+    "sourceUrl": "https://lichess.org/CdFOPWmX#10",
+    "game": "Atzucat – PawnIsQueen",
+    "played": "e1g1",
+    "candidates": [
+      {
+        "move": "h2h3",
+        "cp": 18,
+        "pv": [
+          "h2h3",
+          "g4h5",
+          "c2c3",
+          "e7e6",
+          "c1f4",
+          "f8d6",
+          "f4d6",
+          "d8d6",
+          "b1d2"
+        ]
+      },
+      {
+        "move": "e1g1",
+        "cp": 12,
+        "pv": [
+          "e1g1",
+          "e7e6",
+          "h2h3",
+          "g4h5",
+          "c1f4",
+          "b8c6",
+          "b1d2",
+          "c6d4",
+          "g2g4"
+        ]
+      },
+      {
+        "move": "c2c3",
+        "cp": 10,
+        "pv": [
+          "c2c3",
+          "e7e6",
+          "h2h3",
+          "g4h5",
+          "c1f4",
+          "f8d6",
+          "f4d6",
+          "d8d6",
+          "b1d2"
+        ]
+      }
+    ],
+    "level": 0,
+    "note": "El alfil negro de g4 mira al caballo de f3 y, detrás, a la dama. Puedes preguntarle por su intención con h3 o poner al rey a salvo mediante el enroque."
+  },
+  {
+    "id": "g-s8Bvec8g-14",
+    "fen": "r3k1nr/pp1q1ppp/2nbp3/2p5/8/5N2/PPPP1PPP/RNBQ1RK1 w kq - 0 8",
+    "sourceUrl": "https://lichess.org/s8Bvec8g#14",
+    "game": "demetrio – xmodey",
+    "played": "d2d4",
+    "candidates": [
+      {
+        "move": "d2d3",
+        "cp": -59,
+        "pv": [
+          "d2d3",
+          "g8e7"
+        ]
+      },
+      {
+        "move": "f1e1",
+        "cp": -63,
+        "pv": [
+          "f1e1",
+          "g8e7",
+          "d2d3",
+          "e8g8",
+          "b1d2",
+          "e7g6"
+        ]
+      },
+      {
+        "move": "b1a3",
+        "cp": -69,
+        "pv": [
+          "b1a3",
+          "g8e7",
+          "f1e1",
+          "a8d8",
+          "a3c4",
+          "d6c7",
+          "f3e5",
+          "c6e5",
+          "c4e5"
+        ]
+      }
+    ],
+    "level": 0,
+    "note": "El peón de d2 estorba la salida del alfil de c1. Con d3 se abre esa diagonal y queda protegido el peón por el de c2."
+  },
+  {
+    "id": "g-HpLZrPHY-15",
+    "fen": "r1bqkb1r/pp3ppp/5n2/2pp4/8/P1N1PQ1P/1PP2PP1/R1B1KB1R b KQkq - 2 8",
+    "sourceUrl": "https://lichess.org/HpLZrPHY#15",
+    "game": "TUMUEVES – samesource2",
+    "played": "c8f5",
+    "candidates": [
+      {
+        "move": "f8e7",
+        "cp": 1,
+        "pv": [
+          "f8e7",
+          "f1b5",
+          "c8d7",
+          "b5d7",
+          "d8d7",
+          "b2b3",
+          "e8g8",
+          "c1b2",
+          "a8d8"
+        ]
+      },
+      {
+        "move": "a7a6",
+        "cp": -12,
+        "pv": [
+          "a7a6",
+          "g2g4"
+        ]
+      },
+      {
+        "move": "c8e6",
+        "cp": -23,
+        "pv": [
+          "c8e6",
+          "f1b5",
+          "e6d7",
+          "e1g1",
+          "d7b5",
+          "c3b5",
+          "d8b6",
+          "c2c4",
+          "d5c4"
+        ]
+      }
+    ],
+    "level": 0,
+    "note": "Desarrollar el alfil de f8 despeja el camino para el enroque corto. Conviene prever dónde quedará el rey mientras el centro se abre."
+  },
+  {
+    "id": "g-XecmioPM-10",
+    "fen": "rnb1kbnr/ppp1pppp/3q4/8/8/2N5/P1PP1PPP/1RBQKBNR w Kkq - 2 6",
+    "sourceUrl": "https://lichess.org/XecmioPM#10",
+    "game": "kaspalesweb – mahana",
+    "played": "g1f3",
+    "candidates": [
+      {
+        "move": "g1f3",
+        "cp": 3,
+        "pv": [
+          "g1f3",
+          "g8f6",
+          "d2d4",
+          "a7a6",
+          "f1d3",
+          "g7g6",
+          "c3e2",
+          "f8g7",
+          "c2c4"
+        ]
+      },
+      {
+        "move": "d2d4",
+        "cp": -11,
+        "pv": [
+          "d2d4",
+          "g8f6",
+          "g1f3",
+          "g7g6",
+          "f1c4",
+          "f8g7",
+          "c3b5",
+          "d6d8",
+          "c1f4"
+        ]
+      },
+      {
+        "move": "g2g3",
+        "cp": -18,
+        "pv": [
+          "g2g3",
+          "b8c6",
+          "g1f3",
+          "g7g6",
+          "f1g2",
+          "d6e6",
+          "e1f1"
+        ]
+      }
+    ],
+    "level": 0,
+    "note": "El caballo de g1 aún está en casa. En f3 gana actividad, controla e5 y d4 y deja libre otra casilla para el enroque."
+  },
+  {
+    "id": "g-uK8pNxFO-29",
+    "fen": "r2r2k1/1ppn1ppp/p4n2/6B1/8/2N3P1/PP2PPKP/R2R4 b - - 3 15",
+    "sourceUrl": "https://lichess.org/uK8pNxFO#29",
+    "game": "phaedrus_ – likor64",
+    "played": "h7h6",
+    "candidates": [
+      {
+        "move": "h7h6",
+        "cp": -69,
+        "pv": [
+          "h7h6",
+          "g5f4",
+          "a8c8",
+          "a1c1",
+          "c7c6",
+          "f2f3",
+          "d7f8",
+          "h2h4",
+          "f8e6"
+        ]
+      },
+      {
+        "move": "a8c8",
+        "cp": -70,
+        "pv": [
+          "a8c8",
+          "a1c1",
+          "h7h6",
+          "g5f4",
+          "c7c6",
+          "f2f3",
+          "d7f8",
+          "h2h4",
+          "f8e6"
+        ]
+      },
+      {
+        "move": "d8e8",
+        "cp": -74,
+        "pv": [
+          "d8e8",
+          "f2f3"
+        ]
+      }
+    ],
+    "level": 1,
+    "note": "El alfil blanco de g5 presiona el caballo de f6. h6 obliga al alfil a decidir si cambia o retrocede. Activar una torre en una columna abierta es otra idea que merece comparación."
+  },
+  {
+    "id": "g-w4eYSI1G-11",
+    "fen": "rnbqk2r/ppp1npbp/3pp1p1/8/2PPP3/2NBB3/PP3PPP/R2QK1NR b KQkq - 5 6",
+    "sourceUrl": "https://lichess.org/w4eYSI1G#11",
+    "game": "libi – aggarcim",
+    "played": "e8g8",
+    "candidates": [
+      {
+        "move": "b8c6",
+        "cp": -46,
+        "pv": [
+          "b8c6",
+          "g1f3",
+          "e6e5",
+          "d3e2",
+          "c8g4",
+          "d4d5",
+          "g4f3",
+          "e2f3",
+          "c6d4"
+        ]
+      },
+      {
+        "move": "e8g8",
+        "cp": -59,
+        "pv": [
+          "e8g8",
+          "h2h4",
+          "e6e5",
+          "d4d5",
+          "f7f5",
+          "f2f3",
+          "b8d7",
+          "d1d2",
+          "d7f6"
+        ]
+      },
+      {
+        "move": "e6e5",
+        "cp": -60,
+        "pv": [
+          "e6e5",
+          "d4d5"
+        ]
+      }
+    ],
+    "level": 1,
+    "note": "Las blancas han ganado espacio con c4, d4 y e4. El caballo de b8 puede ir a c6 para atacar d4, mientras el enroque asegura el rey antes de actuar en el centro."
+  },
+  {
+    "id": "g-V9Z3RvMb-18",
+    "fen": "r1bq1rk1/pp1nbnpp/2pp1p2/4p3/2P1P3/BPN2N1P/P2PBPP1/R2Q1RK1 w - - 3 10",
+    "sourceUrl": "https://lichess.org/V9Z3RvMb#18",
+    "game": "erictheread – joko010",
+    "played": "d2d4",
+    "candidates": [
+      {
+        "move": "d2d4",
+        "cp": 86,
+        "pv": [
+          "d2d4",
+          "g8h8",
+          "d1d2",
+          "f8g8",
+          "d4d5"
+        ]
+      },
+      {
+        "move": "f1e1",
+        "cp": 46,
+        "pv": [
+          "f1e1"
+        ]
+      },
+      {
+        "move": "a1c1",
+        "cp": 31,
+        "pv": [
+          "a1c1",
+          "d8a5",
+          "a3b2",
+          "d7c5",
+          "d2d4",
+          "c5e6",
+          "d4d5"
+        ]
+      }
+    ],
+    "level": 1,
+    "note": "El avance d4 ataca e5 y pone frente a frente las cadenas centrales. Antes de jugarlo, calcula con qué pieza o peón podrías recuperar si las negras cambian en d4."
+  },
+  {
+    "id": "g-eXuE5Hin-13",
+    "fen": "r1bqkb1r/p2n1ppp/1p2pn2/2pp2B1/3P4/2P1P3/PPBN1PPP/R2QK1NR b KQkq - 1 7",
+    "sourceUrl": "https://lichess.org/eXuE5Hin#13",
+    "game": "lacio – muje",
+    "played": "c8b7",
+    "candidates": [
+      {
+        "move": "f8d6",
+        "cp": 18,
+        "pv": [
+          "f8d6",
+          "e3e4"
+        ]
+      },
+      {
+        "move": "c8a6",
+        "cp": 9,
+        "pv": [
+          "c8a6",
+          "g5f4",
+          "a8c8",
+          "h2h4",
+          "h7h5",
+          "g1h3",
+          "f8e7",
+          "f2f3",
+          "e8g8"
+        ]
+      },
+      {
+        "move": "d8c7",
+        "cp": -11,
+        "pv": [
+          "d8c7",
+          "g5f4",
+          "f8d6",
+          "f4d6",
+          "c7d6",
+          "g2g4",
+          "c5d4",
+          "e3d4",
+          "d6f4"
+        ]
+      }
+    ],
+    "level": 1,
+    "note": "El alfil de f8 dispone de la diagonal que lleva a d6. Allí apunta a h2 y despeja el enroque. El otro alfil también puede activarse por a6."
+  },
+  {
+    "id": "g-JR6UOB5P-12",
+    "fen": "r3kb1r/pp2pppp/2n2n2/2pq4/6b1/2P2N2/PP1PBPPP/RNBQ1RK1 w kq - 6 7",
+    "sourceUrl": "https://lichess.org/JR6UOB5P#12",
+    "game": "reginovigo – RemyPL",
+    "played": "d2d3",
+    "candidates": [
+      {
+        "move": "d2d4",
+        "cp": 28,
+        "pv": [
+          "d2d4",
+          "e7e6",
+          "h2h3",
+          "g4h5",
+          "c1e3",
+          "c5d4",
+          "f3d4",
+          "c6d4",
+          "e3d4"
+        ]
+      },
+      {
+        "move": "h2h3",
+        "cp": 25,
+        "pv": [
+          "h2h3",
+          "g4h5",
+          "d2d4",
+          "e7e6",
+          "c1e3",
+          "c5d4",
+          "f3d4",
+          "h5e2",
+          "d1e2"
+        ]
+      },
+      {
+        "move": "b1a3",
+        "cp": 4,
+        "pv": [
+          "b1a3",
+          "e7e6",
+          "a3c2",
+          "d5d6",
+          "h2h3",
+          "g4h5",
+          "d2d4",
+          "d6c7",
+          "f3e5"
+        ]
+      }
+    ],
+    "level": 1,
+    "note": "El peón de c3 sostiene la ruptura d4 contra c5. Otra opción es h3, que pide una decisión al alfil negro de g4 antes de aclarar el centro."
+  },
+  {
+    "id": "g-vZZ7RNk5-8",
+    "fen": "r1b1kbnr/pp2pppp/2n5/2pq4/8/2P2N2/PP1P1PPP/RNBQKB1R w KQkq - 2 5",
+    "sourceUrl": "https://lichess.org/vZZ7RNk5#8",
+    "game": "mattlink – vas1945",
+    "played": "d2d4",
+    "candidates": [
+      {
+        "move": "d2d4",
+        "cp": 21,
+        "pv": [
+          "d2d4",
+          "g8f6",
+          "f1e2",
+          "c5d4",
+          "c3d4",
+          "e7e6",
+          "e1g1",
+          "f8e7",
+          "b1c3"
+        ]
+      },
+      {
+        "move": "b1a3",
+        "cp": 18,
+        "pv": [
+          "b1a3",
+          "g8f6"
+        ]
+      },
+      {
+        "move": "f1b5",
+        "cp": -12,
+        "pv": [
+          "f1b5",
+          "g8f6",
+          "d2d3",
+          "a7a6",
+          "b5c4",
+          "d5d6",
+          "e1g1",
+          "c8g4",
+          "b1d2"
+        ]
+      }
+    ],
+    "level": 1,
+    "note": "Con la dama negra ya en d5, las blancas pueden plantar un peón en d4, respaldado por c3. Compara ese plan con desarrollar el alfil de f1 clavando el caballo de c6."
+  },
+  {
+    "id": "g-umBDbLUy-22",
+    "fen": "rn1q1rk1/pb2b1pp/3pppn1/2p5/2P5/1PN1PN2/PBQ1BPPP/R4RK1 w - - 5 12",
+    "sourceUrl": "https://lichess.org/umBDbLUy#22",
+    "game": "GOVLAMIX3 – jugoslav",
+    "played": "a1d1",
+    "candidates": [
+      {
+        "move": "h2h4",
+        "cp": 55,
+        "pv": [
+          "h2h4",
+          "b8c6",
+          "h4h5",
+          "g6h8",
+          "f3h2",
+          "h8f7",
+          "a1d1",
+          "f6f5"
+        ]
+      },
+      {
+        "move": "f3e1",
+        "cp": 36,
+        "pv": [
+          "f3e1",
+          "f6f5"
+        ]
+      },
+      {
+        "move": "a1d1",
+        "cp": 31,
+        "pv": [
+          "a1d1",
+          "f6f5",
+          "f3e1",
+          "d8b6",
+          "f2f4",
+          "b8d7",
+          "e2f3",
+          "d7f6",
+          "g2g3"
+        ]
+      }
+    ],
+    "level": 2,
+    "note": "El caballo negro de g6 puede convertirse en objetivo de los peones del flanco de rey. Antes de empujar h4, mira también cuánto mejoraría la torre de a1 si ocupara d1."
+  },
+  {
+    "id": "g-gfAYGpik-21",
+    "fen": "r2q1rk1/ppp2pbp/3pbnp1/8/3BP3/2N2P2/PPPQ2PP/1K1R1B1R b - - 4 11",
+    "sourceUrl": "https://lichess.org/gfAYGpik#21",
+    "game": "lindogatito – DanielSanMartin",
+    "played": "h7h5",
+    "candidates": [
+      {
+        "move": "c7c5",
+        "cp": -54,
+        "pv": [
+          "c7c5",
+          "d4f2",
+          "d8a5",
+          "f2h4",
+          "f8d8",
+          "c3d5",
+          "a5d2",
+          "d1d2"
+        ]
+      },
+      {
+        "move": "c7c6",
+        "cp": -67,
+        "pv": [
+          "c7c6",
+          "g2g4",
+          "c6c5",
+          "d4e3",
+          "b7b5",
+          "f1b5",
+          "d8a5",
+          "e3h6",
+          "g7h6"
+        ]
+      },
+      {
+        "move": "a7a6",
+        "cp": -72,
+        "pv": [
+          "a7a6",
+          "h2h4"
+        ]
+      }
+    ],
+    "level": 2,
+    "note": "Los reyes están en flancos opuestos. El avance c5 desafía al alfil blanco de d4 y acerca el juego al rey de b1. La presión central también cuenta en una carrera de ataques."
+  },
+  {
+    "id": "g-HCHFMiDf-19",
+    "fen": "r1bqk1r1/1p2ppbp/p1n2p2/3p4/3P4/2P2N2/PP1NBPPP/R2Q1RK1 b q - 5 10",
+    "sourceUrl": "https://lichess.org/HCHFMiDf#19",
+    "game": "Thomashikamaru – asilver",
+    "played": "c8g4",
+    "candidates": [
+      {
+        "move": "e7e5",
+        "cp": -3,
+        "pv": [
+          "e7e5",
+          "g2g3",
+          "g7h6",
+          "f3h4",
+          "c8h3",
+          "d2b3",
+          "e8f8",
+          "h4g2",
+          "a6a5"
+        ]
+      },
+      {
+        "move": "g7h6",
+        "cp": -6,
+        "pv": [
+          "g7h6",
+          "d1c2",
+          "g8g7",
+          "f3h4",
+          "e7e5",
+          "g2g3",
+          "c8h3",
+          "f1d1"
+        ]
+      },
+      {
+        "move": "e8f8",
+        "cp": -14,
+        "pv": [
+          "e8f8",
+          "d1b3",
+          "a6a5",
+          "a2a4",
+          "g7h6",
+          "f1d1",
+          "f8g7",
+          "d2f1",
+          "g7h8"
+        ]
+      }
+    ],
+    "level": 2,
+    "note": "Con peones negros en d5 y f6, e5 disputa d4 y gana espacio. Conviene calcular los cambios centrales porque el rey negro sigue en e8."
+  },
+  {
+    "id": "g-ippfVVPC-46",
+    "fen": "1r2r1k1/1p3p1p/p2p2p1/3B1b2/2P2P2/1P4P1/P6P/R4RK1 w - - 1 24",
+    "sourceUrl": "https://lichess.org/ippfVVPC#46",
+    "game": "chudy – mvdmolen",
+    "played": "a1e1",
+    "candidates": [
+      {
+        "move": "f1e1",
+        "cp": 29,
+        "pv": [
+          "f1e1",
+          "f5e6",
+          "d5e6",
+          "f7e6",
+          "a1d1",
+          "b8d8",
+          "a2a4",
+          "g8f7",
+          "d1d4"
+        ]
+      },
+      {
+        "move": "a1d1",
+        "cp": 28,
+        "pv": [
+          "a1d1"
+        ]
+      },
+      {
+        "move": "g1f2",
+        "cp": 25,
+        "pv": [
+          "g1f2",
+          "b7b5",
+          "f1d1",
+          "e8c8",
+          "d1d4",
+          "f5g4",
+          "a1e1",
+          "g8f8",
+          "f2e3"
+        ]
+      }
+    ],
+    "level": 2,
+    "note": "Las dos torres blancas necesitan columnas activas. En e1 una torre se enfrenta a la torre negra de e8. En d1 otra respalda al alfil de d5 y apunta hacia el peón de d6."
+  },
+  {
+    "id": "g-DCjP6PiZ-27",
+    "fen": "2r2rk1/ppq2ppp/2nbpn2/3p4/3P2b1/P1PBBNP1/1PQN1P1P/R3R1K1 b - - 0 14",
+    "sourceUrl": "https://lichess.org/DCjP6PiZ#27",
+    "game": "laremonde – m-tuzel",
+    "played": "c6a5",
+    "candidates": [
+      {
+        "move": "h7h6",
+        "cp": 30,
+        "pv": [
+          "h7h6",
+          "g1g2",
+          "c6e7",
+          "f3h4",
+          "g7g5",
+          "h4f3",
+          "g4f5",
+          "h2h4",
+          "g5g4"
+        ]
+      },
+      {
+        "move": "g8h8",
+        "cp": 4,
+        "pv": [
+          "g8h8",
+          "g1g2",
+          "c6e7",
+          "h2h3",
+          "g4f5",
+          "e3g5",
+          "f5d3",
+          "c2d3",
+          "h7h6"
+        ]
+      },
+      {
+        "move": "c7d7",
+        "cp": 3,
+        "pv": [
+          "c7d7",
+          "e3g5"
+        ]
+      }
+    ],
+    "level": 2,
+    "note": "El avance h6 quita g5 a las piezas blancas. Las negras también deben vigilar la diagonal del alfil blanco de d3 hacia h7 antes de debilitar las casillas del enroque."
+  },
+  {
+    "id": "g-piFUZz6H-20",
+    "fen": "r2q1rk1/1bpnbppp/p3pn2/1p6/3P4/PBN1PN2/1P3PPP/R1BQ1RK1 w - - 4 11",
+    "sourceUrl": "https://lichess.org/piFUZz6H#20",
+    "game": "duduasc – aleksandr22",
+    "played": "f1e1",
+    "candidates": [
+      {
+        "move": "d1e2",
+        "cp": -40,
+        "pv": [
+          "d1e2",
+          "c7c5",
+          "f1d1",
+          "d8c7",
+          "c1d2",
+          "e6e5",
+          "d4c5",
+          "d7c5",
+          "b3c2"
+        ]
+      },
+      {
+        "move": "h2h3",
+        "cp": -46,
+        "pv": [
+          "h2h3",
+          "c7c5",
+          "d1e2",
+          "d8c7",
+          "c1d2",
+          "e6e5",
+          "d4c5",
+          "e5e4",
+          "f3d4"
+        ]
+      },
+      {
+        "move": "b3c2",
+        "cp": -47,
+        "pv": [
+          "b3c2",
+          "c7c5",
+          "d4c5",
+          "d7c5",
+          "c1d2",
+          "b7f3",
+          "g2f3",
+          "c5d3",
+          "a1b1"
+        ]
+      }
+    ],
+    "level": 2,
+    "note": "La dama blanca sigue en d1. Desde e2 deja d1 libre para una torre y refuerza e3. Otra decisión posible es apartar el alfil de b3 a c2 para orientarlo hacia h7."
+  },
+  {
+    "id": "g-8yjveg4Y-36",
+    "fen": "r4r2/pp4kp/2n1b1p1/5p2/4p3/1NN5/PPP2PPP/R3R1K1 w - - 2 19",
+    "sourceUrl": "https://lichess.org/8yjveg4Y#36",
+    "game": "wilsonbejarano – SERGEICH",
+    "played": "b3c5",
+    "candidates": [
+      {
+        "move": "b3c5",
+        "cp": -48,
+        "pv": [
+          "b3c5",
+          "e6g8",
+          "a1d1",
+          "a8d8",
+          "h2h4",
+          "b7b6",
+          "c5b7",
+          "d8d4",
+          "c3e2"
+        ]
+      },
+      {
+        "move": "a1d1",
+        "cp": -53,
+        "pv": [
+          "a1d1",
+          "a8d8"
+        ]
+      },
+      {
+        "move": "f2f3",
+        "cp": -56,
+        "pv": [
+          "f2f3",
+          "e6b3",
+          "c2b3",
+          "e4f3",
+          "g2f3",
+          "a8d8",
+          "a1d1",
+          "d8d1",
+          "e1d1"
+        ]
+      }
+    ],
+    "level": 3,
+    "note": "El peón negro de e4 limita las casillas de los caballos. El caballo de b3 puede saltar a c5 contra el alfil de e6, mientras que una torre en d1 aprovecharía una columna abierta."
+  },
+  {
+    "id": "g-F2w6aiM1-95",
+    "fen": "6R1/4r3/8/8/6P1/3pk3/8/3K4 b - - 0 48",
+    "sourceUrl": "https://lichess.org/F2w6aiM1#95",
+    "game": "sl11235 – Rafik55",
+    "played": "e7d7",
+    "candidates": [
+      {
+        "move": "e7h7",
+        "cp": 0,
+        "pv": [
+          "e7h7",
+          "g8e8",
+          "e3d4",
+          "g4g5",
+          "h7h1",
+          "d1d2",
+          "h1h2",
+          "d2d1",
+          "h2h1"
+        ]
+      },
+      {
+        "move": "e7e4",
+        "cp": 0,
+        "pv": [
+          "e7e4",
+          "g4g5",
+          "e4g4",
+          "g8e8",
+          "e3d4",
+          "e8d8",
+          "d4e4",
+          "d8e8"
+        ]
+      },
+      {
+        "move": "e7b7",
+        "cp": 0,
+        "pv": [
+          "e7b7",
+          "g8e8",
+          "e3d4",
+          "e8d8",
+          "d4e4",
+          "d8e8"
+        ]
+      }
+    ],
+    "level": 3,
+    "note": "El peón negro de d3 está a dos pasos de coronar, pero el rey blanco bloquea su camino en d1. Compara distintas casillas de torre y vigila los jaques laterales de la torre blanca."
+  },
+  {
+    "id": "g-Lqv3Sfvd-43",
+    "fen": "r4rk1/p2n2p1/1p1b3p/3Ppp2/8/2B2N1P/PP3PP1/2R1R1K1 b - - 1 22",
+    "sourceUrl": "https://lichess.org/Lqv3Sfvd#43",
+    "game": "aggarcim – libi",
+    "played": "f8e8",
+    "candidates": [
+      {
+        "move": "a8e8",
+        "cp": 8,
+        "pv": [
+          "a8e8",
+          "g1f1",
+          "e8e7",
+          "a2a4",
+          "g8f7",
+          "g2g4",
+          "f7g8"
+        ]
+      },
+      {
+        "move": "a8c8",
+        "cp": 4,
+        "pv": [
+          "a8c8",
+          "c1d1",
+          "e5e4",
+          "f3d4",
+          "d7c5",
+          "c3b4",
+          "f8f6",
+          "b2b3",
+          "c8d8"
+        ]
+      },
+      {
+        "move": "f8e8",
+        "cp": 1,
+        "pv": [
+          "f8e8"
+        ]
+      }
+    ],
+    "level": 3,
+    "note": "La columna e enfrenta el peón de e5 con la torre blanca de e1. Al elegir qué torre negra llevar a e8, mira qué columna seguirá vigilando la otra."
+  },
+  {
+    "id": "g-B0ezZr46-70",
+    "fen": "8/1pb5/4k1p1/1KP1P2p/8/4B1P1/7P/8 w - - 1 36",
+    "sourceUrl": "https://lichess.org/B0ezZr46#70",
+    "game": "spab – AwareTenacious",
+    "played": "e3f4",
+    "candidates": [
+      {
+        "move": "e3g5",
+        "cp": 0,
+        "pv": [
+          "e3g5",
+          "c7e5",
+          "b5b6",
+          "e5d4",
+          "h2h3",
+          "e6d5",
+          "g5e7",
+          "d4e3",
+          "g3g4"
+        ]
+      },
+      {
+        "move": "e3h6",
+        "cp": 0,
+        "pv": [
+          "e3h6",
+          "e6d5",
+          "h6g7",
+          "c7e5",
+          "g7e5",
+          "d5e5",
+          "h2h4",
+          "e5e4",
+          "b5b4"
+        ]
+      },
+      {
+        "move": "h2h3",
+        "cp": -1,
+        "pv": [
+          "h2h3",
+          "c7d8",
+          "e3d4",
+          "e6d5",
+          "d4c3",
+          "d8e7",
+          "b5b6",
+          "e7c5",
+          "b6b7"
+        ]
+      }
+    ],
+    "level": 3,
+    "note": "Ambos bandos tienen un alfil de casillas oscuras. Las blancas disponen de peones avanzados en c5 y e5. Al mover el alfil, comprueba si las negras pueden atacar sus bases."
+  },
+  {
+    "id": "g-u2YjXnLG-66",
+    "fen": "2r5/2pqk1p1/4pp1p/8/1PQ5/5P2/6PP/2R3K1 w - - 7 34",
+    "sourceUrl": "https://lichess.org/u2YjXnLG#66",
+    "game": "you123 – oljica",
+    "played": "b4b5",
+    "candidates": [
+      {
+        "move": "h2h3",
+        "cp": 0,
+        "pv": [
+          "h2h3",
+          "d7d5",
+          "c4a6",
+          "d5e5",
+          "a6c4"
+        ]
+      },
+      {
+        "move": "b4b5",
+        "cp": -3,
+        "pv": [
+          "b4b5",
+          "d7d5"
+        ]
+      },
+      {
+        "move": "g1h1",
+        "cp": -24,
+        "pv": [
+          "g1h1",
+          "d7d5",
+          "c4f1",
+          "c7c6",
+          "f1a6",
+          "c8d8",
+          "h2h3",
+          "d5b5",
+          "a6c6"
+        ]
+      }
+    ],
+    "level": 3,
+    "note": "El peón blanco de b4 puede ganar espacio con b5. También conviene dar al rey de g1 una casilla de escape, porque las damas y las torres siguen en el tablero."
+  },
+  {
+    "id": "g-Ai5UuMdN-76",
+    "fen": "8/1p5p/3kpppP/p3p3/2P1P1P1/PP1K1P2/8/8 w - - 1 39",
+    "sourceUrl": "https://lichess.org/Ai5UuMdN#76",
+    "game": "tonycitrini – William7",
+    "played": "b3b4",
+    "candidates": [
+      {
+        "move": "d3c3",
+        "cp": 72,
+        "pv": [
+          "d3c3",
+          "d6c6"
+        ]
+      },
+      {
+        "move": "b3b4",
+        "cp": 65,
+        "pv": [
+          "b3b4",
+          "a5b4",
+          "a3b4",
+          "b7b6",
+          "d3c2",
+          "d6c6",
+          "c2b3",
+          "c6d6",
+          "b3a3"
+        ]
+      },
+      {
+        "move": "d3c2",
+        "cp": 65,
+        "pv": [
+          "d3c2",
+          "b7b6",
+          "b3b4",
+          "a5b4",
+          "a3b4",
+          "d6c6",
+          "c2b3",
+          "c6d6",
+          "b3a3"
+        ]
+      }
+    ],
+    "level": 3,
+    "note": "En este final de peones el rey es una pieza activa. Acercarlo a c3 prepara el juego en el flanco de dama. Compara ese tiempo con avanzar b4 de inmediato."
+  }
+]

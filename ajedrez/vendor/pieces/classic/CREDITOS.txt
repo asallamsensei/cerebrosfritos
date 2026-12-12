@@ -1,0 +1,8 @@
+Clásicas · Cburnett
+Autoría: Colin M. L. Burnett.
+Licencia: GNU GPL versión 2 o posterior. Consulte LICENSE.txt.
+Estas doce ilustraciones se distribuyen como SVG editables y sin modificaciones.
+Fuente exacta:
+https://github.com/lichess-org/lila/tree/adeb31ed265a0dc7a3aa9aa3dc87f52f52376510/public/piece/cburnett
+Crédito y licencia de los archivos en el repositorio:
+https://github.com/lichess-org/lila/blob/adeb31ed265a0dc7a3aa9aa3dc87f52f52376510/COPYING.md
