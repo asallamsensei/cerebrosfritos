@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-15",
   "proyectos": [
     {
       "id": "canciones",
@@ -22,7 +22,7 @@
       "estado": "Disponible",
       "titulo": "Japonés · Portal de práctica",
       "resumen": "Pasa de reconocer kana a leer kanji y practicar para el JLPT.",
-      "listo": "Ocho accesos, de lo básico a lo avanzado, con Canciones en el mismo tablero. Mi progreso se rehízo con gráficos y sigue solo las herramientas del portal. Los recursos retirados del menú no se borraron.",
+      "listo": "Portal con kana, kanji, vocabulario JLPT, oraciones, Turista, canciones y series, manga, simulacro y Mi progreso. Manga ofrece práctica con Majo Taisen (1). Mi progreso sigue solo las herramientas del portal.",
       "paso": "Elegir una herramienta según el objetivo y consultar Mi progreso para decidir qué repasar.",
       "enlace": [
         "Explorar japonés",
@@ -158,10 +158,10 @@
       "icono": "✓",
       "categoria": "Herramientas",
       "estado": "Entregado localmente",
-      "titulo": "Hábitos y calendarios",
-      "resumen": "Organiza cada hábito con su calendario y materiales relacionados.",
-      "listo": "Paquete local con calendarios, horarios y páginas relacionadas por hábito. Se entregó para probarlo en el equipo, no como app web.",
-      "paso": "Probar el flujo completo con un hábito de 30 días."
+      "titulo": "Hábitos y metas · Linux Mint",
+      "resumen": "Tareas, hábitos y seguimiento en una aplicación local.",
+      "listo": "La 1.3 final reúne calendarios, mapa, seguimiento de estudiantes y metas de publicidad por tema. Combina metas manuales con un plan automático que prioriza lo menos promocionado; solo cuenta lo que se marca como hecho.",
+      "paso": "Probar el flujo en Linux Mint. La siguiente mejora útil sería facilitar respaldo y restauración."
     },
     {
       "id": "tarjetitas",
@@ -194,8 +194,8 @@
       "estado": "Material",
       "titulo": "Publicidad de cursos y materiales",
       "resumen": "Piezas con estética anime, crayón e híbrida para contar qué se aprende.",
-      "listo": "Tandas de anuncios y láminas didácticas entregadas, incluida la campaña nocturna de Chino con canciones recopilada en nueve ZIP. La entrega no implica publicación en redes.",
-      "paso": "Elegir unas pocas piezas por campaña y revisar el contacto y la llamada a la acción en celular."
+      "listo": "Tandas de anuncios y fichas educativas entregadas. La selección a crayón más reciente reúne 77 fichas y 37 afiches con pies y hashtags. También se preparó un catálogo de 45 temas. No implica publicación en redes.",
+      "paso": "Usar la rotación de Hábitos para alternar ofertas poco promocionadas con contenido educativo."
     },
     {
       "id": "nhk-leccion-4",
@@ -242,7 +242,7 @@
       "paso": "Corregir primero la reproducción en Comparar, el cierre de ronda y el teclado en celular; después probar rondas cortas por dominio.",
       "enlace": [
         "Abrir Oído Absoluto",
-        "https://asallamsensei.com/oido-absoluto.html"
+        "https://cerebrosfritos.com/oido-absoluto.html"
       ]
     },
     {
@@ -304,11 +304,67 @@
       "estado": "Disponible",
       "titulo": "Preparación para exámenes",
       "resumen": "Página de Cerebros Fritos para concursos de mérito, ICFES, UNAL, UNAM, JLPT y otros.",
-      "listo": "Tarjetas por tipo de examen y acceso desde la portada de Asallam Sensei. La página presenta la oferta; no todas las tarjetas implican que exista un simulacro independiente publicado.",
+      "listo": "Tarjetas por tipo de examen y acceso desde la portada de Asallam Sensei. La página presenta la oferta; no todas las tarjetas implican que exista un simulacro independiente publicado. El simulacro de UNAM Área 4 pone el foco inicial en su campo de acceso.",
       "paso": "Enlazar cada práctica conforme esté publicada y probada.",
       "enlace": [
         "Ver preparación para exámenes",
         "https://cerebrosfritos.com/preparacion-examenes.html"
+      ]
+    },
+    {
+      "id": "kit-iniciacion-japones",
+      "icono": "初",
+      "categoria": "Idiomas",
+      "titulo": "Kit de iniciación al japonés",
+      "resumen": "Material de iniciación con ejercicios de práctica.",
+      "listo": "El panel mantiene Kana, Kanji y Vocabulario JLPT visibles, con el Juego de memoria debajo. El campo de acceso recibe el foco al abrir.",
+      "paso": "Revisar el material por bloques antes de abrir más prácticas.",
+      "estado": "Disponible",
+      "enlace": [
+        "Abrir Kit de iniciación al japonés",
+        "https://asallamsensei.com/#kit"
+      ]
+    },
+    {
+      "id": "portal-cerebros-fritos",
+      "icono": "🧠",
+      "categoria": "Herramientas",
+      "titulo": "Cerebros Fritos · Portal de práctica",
+      "resumen": "Entrada a simulacros, cálculo, oído y ajedrez.",
+      "listo": "La portada reúne Simulacros, Velocidad, Oído Absoluto y Casilla. Japonés conserva su propia página.",
+      "paso": "Revisar cada herramienta por separado.",
+      "estado": "Disponible",
+      "enlace": [
+        "Abrir Cerebros Fritos · Portal de práctica",
+        "https://cerebrosfritos.com/"
+      ]
+    },
+    {
+      "id": "velocidad-calculo",
+      "icono": "⚡",
+      "categoria": "Herramientas",
+      "titulo": "Velocidad · Math Command",
+      "resumen": "Cálculo mental contra el reloj.",
+      "listo": "Enlazada desde la portada de Cerebros Fritos como práctica independiente.",
+      "paso": "Comprobar una ronda completa antes de añadir modos.",
+      "estado": "Disponible",
+      "enlace": [
+        "Abrir Velocidad · Math Command",
+        "https://cerebrosfritos.com/velocidad.html"
+      ]
+    },
+    {
+      "id": "casilla-ajedrez",
+      "icono": "♞",
+      "categoria": "Herramientas",
+      "titulo": "Casilla · Ajedrez",
+      "resumen": "Entrenamiento de táctica y búsqueda de la mejor jugada.",
+      "listo": "Disponible desde la portada de Cerebros Fritos.",
+      "paso": "Probar los dos modos y verificar que el progreso se conserve en el navegador.",
+      "estado": "Disponible",
+      "enlace": [
+        "Abrir Casilla · Ajedrez",
+        "https://cerebrosfritos.com/ajedrez/"
       ]
     }
   ],
@@ -717,6 +773,55 @@
       "texto": "Los cinco archivos activos suman 2.772 preguntas y mantienen 6× preguntas por intento.",
       "proyecto": "simulacro-jlpt",
       "tipo": "Revisión"
+    },
+    {
+      "fecha": "2026-12-11",
+      "proyecto": "portal-cerebros-fritos",
+      "titulo": "Portada de Cerebros Fritos reorganizada",
+      "texto": "Las herramientas se agrupan en el inicio. Japonés tiene su propia página.",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-12",
+      "proyecto": "japones",
+      "titulo": "Manga en el portal de japonés",
+      "texto": "Práctica con Majo Taisen (1), con acceso desde el portal.",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-13",
+      "proyecto": "kit-iniciacion-japones",
+      "titulo": "Kit: accesos de práctica reunidos",
+      "texto": "Kana, Kanji, Vocabulario JLPT y Juego de memoria en el panel.",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-13",
+      "proyecto": "portada-asallam",
+      "titulo": "Tipografía de Salón de Honor corregida",
+      "texto": "Se ajustó el espaciado y se conservó el brillo de las tarjetas.",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-15",
+      "proyecto": "kit-iniciacion-japones",
+      "titulo": "Foco de entrada mejorado",
+      "texto": "El Kit y UNAM Área 4 ponen el foco en el cuadro de acceso al abrir.",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-15",
+      "proyecto": "publicidad",
+      "titulo": "Tanda a crayón y catálogo entregados",
+      "texto": "77 fichas y 37 afiches con pies y hashtags, más catálogo para rotar 45 temas.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-15",
+      "proyecto": "habitos",
+      "titulo": "Hábitos 1.3 final · metas automáticas y manuales",
+      "texto": "Paquete local entregado. 63 pruebas y actualización comprobada con datos de ejemplo.",
+      "tipo": "Entrega o prueba"
     }
   ],
   "ideas": [
@@ -981,6 +1086,16 @@
         "Abrir Cuentos",
         "https://asallamsensei.com/cuentos.html"
       ]
+    },
+    {
+      "id": "habitos-13-local",
+      "fecha": "2026-12-15",
+      "titulo": "Hábitos 1.3: actualización y conteos",
+      "proyecto": "habitos",
+      "tipo": "Funcionamiento",
+      "estado": "Paquete local comprobado",
+      "alcance": "63 pruebas; datos de ejemplo preservados en actualizaciones desde las versiones 1.0 y 1.2. Las metas no generan publicaciones.",
+      "pendiente": "Validar la interfaz completa en Linux Mint en uso diario."
     }
   ],
   "retomar": [
