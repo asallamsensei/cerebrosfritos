@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-19",
   "proyectos": [
     {
       "id": "canciones",
@@ -8,7 +8,7 @@
       "estado": "Disponible",
       "titulo": "Idiomas con canciones",
       "resumen": "Practica con canciones japonesas, chinas, coreanas e inglesas.",
-      "listo": "Revisión editorial entregada: 1.050 fichas en HTML y PDF con índice. Las 873 entradas japonesas incluyen hoja de kanji con el estilo aprobado de Kimi no Kasa; las otras 177 son de mandarín, coreano e inglés.",
+      "listo": "Revisión editorial entregada: 1.050 fichas en HTML y PDF con índice. Las 873 entradas japonesas incluyen hoja de kanji con el estilo aprobado de Kimi no Kasa; las otras 177 son de mandarín, coreano e inglés. Se entregaron nuevas fichas de escucha y se corrigió la lectura cantada め de 瞳 en Refrain Boy.",
       "paso": "Tanda cerrada. Para usar el catálogo, elegir un género o una época y preparar una muestra de clase.",
       "enlace": [
         "Practicar canciones y series",
@@ -76,8 +76,8 @@
       "estado": "Cerrado",
       "titulo": "Portugués para practicar",
       "resumen": "Repasa palabras por tema y practica recordarlas, reconocerlas y escribirlas.",
-      "listo": "El catálogo actual tiene 875 entradas con MP3 comprobado en 14 categorías. Se retiró el sintetizador; si falla la reproducción, el ejercicio permite reintentar sin marcar un error de aprendizaje.",
-      "paso": "No faltan grabaciones del catálogo actual. Si se añade vocabulario, publicar y comprobar los MP3 nuevos.",
+      "listo": "875 entradas con MP3 y sin sintetizador. Emparejar abre por defecto y permite 3, 4 o 6 parejas (4 por defecto). Al cerrar el tablero suenan la nota, el MP3 y la fanfarria antes de avanzar.",
+      "paso": "Si se amplía el vocabulario, comprobar los MP3 nuevos y la secuencia de fin de tablero.",
       "enlace": [
         "Practicar portugués",
         "https://asallamsensei.com/portugues.html"
@@ -160,8 +160,8 @@
       "estado": "Entregado localmente",
       "titulo": "Hábitos y metas · Linux Mint",
       "resumen": "Tareas, hábitos y seguimiento en una aplicación local.",
-      "listo": "La 1.3 final reúne calendarios, mapa, seguimiento de estudiantes y metas de publicidad por tema. Combina metas manuales con un plan automático que prioriza lo menos promocionado; solo cuenta lo que se marca como hecho.",
-      "paso": "Probar el flujo en Linux Mint. La siguiente mejora útil sería facilitar respaldo y restauración."
+      "listo": "Hábitos 1.8 reúne tareas por franjas, hábitos y visor, Meta diaria simplificada, Links con mapa y Estudiantes aparte. La vista previa usa datos ficticios y no toca la instalación real.",
+      "paso": "Probar el arrastre y el diseño en Linux Mint antes de actualizar la instalación."
     },
     {
       "id": "tarjetitas",
@@ -194,8 +194,8 @@
       "estado": "Material",
       "titulo": "Publicidad de cursos y materiales",
       "resumen": "Piezas con estética anime, crayón e híbrida para contar qué se aprende.",
-      "listo": "Tandas de anuncios y fichas educativas entregadas. La selección a crayón más reciente reúne 77 fichas y 37 afiches con pies y hashtags. También se preparó un catálogo de 45 temas. No implica publicación en redes.",
-      "paso": "Usar la rotación de Hábitos para alternar ofertas poco promocionadas con contenido educativo."
+      "listo": "16 afiches de los cuatro cursos, repartidos en tres tandas. Las versiones nuevas agrupan «Desde 0 · Con canciones» al centro y destacan Anime sin subtítulos y JLPT bajo Japonés.",
+      "paso": "Elegir una variante legible para el vivo o para imprimir. No se publicaron en redes."
     },
     {
       "id": "nhk-leccion-4",
@@ -211,11 +211,11 @@
       "id": "cerebros-fritos-studio",
       "icono": "▦",
       "categoria": "Herramientas",
-      "estado": "Prototipo",
+      "estado": "Entregado localmente",
       "titulo": "Cerebros Fritos Studio",
       "resumen": "Generador modular para convertir listas de palabras en actividades didácticas.",
-      "listo": "Prototipo local v0.1.0 entregado. Genera seis tipos de actividades y exporta a HTML. La prueba en Linux Mint sigue pendiente.",
-      "paso": "Abrir la versión existente en Linux Mint y generar un crucigrama y una sopa de letras con la misma lista de vocabulario."
+      "listo": "Studio 1.3 reúne seis generadores, mapas, exportación HTML y ajustes de impresión. Una revisión posterior verificó 86 pruebas de Python.",
+      "paso": "Probar en Linux Mint con una lista de clase y cotejar la impresión en Carta y A4."
     },
     {
       "id": "kit-brasil",
@@ -224,8 +224,8 @@
       "estado": "Disponible",
       "titulo": "Kit de supervivencia en Brasil",
       "resumen": "Guía de portugués brasileño para situaciones reales, con lectura web y material imprimible.",
-      "listo": "La introducción del Pilar 1 y sus bloques 1 y 2 tienen PDF individual alineado con el HTML y 114 botones de audio enlazados a MP3. El PDF integral es anterior a esos ajustes.",
-      "paso": "Seguir con Números: cotejar y reutilizar MP3 del banco. Actualizar el PDF integral cuando se cierre la siguiente revisión.",
+      "listo": "Introducción y dos primeros bloques con PDF individual y MP3. Se entregó el bloque de Números en HTML y PDF con audio preparado por separado.",
+      "paso": "Preparar As Cores como siguiente bloque; cotejar audio e impresión.",
       "enlace": [
         "Abrir el Kit de Brasil",
         "https://asallamsensei.com/brasil.html"
@@ -331,8 +331,8 @@
       "categoria": "Herramientas",
       "titulo": "Cerebros Fritos · Portal de práctica",
       "resumen": "Entrada a simulacros, cálculo, oído y ajedrez.",
-      "listo": "La portada reúne Simulacros, Velocidad, Oído Absoluto y Casilla. Japonés conserva su propia página.",
-      "paso": "Revisar cada herramienta por separado.",
+      "listo": "Portada con herramientas agrupadas, acceso destacado a Preparación para exámenes y botón de WhatsApp.",
+      "paso": "Actualizar los accesos cuando se publiquen herramientas nuevas.",
       "estado": "Disponible",
       "enlace": [
         "Abrir Cerebros Fritos · Portal de práctica",
@@ -366,6 +366,40 @@
         "Abrir Casilla · Ajedrez",
         "https://cerebrosfritos.com/ajedrez/"
       ]
+    },
+    {
+      "id": "kanji-auditoria",
+      "icono": "字",
+      "categoria": "Idiomas",
+      "estado": "Entregado",
+      "titulo": "Kanji · Revisión de las historias Jōyō",
+      "resumen": "Revisión de historias mnemotécnicas, glosas y componentes.",
+      "listo": "2.136 kanjis: 1.044 historias para conservar, 932 para matizar y 160 para corregir. La revisión independiente de RTK dejó 318 historias candidatas para una segunda explicación.",
+      "paso": "Priorizar correcciones de significado y componentes. La auditoría no cambió el aplicativo.",
+      "enlace": [
+        "Abrir práctica de kanji",
+        "https://asallamsensei.com/kanji.html"
+      ]
+    },
+    {
+      "id": "cortador-visual",
+      "icono": "✂",
+      "categoria": "Herramientas",
+      "estado": "Entregado localmente",
+      "titulo": "Cortador visual de audio y video",
+      "resumen": "Editor modular para marcar y nombrar clips, limpiar MP3 y ralentizar video.",
+      "listo": "La versión 2 ofrece onda y fotograma, pistas de MKV, limpieza de bordes y reducción de velocidad sin bajar el tono. Pasaron 51 pruebas, con exportaciones reales de material sintético.",
+      "paso": "Probar VLC embebido y la sincronía al saltar a una marca en Linux Mint."
+    },
+    {
+      "id": "ruta-freelance",
+      "icono": "⌘",
+      "categoria": "Herramientas",
+      "estado": "Entregado",
+      "titulo": "Ruta Freelance · Talleres y simulacros",
+      "resumen": "Cinco cursos editables para practicar servicios freelance sin conexión.",
+      "listo": "HTML/CSS/JavaScript, Python, QA educativa, reportes con SQL y Power Query, y n8n/API. 45 lecciones, 50 retos, 60 preguntas, cinco proyectos y diez guiones.",
+      "paso": "Empezar con un caso de QA educativa y preparar un informe de portafolio con datos ficticios."
     }
   ],
   "hitos": [
@@ -822,6 +856,78 @@
       "titulo": "Hábitos 1.3 final · metas automáticas y manuales",
       "texto": "Paquete local entregado. 63 pruebas y actualización comprobada con datos de ejemplo.",
       "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-16",
+      "proyecto": "portal-cerebros-fritos",
+      "titulo": "WhatsApp y exámenes en la portada",
+      "texto": "El contacto y la preparación para exámenes ganaron visibilidad.",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-16",
+      "proyecto": "publicidad",
+      "titulo": "Afiche conjunto para cuatro idiomas",
+      "texto": "Una hoja para el vivo reúne Japonés, Chino, Coreano e Inglés.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-18",
+      "proyecto": "portugues",
+      "titulo": "Emparejar: selección de parejas y avance automático",
+      "texto": "3, 4 o 6 parejas. Al cerrar suenan nota, MP3 y fanfarria antes de avanzar.",
+      "tipo": "Publicado",
+      "auditoria": "portugues-emparejar-18dic"
+    },
+    {
+      "fecha": "2026-12-18",
+      "proyecto": "kit-brasil",
+      "titulo": "Bloque de Números entregado",
+      "texto": "HTML y PDF, con audio preparado por separado.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-18",
+      "proyecto": "kanji-auditoria",
+      "titulo": "Auditoría de los 2.136 kanjis Jōyō",
+      "texto": "Se clasificaron historias y se contrastaron componentes visuales.",
+      "tipo": "Revisión",
+      "auditoria": "kanji-historias-18dic"
+    },
+    {
+      "fecha": "2026-12-18",
+      "proyecto": "kanji-auditoria",
+      "titulo": "Selección de segundas historias RTK",
+      "texto": "318 candidatas. No se modificó la práctica pública.",
+      "tipo": "Revisión"
+    },
+    {
+      "fecha": "2026-12-19",
+      "proyecto": "ruta-freelance",
+      "titulo": "Cinco cursos y diez guiones entregados",
+      "texto": "Laboratorios y simulacros de básico a avanzado.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-19",
+      "proyecto": "cortador-visual",
+      "titulo": "Cortador modular de audio y video v2",
+      "texto": "Limpieza de bordes, selección de pista MKV y velocidad. VLC visual por validar en Mint.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-19",
+      "proyecto": "habitos",
+      "titulo": "Hábitos 1.8 · Vista previa aislada",
+      "texto": "Cuatro pestañas, bloques arrastrables y mapa en Links. La prueba usa datos ficticios.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-19",
+      "proyecto": "publicidad",
+      "titulo": "Tres tandas de afiches reunidas",
+      "texto": "16 PNG originales. Las modalidades se agrupan para los cuatro idiomas; sin publicación en redes.",
+      "tipo": "Entrega o prueba"
     }
   ],
   "ideas": [
@@ -1096,6 +1202,35 @@
       "estado": "Paquete local comprobado",
       "alcance": "63 pruebas; datos de ejemplo preservados en actualizaciones desde las versiones 1.0 y 1.2. Las metas no generan publicaciones.",
       "pendiente": "Validar la interfaz completa en Linux Mint en uso diario."
+    },
+    {
+      "id": "portugues-emparejar-18dic",
+      "fecha": "2026-12-18",
+      "proyecto": "portugues",
+      "titulo": "Portugués · Emparejar",
+      "tipo": "Audio y funcionamiento",
+      "estado": "Ajustes publicados",
+      "alcance": "3, 4 o 6 parejas; secuencia final nota → MP3 → fanfarria → tablero nuevo.",
+      "mp3": "875 entradas verificadas.",
+      "voz": "No se utiliza sintetizador.",
+      "enlace": [
+        "Practicar portugués",
+        "https://asallamsensei.com/portugues.html"
+      ]
+    },
+    {
+      "id": "kanji-historias-18dic",
+      "fecha": "2026-12-18",
+      "proyecto": "kanji-auditoria",
+      "titulo": "Kanji · Historias y componentes",
+      "tipo": "Datos y contenido",
+      "estado": "Revisión entregada",
+      "alcance": "2.136 kanjis: 1.044 conservar, 932 matizar y 160 corregir.",
+      "pendiente": "No se modificó el aplicativo. Priorizar errores de significado y componentes.",
+      "enlace": [
+        "Abrir práctica de kanji",
+        "https://asallamsensei.com/kanji.html"
+      ]
     }
   ],
   "retomar": [
@@ -1105,11 +1240,11 @@
     },
     {
       "id": "kit-brasil",
-      "motivo": "Seguir con Números y reutilizar los MP3 que coincidan. Las tres primeras secciones ya están al día."
+      "motivo": "Preparar As Cores después de Números y cotejar el audio."
     },
     {
       "id": "cerebros-fritos-studio",
-      "motivo": "Probar el prototipo existente con una lista real de clase."
+      "motivo": "Probar Studio 1.3 con una lista de clase y revisar la impresión."
     }
   ]
 }
