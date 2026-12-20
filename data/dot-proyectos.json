@@ -157,11 +157,11 @@
       "id": "habitos",
       "icono": "✓",
       "categoria": "Herramientas",
-      "estado": "Entregado localmente",
+      "estado": "2.0 entregada localmente",
       "titulo": "Hábitos y metas · Linux Mint",
       "resumen": "Tareas, hábitos y seguimiento en una aplicación local.",
-      "listo": "Hábitos 1.8 reúne tareas por franjas, hábitos y visor, Meta diaria simplificada, Links con mapa y Estudiantes aparte. La vista previa usa datos ficticios y no toca la instalación real.",
-      "paso": "Probar el arrastre y el diseño en Linux Mint antes de actualizar la instalación."
+      "listo": "Hábitos 2.0 añade Espaciar con repeticiones por día, mezcla con dado y Deshacer. Incluye calendarios en fichas de estudiantes, enlaces siempre visibles, marcadores independientes, tres paletas, búsqueda y copia JSON.",
+      "paso": "Probar primero la vista previa en Linux Mint con datos ficticios. Hacer copia antes de actualizar encima de 1.9.1."
     },
     {
       "id": "tarjetitas",
@@ -928,6 +928,13 @@
       "titulo": "Tres tandas de afiches reunidas",
       "texto": "16 PNG originales. Las modalidades se agrupan para los cuatro idiomas; sin publicación en redes.",
       "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-19",
+      "proyecto": "habitos",
+      "titulo": "Hábitos 2.0 · Entrega local",
+      "texto": "Horarios espaciados y mezclables, panel de estudiantes, mapa y enlaces separados, opciones en una sola pestaña y exportación JSON.",
+      "tipo": "Entrega o prueba"
     }
   ],
   "ideas": [
@@ -1231,6 +1238,16 @@
         "Abrir práctica de kanji",
         "https://asallamsensei.com/kanji.html"
       ]
+    },
+    {
+      "id": "habitos-20-local",
+      "fecha": "2026-12-19",
+      "proyecto": "habitos",
+      "titulo": "Hábitos 2.0: migración, horarios y respaldo",
+      "tipo": "Funcionamiento",
+      "estado": "Pruebas automatizadas superadas",
+      "alcance": "145 pruebas. Las agendas ficticias de 1.8 y 1.9.1 conservaron enlaces, tareas, metas y avances después de actualizar y reabrir. Se verificaron la restauración JSON y Deshacer en Espaciar.",
+      "pendiente": "Validar la interfaz y el uso cotidiano en una sesión real de Linux Mint."
     }
   ],
   "retomar": [
