@@ -338,5 +338,175 @@
     "explicacion": "En el texto vigente del artículo 57 de la Ley 99, modificado por el artículo 178 de la Ley 1753 de 2015, si faltan términos genéricos, la autoridad ambiental fija los específicos dentro de los 15 días hábiles siguientes a la radicación de la solicitud.",
     "fuente_conceptual": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
     "referencia_normativa": "Ley 99 de 1993, art. 57, modificado por la Ley 1753 de 2015, art. 178"
+  },
+  {
+    "id": 21,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "SINA: participación y potestad",
+    "pregunta": "Una universidad privada genera datos de calidad del aire y una junta comunal identifica focos de contaminación. Ambas piden participación en una mesa del SINA; la junta solicita, además, decidir sobre un permiso de emisiones. ¿Qué responde la secretaría de la mesa?",
+    "opciones": {
+      "a": "Incluye a ambas y reserva la decisión del permiso a la autoridad competente.",
+      "b": "Incluye solo a la junta; admite a la universidad cuando sea contratista de una entidad pública.",
+      "c": "Incluye a ambas y permite que la junta decida el permiso si representa al barrio afectado.",
+      "d": "Incluye solo a la universidad; la junta puede ser consultada pero no integra el sistema."
+    },
+    "respuesta": "a",
+    "explicacion": "La universidad y la junta pueden integrar el SINA por razones distintas. Pertenecer al sistema no transfiere la potestad de resolver permisos.",
+    "fuente_conceptual": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, arts. 4 (nums. 4 y 6) y 31 (num. 9)"
+  },
+  {
+    "id": 22,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "SINA: financiación y jerarquía",
+    "pregunta": "Un municipio financia con recursos propios la restauración de un humedal. En el mapa del SINA lo ubicaron por encima de la CAR por ser quien aporta la mayor parte del presupuesto. ¿Qué corrección corresponde?",
+    "opciones": {
+      "a": "Registra el aporte fuera del SINA y conserva la posición superior del municipio.",
+      "b": "Incluye los recursos en el SINA y sitúa primero al municipio en las decisiones financiadas por él.",
+      "c": "Clasifica el aporte como componente económico sin cambiar el orden institucional.",
+      "d": "Registra al municipio en la jerarquía, pero excluye los recursos hasta que la CAR ejecute el programa."
+    },
+    "respuesta": "c",
+    "explicacion": "La ley incluye los recursos de manejo y recuperación ambiental en el sistema. Su origen no cambia el orden institucional descrito en el parágrafo.",
+    "fuente_conceptual": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 4 (num. 5 y parágrafo)"
+  },
+  {
+    "id": 23,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "CAR: dos actuaciones distintas",
+    "pregunta": "Tres alcaldías están formulando programas ambientales para una cuenca compartida. En paralelo, una de ellas revisa su plan de ordenamiento territorial. ¿Cómo se diferencia el papel de la CAR en ambos procesos?",
+    "opciones": {
+      "a": "Concertar los programas como componente de cada POT y aprobar la revisión urbanística municipal.",
+      "b": "Coordinar y asesorar en los programas; participar en el ordenamiento para incorporar el factor ambiental.",
+      "c": "Asesorar cada programa sin coordinación regional y reemplazar al municipio en el ordenamiento.",
+      "d": "Participar en los programas sin coordinarlos y entrar al ordenamiento solo durante la ejecución."
+    },
+    "respuesta": "b",
+    "explicacion": "El numeral 4 prevé coordinación y asesoría en la preparación de planes y programas ambientales. El numeral 5 prevé participación en la planificación y el ordenamiento, sin asignarle a la CAR la adopción del POT.",
+    "fuente_conceptual": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 31 (nums. 4 y 5)"
+  },
+  {
+    "id": 24,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "CAR: regla de emisión y control",
+    "pregunta": "Una CAR confirmó que tiene competencia sobre un vertimiento. El municipio propone un límite menos estricto que el nacional a cambio de más muestreos. ¿Qué respuesta combina correctamente regulación y seguimiento?",
+    "opciones": {
+      "a": "Adoptar el tope municipal si el monitoreo queda como obligación del permiso de vertimientos.",
+      "b": "Conservar el tope nacional, pero remitir el seguimiento a la alcaldía que propuso modificarlo.",
+      "c": "Aplicar un tope menos estricto mientras no se confirme un deterioro grave en el cuerpo receptor.",
+      "d": "No flexibilizar el tope nacional y mantener el seguimiento ambiental del vertimiento."
+    },
+    "respuesta": "d",
+    "explicacion": "Los límites regionales no pueden ser menos estrictos que los ministeriales. Un monitoreo más frecuente no sustituye esa regla ni elimina el seguimiento de la CAR.",
+    "fuente_conceptual": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 31 (nums. 10 y 12)"
+  },
+  {
+    "id": 25,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Procuraduría y CAR: inactividad en el seguimiento",
+    "pregunta": "Una comunidad denuncia que la CAR no ha verificado durante meses las descargas que vigila por competencia. No solicita una sanción contra un servidor; pide que la entidad cumpla su función. ¿Qué actuación preventiva encaja mejor?",
+    "opciones": {
+      "a": "Solicitar a la CAR registros y razones del atraso, sin sustituir sus decisiones técnicas.",
+      "b": "Pedir al titular de la actividad sus resultados y, con ellos, redefinir el límite ambiental del permiso.",
+      "c": "Remitir el asunto a la ANLA para que asuma el seguimiento mientras se verifica el atraso de la CAR.",
+      "d": "Encargar al municipio las visitas y reservar a la Procuraduría la modificación de las medidas de manejo."
+    },
+    "respuesta": "a",
+    "explicacion": "La vigilancia preventiva permite pedir a la CAR información y verificar su gestión; no traslada a la Procuraduría el seguimiento técnico ni el poder de modificar un permiso.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 31.12; Decreto Ley 262 de 2000, art. 24.2; Resolución PGN 377 de 2022, art. 9.3 (texto actualizado)"
+  },
+  {
+    "id": 26,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "Licencia: impactos alternativos",
+    "pregunta": "Para una obra cuya categoría está prevista en el reglamento de licenciamiento, el estudio preliminar descarta deterioro grave de recursos, pero documenta una modificación notoria del paisaje. El titular dice que deben concurrir ambos impactos. ¿Cómo se resuelve?",
+    "opciones": {
+      "a": "Se verifica deterioro grave antes de exigir licencia, pues la afectación paisajística solo define condiciones.",
+      "b": "La modificación notoria puede activar el requisito sin deterioro grave adicional.",
+      "c": "La modificación notoria activa el requisito únicamente si también existe un vertimiento regulado.",
+      "d": "La autoridad debe exigir que la modificación del paisaje sea notoria e irreversible."
+    },
+    "respuesta": "b",
+    "explicacion": "El artículo 49 contempla supuestos alternativos: deterioro grave o modificación considerable o notoria del paisaje, conforme a la ley y el reglamento.",
+    "fuente_conceptual": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 49"
+  },
+  {
+    "id": 27,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "ANLA y CAR: alcance de lo otorgado",
+    "pregunta": "Una CAR concedió el uso de agua para ensayos previos. La norma reglamentaria aplicable asigna expresamente a la ANLA el licenciamiento del proyecto principal. El titular quiere iniciar ese proyecto con la concesión. ¿Cuál es la respuesta?",
+    "opciones": {
+      "a": "La CAR puede ampliar la concesión mediante un acto que incorpore las demás medidas ambientales.",
+      "b": "La ANLA puede tener por otorgada la licencia si incorpora el estudio de impacto a su expediente.",
+      "c": "La concesión no autoriza el proyecto principal: se necesita el acto de licenciamiento de la ANLA.",
+      "d": "La CAR puede habilitar las obras mientras la ANLA revisa el estudio, sin expedir licencia."
+    },
+    "respuesta": "c",
+    "explicacion": "La concesión habilita el uso del recurso para el alcance autorizado. No sustituye el acto ambiental del proyecto ni cambia la competencia reglamentaria dada en el caso.",
+    "fuente_conceptual": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, arts. 31.9 y 50; Decreto 1076 de 2015, arts. 2.2.2.3.2.2 y 2.2.2.3.2.3"
+  },
+  {
+    "id": 28,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "ANLA y Procuraduría: condición de la licencia",
+    "pregunta": "La ANLA otorgó una licencia con una obligación de compensación. El titular pretende reemplazarla unilateralmente por monitoreo y pide a la Delegada ambiental que valide el cambio. ¿Qué trámite distingue las dos funciones?",
+    "opciones": {
+      "a": "La Delegada puede validar el cambio y la ANLA conserva el seguimiento sobre el resto de la licencia.",
+      "b": "La ANLA conserva el seguimiento, pero la CAR puede validar el cambio si la afectación es regional.",
+      "c": "El titular puede sustituir la obligación si informa a la ANLA y la Delegada verifica el reporte.",
+      "d": "El titular debe acudir a la autoridad licenciante; la Delegada puede vigilar la gestión sin validar el cambio."
+    },
+    "respuesta": "d",
+    "explicacion": "La autorización está sujeta a sus condiciones. La autoridad competente decide sobre su alcance; la vigilancia preventiva de la Procuraduría no la habilita para cambiarlas.",
+    "fuente_conceptual": "https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0377_2022.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 50; Decreto Ley 262 de 2000, art. 24.2; Resolución PGN 377 de 2022, art. 9.3 (texto actualizado)"
+  },
+  {
+    "id": 29,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "EIA: vacío social y manejo",
+    "pregunta": "El estudio de una obra identifica que se interrumpirá la única ruta peatonal hacia un mercado que usan hogares vecinos. Solo registra cuántas personas viven allí y propone medir el uso de la vía después del cierre. ¿Qué mejora responde a las dos omisiones?",
+    "opciones": {
+      "a": "Evaluar el efecto sobre los hogares y diseñar medidas para manejarlo en el plan ambiental.",
+      "b": "Completar el censo y mantener el monitoreo posterior como única respuesta al corte de la ruta.",
+      "c": "Agregar una ruta alternativa al plano y dejar la evaluación social para cuando la obra esté en operación.",
+      "d": "Ampliar el análisis de suelo y definir una compensación sin caracterizar a los hogares afectados."
+    },
+    "respuesta": "a",
+    "explicacion": "Se requiere evaluar el impacto en el componente socioeconómico y diseñar medidas de manejo. Un censo o un monitoreo por sí solos no resuelven ambas omisiones.",
+    "fuente_conceptual": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 57"
+  },
+  {
+    "id": 30,
+    "tipo_pregunta": "opcion_multiple",
+    "categoria": "Conocimientos específicos",
+    "tema": "EIA: petición radicada sin términos genéricos",
+    "pregunta": "Un proyecto está a cargo de la autoridad ambiental regional. No hay términos de referencia genéricos aplicables. El interesado radicó formalmente la solicitud de términos específicos el lunes y preguntó informalmente al Ministerio el viernes anterior. ¿Quién debe fijarlos y desde qué evento se cuenta el plazo?",
+    "opciones": {
+      "a": "El Ministerio, dentro de los 15 días hábiles siguientes a la consulta informal del interesado.",
+      "b": "La autoridad regional, dentro de los 15 días hábiles siguientes a la radicación de la solicitud.",
+      "c": "La autoridad regional, dentro de los 15 días calendario siguientes a la radicación de la solicitud.",
+      "d": "El Ministerio, dentro de los 15 días hábiles siguientes a la radicación ante la autoridad regional."
+    },
+    "respuesta": "b",
+    "explicacion": "El Ministerio expide los términos genéricos. Si no existen, los específicos los fija la autoridad ambiental competente dentro del plazo legal contado desde la radicación, no desde una consulta informal.",
+    "fuente_conceptual": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_0099_1993.htm",
+    "referencia_normativa": "Ley 99 de 1993, art. 57; Ley 1753 de 2015, art. 178"
   }
 ]
