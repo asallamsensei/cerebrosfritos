@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-25",
   "proyectos": [
     {
       "id": "canciones",
@@ -8,8 +8,8 @@
       "estado": "Disponible",
       "titulo": "Idiomas con canciones",
       "resumen": "Practica con canciones japonesas, chinas, coreanas e inglesas.",
-      "listo": "Revisión editorial entregada: 1.050 fichas en HTML y PDF con índice. Las 873 entradas japonesas incluyen hoja de kanji con el estilo aprobado de Kimi no Kasa; las otras 177 son de mandarín, coreano e inglés. Se entregaron nuevas fichas de escucha y se corrigió la lectura cantada め de 瞳 en Refrain Boy.",
-      "paso": "Tanda cerrada. Para usar el catálogo, elegir un género o una época y preparar una muestra de clase.",
+      "listo": "Revisión editorial entregada: 1.050 fichas en HTML y PDF con índice. Las 873 entradas japonesas incluyen hoja de kanji con el estilo aprobado de Kimi no Kasa; las otras 177 son de mandarín, coreano e inglés. Se entregaron nuevas fichas de escucha y se corrigió la lectura cantada め de 瞳 en Refrain Boy. También se preparó la ficha de matices y la ficha de anime Kage con plantilla documental reutilizable.",
+      "paso": "Usar la plantilla de fichas aprobada para nuevas tareas. Verificar lecturas contra el audio cuando se disponga de él.",
       "enlace": [
         "Practicar canciones y series",
         "https://asallamsensei.com/vocabulario_series_y_anime.html"
@@ -104,8 +104,8 @@
       "estado": "Disponible",
       "titulo": "Simulacro JLPT N5 a N1",
       "resumen": "Practica vocabulario, gramática, lectura y escucha con un banco distinto para cada nivel.",
-      "listo": "2.772 preguntas en los bancos publicados: N5 402, N4 510, N3 612, N2 642 y N1 606. Cada nivel tiene 6 veces las preguntas de un intento. Acceso sin clave, fuente japonesa, simulacro completo, repaso por tema, modo mixto y escucha.",
-      "paso": "Elegir un nivel y practicar. Es preparación no oficial; los bancos se dan por cerrados en tamaño.",
+      "listo": "4.888 preguntas auditadas de N5 a N1: 720, 895, 1.070, 1.126 y 1.077. Se añadieron formatos de lectura visual, documentos y escucha con imágenes. Portada simplificada: Simulacro y Estudio, selección por tipo, cantidades ajustables en Estudio, historial y resultados claros. Publicado y verificado.",
+      "paso": "Usar los simulacros y observar resultados reales. Reabrir una pregunta aprobada solo ante evidencia concreta de error; la puntuación de práctica no es la oficial.",
       "enlace": [
         "Abrir el simulacro JLPT",
         "https://asallamsensei.com/simulacro-jlpt.html"
@@ -122,8 +122,8 @@
       "estado": "Disponible",
       "titulo": "Procuraduría",
       "resumen": "Practica CPACA y Constitución y ambiente en un mismo simulador.",
-      "listo": "Siete simulacros temáticos integrados. Lógica transversal ya vive dentro del simulador general, con 20 preguntas y modos examen y estudio; se retiró la página separada.",
-      "paso": "Practicar cómo se aplican las reglas en casos, no memorizar números de artículos. Usar Lógica para reforzar inferencias y descarte de opciones.",
+      "listo": "Banco ambiental ampliado a 30 preguntas; revisados los ejercicios de competencias, Código General Disciplinario y delegadas, con casos razonados, distractores plausibles y claves estables.",
+      "paso": "Continuar las lecturas y ejercicios asignados, distinguir las competencias por norma y practicar razonamiento situacional. Contrastar el temario cuando salga la guía oficial.",
       "enlace": [
         "Abrir simulacros de Procuraduría",
         "https://cerebrosfritos.com/simulacro.html"
@@ -157,11 +157,11 @@
       "id": "habitos",
       "icono": "✓",
       "categoria": "Herramientas",
-      "estado": "2.0 entregada localmente",
+      "estado": "2.2.1 entregada localmente",
       "titulo": "Hábitos y metas · Linux Mint",
       "resumen": "Tareas, hábitos y seguimiento en una aplicación local.",
-      "listo": "Hábitos 2.0 añade Espaciar con repeticiones por día, mezcla con dado y Deshacer. Incluye calendarios en fichas de estudiantes, enlaces siempre visibles, marcadores independientes, tres paletas, búsqueda y copia JSON.",
-      "paso": "Probar primero la vista previa en Linux Mint con datos ficticios. Hacer copia antes de actualizar encima de 1.9.1."
+      "listo": "Hábitos 2.2.1 añade búsqueda universal, barra de herramientas contextual, configuración compacta y corrección del ancho mínimo para permitir maximizar. 174 pruebas superadas; base y respaldo JSON conservados.",
+      "paso": "Antes de actualizar, guardar copia JSON. Verificar maximización y uso cotidiano en Linux Mint."
     },
     {
       "id": "tarjetitas",
@@ -194,8 +194,8 @@
       "estado": "Material",
       "titulo": "Publicidad de cursos y materiales",
       "resumen": "Piezas con estética anime, crayón e híbrida para contar qué se aprende.",
-      "listo": "16 afiches de los cuatro cursos, repartidos en tres tandas. Las versiones nuevas agrupan «Desde 0 · Con canciones» al centro y destacan Anime sin subtítulos y JLPT bajo Japonés.",
-      "paso": "Elegir una variante legible para el vivo o para imprimir. No se publicaron en redes."
+      "listo": "Nuevas tandas: tesis y asesorías, concursos de mérito, cursos desde cero y diseño de páginas web. Afiche conjunto simplificado, con mayor protagonismo de contacto y materiales de cursos.",
+      "paso": "Elegir variantes según el público y medir consultas por campaña. Las piezas fueron entregadas, no publicadas en redes."
     },
     {
       "id": "nhk-leccion-4",
@@ -224,8 +224,8 @@
       "estado": "Disponible",
       "titulo": "Kit de supervivencia en Brasil",
       "resumen": "Guía de portugués brasileño para situaciones reales, con lectura web y material imprimible.",
-      "listo": "Introducción y dos primeros bloques con PDF individual y MP3. Se entregó el bloque de Números en HTML y PDF con audio preparado por separado.",
-      "paso": "Preparar As Cores como siguiente bloque; cotejar audio e impresión.",
+      "listo": "Introducción del pilar 2 (Comidas y bebidas) y bloque 1 entregados por separado, en PDF y con audio. Los pilares son capítulos introductorios independientes del conjunto de bloques.",
+      "paso": "Continuar según la secuencia del libro original, cotejando vocabulario, audio y maquetación antes de entregar.",
       "enlace": [
         "Abrir el Kit de Brasil",
         "https://asallamsensei.com/brasil.html"
@@ -262,8 +262,8 @@
       "estado": "Cerrado",
       "titulo": "Portada de Asallam Sensei",
       "resumen": "Entrada trilingüe a cursos, herramientas, asesorías y preparación de exámenes.",
-      "listo": "Español por defecto, inglés y japonés. Ocho tarjetas de igual alto, WhatsApp por usuario, texto blanco o negro según el tema y acentos más intensos.",
-      "paso": "Sin ajustes pendientes para esta versión.",
+      "listo": "Portada comercial de seis servicios: kits de japonés y chino, preparación JLPT, asesorías, diseño web y otros cursos y servicios. Tarjeta personal más compacta, enlaces con iconos y diseño adaptable.",
+      "paso": "Mantener el acceso comercial claro; valorar el rendimiento de las nuevas tarjetas antes de añadir más contenido.",
       "enlace": [
         "Abrir la portada",
         "https://asallamsensei.com/"
@@ -385,11 +385,11 @@
       "id": "cortador-visual",
       "icono": "✂",
       "categoria": "Herramientas",
-      "estado": "Entregado localmente",
+      "estado": "2.5 entregada localmente",
       "titulo": "Cortador visual de audio y video",
       "resumen": "Editor modular para marcar y nombrar clips, limpiar MP3 y ralentizar video.",
-      "listo": "La versión 2 ofrece onda y fotograma, pistas de MKV, limpieza de bordes y reducción de velocidad sin bajar el tono. Pasaron 51 pruebas, con exportaciones reales de material sintético.",
-      "paso": "Probar VLC embebido y la sincronía al saltar a una marca en Linux Mint."
+      "listo": "Versión 2.5: editor completo y herramientas rápidas separados, exportación individual, intervalo inicial ajustable y desplazable, cursor sincronizado, previsualización de extremos y eje de tiempo visible. 96 pruebas superadas.",
+      "paso": "Comprobar arrastre, reproducción y exportación en Linux Mint con un video de prueba."
     },
     {
       "id": "ruta-freelance",
@@ -398,8 +398,72 @@
       "estado": "Entregado",
       "titulo": "Ruta Freelance · Talleres y simulacros",
       "resumen": "Cinco cursos editables para practicar servicios freelance sin conexión.",
-      "listo": "HTML/CSS/JavaScript, Python, QA educativa, reportes con SQL y Power Query, y n8n/API. 45 lecciones, 50 retos, 60 preguntas, cinco proyectos y diez guiones.",
-      "paso": "Empezar con un caso de QA educativa y preparar un informe de portafolio con datos ficticios."
+      "listo": "HTML/CSS/JavaScript, Python, QA educativa, reportes con SQL y Power Query, y n8n/API. 45 lecciones, 50 retos, 60 preguntas, cinco proyectos y diez guiones. Se seleccionaron cinco conceptos de portafolio orientados a automatización, QA, inventario, subtítulos y pedidos visuales.",
+      "paso": "Preparar demostraciones con datos ficticios y grabar videos que expliquen el problema, la implementación y las pruebas."
+    },
+    {
+      "id": "kanji-acumulativos",
+      "icono": "漢",
+      "categoria": "Libros",
+      "estado": "Entregado",
+      "titulo": "Kanji acumulativos para vivos",
+      "resumen": "Cuaderno progresivo que combina kanji conocidos para descubrir palabras nuevas.",
+      "listo": "Edición auditada: 116 páginas, 119 kanji base y 208 palabras. Se eliminaron combinaciones redundantes, se revisaron furigana, romaji, significado y maquetación. Portada chibi en crayón aprobada.",
+      "paso": "Usar una selección en los vivos y recoger las combinaciones que mejor despiertan curiosidad."
+    },
+    {
+      "id": "majo-taisen-planas",
+      "icono": "字",
+      "categoria": "Libros",
+      "estado": "Entregado",
+      "titulo": "Majo Taisen · Planas de kanji",
+      "resumen": "Repaso de los kanji de las tres primeras tareas de manga.",
+      "listo": "95 kanji únicos en cinco hojas, agrupados por primera aparición y tarea, con significados generales antes de los contextuales. Trazos grises para practicar.",
+      "paso": "Añadir los kanji nuevos de cada tarea posterior sin repetir los ya trabajados."
+    },
+    {
+      "id": "fichas-anime",
+      "icono": "文",
+      "categoria": "Libros",
+      "estado": "Entregado",
+      "titulo": "Fichas de anime y matices",
+      "resumen": "Material breve centrado en vocabulario, matices y lectura contextual.",
+      "listo": "Ficha de lecturas creativas y matiz poético; ficha de Kage, capítulo 4, con vocabulario y planas, PDF de ejemplo y reglas de maquetación guardadas como plantilla.",
+      "paso": "Reutilizar la plantilla; cotejar expresiones dudosas con el audio original antes de darlas por confirmadas."
+    },
+    {
+      "id": "laboratorio-ia",
+      "icono": "⌘",
+      "categoria": "Herramientas",
+      "estado": "Disponible",
+      "titulo": "Laboratorio de IA y automatización",
+      "resumen": "Aprender agentes locales, automatización, datos y predicción con experimentos.",
+      "listo": "Página con diez módulos, cuatro laboratorios, ocho proyectos y autoevaluación. Seis programas de práctica local con 120 pruebas: agentes, evaluación, RSS, predicción simulada, flujos y temporizadores.",
+      "paso": "Diagnosticar el portátil y ejecutar una práctica offline. Probar los programas en Mint; respetar licencias, privacidad y consentimiento.",
+      "enlace": [
+        "Abrir laboratorio de IA",
+        "https://cerebrosfritos.com/laboratorio-ia.html"
+      ]
+    },
+    {
+      "id": "catalogo-programas",
+      "icono": "💡",
+      "categoria": "Herramientas",
+      "estado": "Entregado",
+      "titulo": "Catálogo de ideas para programar",
+      "resumen": "Ideas de aplicaciones y proyectos creativos sin limitarse a la academia.",
+      "listo": "HTML autónomo con 1.000 ideas agrupadas en 54 categorías, con una primera versión propuesta por idea.",
+      "paso": "Elegir un problema concreto, diseñar la versión mínima y probarla con usuarios."
+    },
+    {
+      "id": "atlas-ingresos",
+      "icono": "↗",
+      "categoria": "Herramientas",
+      "estado": "Entregado",
+      "titulo": "Atlas de ingresos online",
+      "resumen": "Opciones variadas para crear ingresos a distancia.",
+      "listo": "HTML autónomo con 196 ideas en 21 categorías; incluye vías experimentales y pasos para validar servicios.",
+      "paso": "Elegir dos opciones compatibles con el tiempo y recursos disponibles y validar demanda sin invertir de más."
     }
   ],
   "hitos": [
@@ -935,6 +999,126 @@
       "titulo": "Hábitos 2.0 · Entrega local",
       "texto": "Horarios espaciados y mezclables, panel de estudiantes, mapa y enlaces separados, opciones en una sola pestaña y exportación JSON.",
       "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-21",
+      "proyecto": "procuraduria",
+      "titulo": "Ley 99: banco ambiental ampliado",
+      "texto": "30 preguntas de práctica y claves originales conservadas.",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-21",
+      "proyecto": "catalogo-programas",
+      "titulo": "1.000 ideas de programas entregadas",
+      "texto": "54 categorías y versión mínima de cada idea.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-22",
+      "proyecto": "atlas-ingresos",
+      "titulo": "Atlas de ingresos en HTML",
+      "texto": "196 ideas en 21 categorías para explorar y validar.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-22",
+      "proyecto": "habitos",
+      "titulo": "Hábitos 2.2.1: buscador y ancho de ventana",
+      "texto": "174 pruebas automatizadas; maximización en Mint pendiente de confirmación.",
+      "tipo": "Entrega o prueba",
+      "auditoria": "habitos-221-local"
+    },
+    {
+      "fecha": "2026-12-22",
+      "proyecto": "cortador-visual",
+      "titulo": "Cortador 2.5: herramientas rápidas y editor",
+      "texto": "Intervalos, exportación individual, cursor y controles de tiempo. 96 pruebas.",
+      "tipo": "Entrega o prueba",
+      "auditoria": "cortador-25-local"
+    },
+    {
+      "fecha": "2026-12-22",
+      "proyecto": "portada-asallam",
+      "titulo": "Portada comercial con seis servicios",
+      "texto": "Kits, JLPT, asesorías, diseño web y demás servicios.",
+      "tipo": "Publicado"
+    },
+    {
+      "fecha": "2026-12-22",
+      "proyecto": "kit-brasil",
+      "titulo": "Pilar 2 y bloque 1 separados",
+      "texto": "Contenido original cotejado; PDF y audio preparados por separado.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-23",
+      "proyecto": "laboratorio-ia",
+      "titulo": "Laboratorio y seis programas locales",
+      "texto": "Página publicada y 120 pruebas superadas en los programas de aprendizaje.",
+      "tipo": "Publicado",
+      "auditoria": "laboratorio-ia-23dic"
+    },
+    {
+      "fecha": "2026-12-23",
+      "proyecto": "procuraduria",
+      "titulo": "Auditoría de bancos disciplinario y delegadas",
+      "texto": "44 preguntas corregidas y publicadas; cuatro claves intactas.",
+      "tipo": "Publicado",
+      "auditoria": "pgn-23dic"
+    },
+    {
+      "fecha": "2026-12-23",
+      "proyecto": "publicidad",
+      "titulo": "Afiches de cursos y diseño web",
+      "texto": "Nuevas variantes y piezas cuadradas y verticales para difusión.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-23",
+      "proyecto": "kanji-acumulativos",
+      "titulo": "Cuaderno acumulativo para vivos",
+      "texto": "116 páginas auditadas, 119 kanji base y 208 palabras.",
+      "tipo": "Entrega o prueba",
+      "auditoria": "kanji-acumulativos-23dic"
+    },
+    {
+      "fecha": "2026-12-24",
+      "proyecto": "kanji-acumulativos",
+      "titulo": "Portada del rompecabezas",
+      "texto": "Versión chibi a crayón aprobada para el libro; versión anime para difusión.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-24",
+      "proyecto": "majo-taisen-planas",
+      "titulo": "Planas de tres tareas de manga",
+      "texto": "95 kanji únicos en cinco hojas, revisados general y contextual.",
+      "tipo": "Entrega o prueba",
+      "auditoria": "majo-24dic"
+    },
+    {
+      "fecha": "2026-12-24",
+      "proyecto": "fichas-anime",
+      "titulo": "Fichas de matices y anime",
+      "texto": "PDF del capítulo 4 y plantilla de fichas, con diseño aprobado.",
+      "tipo": "Entrega o prueba"
+    },
+    {
+      "fecha": "2026-12-25",
+      "proyecto": "simulacro-jlpt",
+      "titulo": "Banco ampliado y auditoría con rúbrica",
+      "texto": "4.888 preguntas, 34 audios regenerados, 4.878 explicaciones refinadas.",
+      "tipo": "Publicado",
+      "auditoria": "jlpt-rubrica-25dic"
+    },
+    {
+      "fecha": "2026-12-25",
+      "proyecto": "simulacro-jlpt",
+      "titulo": "Portada y experiencia de práctica simplificadas",
+      "texto": "Dos modos, estructura por nivel, controles claros y donación discreta.",
+      "tipo": "Publicado",
+      "auditoria": "jlpt-ui-25dic"
     }
   ],
   "ideas": [
@@ -1248,6 +1432,102 @@
       "estado": "Pruebas automatizadas superadas",
       "alcance": "145 pruebas. Las agendas ficticias de 1.8 y 1.9.1 conservaron enlaces, tareas, metas y avances después de actualizar y reabrir. Se verificaron la restauración JSON y Deshacer en Espaciar.",
       "pendiente": "Validar la interfaz y el uso cotidiano en una sesión real de Linux Mint."
+    },
+    {
+      "id": "habitos-221-local",
+      "fecha": "2026-12-22",
+      "proyecto": "habitos",
+      "titulo": "Hábitos 2.2.1",
+      "tipo": "Funcionamiento",
+      "estado": "174 pruebas superadas",
+      "alcance": "Búsqueda universal, migración, controles y ventana redimensionable.",
+      "pendiente": "Verificar comportamiento gráfico en Mint."
+    },
+    {
+      "id": "cortador-25-local",
+      "fecha": "2026-12-22",
+      "proyecto": "cortador-visual",
+      "titulo": "Cortador visual v2.5",
+      "tipo": "Funcionamiento",
+      "estado": "96 pruebas superadas",
+      "alcance": "Editor, exportaciones, intervalos, cursor y eje de tiempo.",
+      "pendiente": "Comprobar visualmente el uso en Mint."
+    },
+    {
+      "id": "laboratorio-ia-23dic",
+      "fecha": "2026-12-23",
+      "proyecto": "laboratorio-ia",
+      "titulo": "Laboratorio local",
+      "tipo": "Funcionamiento",
+      "estado": "120 pruebas superadas",
+      "alcance": "Seis programas con datos ficticios y límites de operación definidos.",
+      "pendiente": "Instalación y pruebas reales en el portátil aún pendientes.",
+      "enlace": [
+        "Abrir laboratorio de IA",
+        "https://cerebrosfritos.com/laboratorio-ia.html"
+      ]
+    },
+    {
+      "id": "pgn-23dic",
+      "fecha": "2026-12-23",
+      "proyecto": "procuraduria",
+      "titulo": "Bancos de Procuraduría",
+      "tipo": "Datos y contenido",
+      "estado": "44 preguntas corregidas",
+      "alcance": "Casos, claves y distractores comprobados con las lecturas asignadas.",
+      "pendiente": "Cotejar pertinencia al publicarse la guía de la convocatoria.",
+      "enlace": [
+        "Abrir simulacros de Procuraduría",
+        "https://cerebrosfritos.com/simulacro.html"
+      ]
+    },
+    {
+      "id": "kanji-acumulativos-23dic",
+      "fecha": "2026-12-23",
+      "proyecto": "kanji-acumulativos",
+      "titulo": "Kanji acumulativos",
+      "tipo": "Contenido y diseño",
+      "estado": "Edición auditada entregada",
+      "alcance": "116 páginas, 119 kanji base, 208 palabras; revisión de furigana, traducciones y centrado.",
+      "pendiente": "Evaluar su uso didáctico en los vivos."
+    },
+    {
+      "id": "majo-24dic",
+      "fecha": "2026-12-24",
+      "proyecto": "majo-taisen-planas",
+      "titulo": "Planas de Majo Taisen",
+      "tipo": "Contenido y diseño",
+      "estado": "Edición revisada",
+      "alcance": "95 kanji únicos, cinco páginas, orden por tarea y glosas generales/contextuales.",
+      "pendiente": "Mantener deduplicación en siguientes tareas."
+    },
+    {
+      "id": "jlpt-rubrica-25dic",
+      "fecha": "2026-12-25",
+      "proyecto": "simulacro-jlpt",
+      "titulo": "Auditoría de las 4.888 preguntas",
+      "tipo": "Datos y contenido",
+      "estado": "Rúbrica aplicada y publicación verificada",
+      "alcance": "Diez filtros de corrección, nivel, respuesta, distractores, explicaciones y correspondencia de recursos. 4.878 explicaciones refinadas; 34 audios regenerados. 1.000 selecciones comprobadas.",
+      "pendiente": "Audio contrastado mediante decodificación y ASR; no equivale a certificación humana de cada pronunciación. Revisar con evidencia de uso real.",
+      "enlace": [
+        "Abrir el simulacro JLPT",
+        "https://asallamsensei.com/simulacro-jlpt.html"
+      ]
+    },
+    {
+      "id": "jlpt-ui-25dic",
+      "fecha": "2026-12-25",
+      "proyecto": "simulacro-jlpt",
+      "titulo": "Interfaz del simulacro JLPT",
+      "tipo": "Diseño y funcionamiento",
+      "estado": "Publicada y comprobada",
+      "alcance": "Tres tamaños de pantalla, cinco niveles, sesiones de estudio, examen completo N5, resultados, persistencia y recursos comprobados. Datos del banco intactos.",
+      "pendiente": "Observar usabilidad en sesiones reales.",
+      "enlace": [
+        "Abrir el simulacro JLPT",
+        "https://asallamsensei.com/simulacro-jlpt.html"
+      ]
     }
   ],
   "retomar": [
@@ -1257,7 +1537,7 @@
     },
     {
       "id": "kit-brasil",
-      "motivo": "Preparar As Cores después de Números y cotejar el audio."
+      "motivo": "Continuar el siguiente bloque del pilar 2 respetando la secuencia del libro original."
     },
     {
       "id": "cerebros-fritos-studio",
