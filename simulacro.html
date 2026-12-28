@@ -182,6 +182,10 @@ h1{
 .tabla-pgn tbody th{font-weight:600}
 .tabla-pgn tbody tr:nth-child(even){background:rgba(255,255,255,.035)}
 @media(max-width:560px){.tabla-pgn th,.tabla-pgn td{padding:7px 8px;font-size:13px}}
+.puntos-pgn{background:#22283e;color:var(--text);border:1px solid #7785ab;border-radius:8px;min-height:44px;padding:6px;max-width:100%;font:inherit}
+.reparto-valido{color:#83e6bd}
+.feedback.formato-pgn{border-color:#a89df9;background:rgba(125,92,255,.10)}
+.estado-formato{color:#c1b1ff}
 .opciones{
   display:grid;
   gap:10px;
@@ -676,43 +680,7 @@ h1{
 </div>
 
 <script type="application/json" id="plantillaLogica">"\u003c!doctype html>\n\u003chtml lang=\"es-CO\">\u003chead>\u003cmeta charset=\"utf-8\">\u003cmeta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\u003ctitle>Lógica transversal | Asallam Sensei\u003c/title>\n\u003cstyle>\n:root{color-scheme:dark;--page:#101321;--panel:#1a2034;--edge:#485476;--ink:#f2f4ff;--muted:#bbc6e2;--accent:#c1b1ff;--ok:#86ebc3;--no:#ffb0bd}*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:17px/1.52 system-ui,sans-serif}main{max-width:53rem;margin:auto;padding:clamp(1rem,4vw,2.35rem) 1rem 2rem}header{padding:1rem 0 1.15rem}h1,h2,p{margin:0 0 .75rem}h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.04;letter-spacing:-.035em}h2{font-size:clamp(1.2rem,3vw,1.5rem);line-height:1.44}strong,legend{font-weight:720}.marca{color:var(--accent);letter-spacing:.1em;font-size:.78rem;font-weight:800;text-transform:uppercase}.sub,small,footer{color:var(--muted)}.card{background:var(--panel);border:1px solid var(--edge);border-radius:1.1rem;padding:clamp(.95rem,3vw,1.65rem);margin:0 0 1rem}.row{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}.top{justify-content:space-between}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:.65rem;margin:.8rem 0 1.2rem}.stat{padding:.65rem;background:#12172a;border-radius:.65rem;border:1px solid var(--edge)}button{cursor:pointer;color:var(--ink);background:#272e4b;border:1px solid #7785ab;border-radius:.63rem;min-height:44px;padding:.53rem .86rem;font:inherit;font-weight:650}button.primary{color:#17132a;background:var(--accent);border-color:var(--accent)}button:disabled{opacity:.55;cursor:default}button[aria-pressed=true]{background:#3d326d;border-color:var(--accent)}:focus-visible{outline:3px solid #e0d6ff;outline-offset:3px}button.opt{display:flex;align-items:center;width:100%;text-align:left;padding:.7rem;gap:.7rem;margin:.55rem 0;font-weight:500}.letter{flex:none;min-width:1.6rem;text-align:center;font-weight:800;color:var(--accent)}.correct{border:2px solid var(--ok)!important}.wrong{border:2px solid var(--no)!important}.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(45px,1fr));gap:.4rem;margin:.9rem 0 0}.map button{padding:.35rem}.map button.mark{border-color:var(--accent);box-shadow:inset 0 -3px var(--accent)}.map button[aria-current=step]{background:#4b397d}.feedback{padding:.7rem .9rem;margin:.75rem 0;border-left:4px solid var(--accent);background:#12172a}.clock{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:750}.warn{color:var(--no)}progress{width:100%;height:.52rem;accent-color:var(--accent);display:block;margin:.55rem 0 1.1rem}details{border-top:1px solid var(--edge);padding:.65rem 0}summary{cursor:pointer}details p{margin:.45rem 0}.actions{margin-top:1rem}footer{font-size:.85rem} [hidden]{display:none!important}\n\u003c/style>\u003c/head>\u003cbody>\u003cmain>\u003cheader>\u003cp class=\"marca\">Asallam Sensei · Cerebros Fritos\u003c/p>\u003ch1>Lógica transversal\u003c/h1>\u003cp class=\"sub\">20 casos · Ningún conocimiento previo obligatorio\u003c/p>\u003cp>\u003cbutton type=\"button\" id=\"backToSimulacros\">Volver a Simulacros\u003c/button>\u003c/p>\u003c/header>\n\u003csection class=\"card\" id=\"inicio\">\u003ch2 id=\"modoActivo\">\u003c/h2>\u003cp>Usa solo la información de cada caso. Las reglas y cifras de los ejercicios son ficticias.\u003c/p>\u003cdiv class=\"row\">\u003cbutton id=\"exam\" class=\"primary\">Simulacro · 30 min\u003c/button>\u003cbutton id=\"study\">Estudio · sin reloj\u003c/button>\u003cbutton id=\"resume\" hidden>Continuar intento\u003c/button>\u003c/div>\u003c/section>\n\u003csection id=\"sesion\" class=\"card\" hidden aria-labelledby=\"enunciado\">\u003cdiv class=\"row top\">\u003cstrong id=\"avance\">\u003c/strong>\u003cspan id=\"reloj\" class=\"clock\" role=\"timer\" aria-label=\"Tiempo restante\" hidden>\u003c/span>\u003c/div>\u003cprogress id=\"barra\" max=\"20\" value=\"0\" aria-label=\"Preguntas respondidas\">\u003c/progress>\u003cp class=\"marca\" id=\"tema\">\u003c/p>\u003ch2 id=\"enunciado\" tabindex=\"-1\">\u003c/h2>\u003cdiv id=\"opciones\" aria-label=\"Opciones de respuesta\" role=\"group\">\u003c/div>\u003cdiv id=\"feedback\" class=\"feedback\" aria-live=\"polite\" hidden>\u003c/div>\u003cdiv class=\"row actions\">\u003cbutton id=\"prev\">Anterior\u003c/button>\u003cbutton id=\"check\" class=\"primary\">Comprobar\u003c/button>\u003cbutton id=\"next\">Siguiente\u003c/button>\u003cbutton id=\"finish\" class=\"primary\">Entregar\u003c/button>\u003cbutton id=\"menu\">Inicio\u003c/button>\u003c/div>\u003cnav aria-label=\"Mapa de preguntas\" id=\"map\" class=\"map\">\u003c/nav>\u003c/section>\n\u003csection id=\"resultado\" class=\"card\" hidden>\u003ch2 id=\"resultadoTitulo\" tabindex=\"-1\">Resultado\u003c/h2>\u003cp id=\"nota\">\u003c/p>\u003cdiv id=\"bloques\" class=\"stats\">\u003c/div>\u003cdiv class=\"row\">\u003cbutton id=\"review\" class=\"primary\">Repasar fallos y omitidas\u003c/button>\u003cbutton id=\"again\">Elegir otro modo\u003c/button>\u003c/div>\u003cdiv id=\"detalle\" class=\"actions\">\u003c/div>\u003c/section>\n\u003cfooter>Material original de práctica. No es una prueba oficial de la Procuraduría.\u003c/footer>\u003c/main>\n\u003cscript type=\"application/json\" id=\"bank\">[\n  {\n    \"id\": \"L01\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Inferencias\",\n    \"tema\": \"Biblioteca\",\n    \"pregunta\": \"En un inventario que solo incluye cajas de las salas 1 y 2, toda caja que requiere restauración lleva un sello naranja. Ninguna caja inventariada de la sala 2 tiene ese sello. ¿Qué se deduce sobre las cajas del inventario?\",\n    \"opciones\": {\n      \"a\": \"Toda caja que requiere restauración está en la sala 1.\",\n      \"b\": \"Toda caja de la sala 1 necesita alguna restauración.\",\n      \"c\": \"Las cajas que no requieren restauración están en la sala 2.\",\n      \"d\": \"No hay cajas con sello naranja en ninguna de las dos salas.\"\n    },\n    \"respuesta\": \"a\",\n    \"explicacion\": \"Si una caja del inventario requiere restauración, debe llevar sello naranja. Como ninguna caja inventariada de la sala 2 lleva ese sello, la caja debe estar en la sala 1. Eso no significa que todas las cajas de la sala 1 necesiten restauración.\"\n  },\n  {\n    \"id\": \"L02\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Inferencias\",\n    \"tema\": \"Museo\",\n    \"pregunta\": \"Hay tres muestras distintas, M, N y P, y cada una se monta en un turno diferente. M va antes que P. N no va en primer lugar. ¿Cuál afirmación tiene que ser cierta?\",\n    \"opciones\": {\n      \"a\": \"La muestra N se instala en el segundo turno.\",\n      \"b\": \"La muestra P se instala en el tercer turno.\",\n      \"c\": \"La muestra M se instala en el primer turno.\",\n      \"d\": \"La muestra N se instala después que P.\"\n    },\n    \"respuesta\": \"c\",\n    \"explicacion\": \"P no puede ir primero porque M va antes. N tampoco va primero. Solo M queda disponible para el primer turno; N y P pueden aparecer en cualquiera de los dos órdenes restantes.\"\n  },\n  {\n    \"id\": \"L03\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Inferencias\",\n    \"tema\": \"Mantenimiento\",\n    \"pregunta\": \"Una cuadrilla revisó al menos uno de los equipos X y Y. Si revisó X, también revisó el tablero. Si revisó Y, también revisó la bomba. El registro final confirma que no revisó el tablero. ¿Qué se concluye?\",\n    \"opciones\": {\n      \"a\": \"Revisó X, pero dejó la bomba sin revisar.\",\n      \"b\": \"Revisó la bomba y dejó X sin revisar.\",\n      \"c\": \"Revisó la bomba, aunque pudo revisar X.\",\n      \"d\": \"Dejó Y sin revisar y revisó el tablero.\"\n    },\n    \"respuesta\": \"b\",\n    \"explicacion\": \"Sin revisión del tablero, no pudo haber revisado X. Como sí revisó al menos uno de los dos equipos, tuvo que revisar Y y, por lo tanto, también la bomba.\"\n  },\n  {\n    \"id\": \"L04\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Inferencias\",\n    \"tema\": \"Producción editorial\",\n    \"pregunta\": \"Ningún libro se publica sin diagramación y visto bueno editorial. Una vez cumplidos ambos requisitos, la salida se puede aplazar. El libro A cumple los dos; B no ha recibido el visto bueno. ¿Qué se puede afirmar?\",\n    \"opciones\": {\n      \"a\": \"A ya salió. B aún está pendiente de salir.\",\n      \"b\": \"A y B siguen pendientes de publicación.\",\n      \"c\": \"A podría haber salido. B también podría.\",\n      \"d\": \"A podría haber salido. B todavía no salió.\"\n    },\n    \"respuesta\": \"d\",\n    \"explicacion\": \"A cumple los requisitos, pero eso no permite saber si ya salió. B aún no cumple uno de los requisitos, por lo que no se ha publicado.\"\n  },\n  {\n    \"id\": \"L05\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Inferencias\",\n    \"tema\": \"Control de inventario\",\n    \"pregunta\": \"El registro de un almacén contiene 10 cajas distintas. Seis tienen lector de temperatura; cuatro son de material frágil. No se informa en cuántas se cruzan las dos características. ¿Qué debe ser verdadero?\",\n    \"opciones\": {\n      \"a\": \"Como mínimo dos cajas frágiles también tienen lector.\",\n      \"b\": \"Al menos dos cajas con lector no son frágiles.\",\n      \"c\": \"Las cuatro cajas frágiles tienen lector.\",\n      \"d\": \"Tres cajas con lector son de material frágil.\"\n    },\n    \"respuesta\": \"b\",\n    \"explicacion\": \"Como solo hay cuatro cajas frágiles, como máximo cuatro de las seis con lector pueden ser frágiles. Quedan al menos dos con lector que no son frágiles. El cruce puede ser cero.\"\n  },\n  {\n    \"id\": \"L06\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Condiciones y excepciones\",\n    \"tema\": \"Taller comunitario\",\n    \"pregunta\": \"Regla del taller: pueden entrar inscritos con credencial. Una persona inscrita que olvidó la credencial puede entrar si verifica su identidad en recepción. Las personas no inscritas no pueden entrar. ¿Quién puede entrar con los datos indicados?\",\n    \"opciones\": {\n      \"a\": \"Eva: no se inscribió y verificó su identidad.\",\n      \"b\": \"Luis: inscrito, sin credencial, mostró un correo en recepción.\",\n      \"c\": \"Sara: no se inscribió y tiene una credencial prestada.\",\n      \"d\": \"Omar: inscrito, sin credencial, verificó su identidad.\"\n    },\n    \"respuesta\": \"d\",\n    \"explicacion\": \"Omar reúne ambas condiciones de la excepción: inscripción y verificación de identidad. Mostrar un correo no equivale a verificar la identidad; Eva y Sara no están inscritas.\"\n  },\n  {\n    \"id\": \"L07\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Condiciones y excepciones\",\n    \"tema\": \"Archivo digital\",\n    \"pregunta\": \"Un archivo puede borrarse si tiene copia verificada y venció su plazo. Si hay una solicitud de conservación vigente, no puede borrarse aunque cumpla lo demás. ¿Cuál se puede borrar?\",\n    \"opciones\": {\n      \"a\": \"Copia verificada, plazo vencido y sin solicitud vigente.\",\n      \"b\": \"Copia verificada, plazo vigente, sin solicitud de conservación.\",\n      \"c\": \"Copia sin verificar, plazo vencido y sin solicitud vigente.\",\n      \"d\": \"Copia verificada, plazo vencido, con solicitud vigente.\"\n    },\n    \"respuesta\": \"a\",\n    \"explicacion\": \"Se requieren dos condiciones juntas y no debe existir la excepción. Un plazo vigente o una copia sin verificar impiden el borrado. La solicitud vigente lo impide incluso con copia y plazo cumplidos.\"\n  },\n  {\n    \"id\": \"L08\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Condiciones y excepciones\",\n    \"tema\": \"Logística de brigadas\",\n    \"pregunta\": \"Para programar una brigada se requieren al menos dos técnicos y un vehículo. Si el punto está en zona de difícil acceso, se requieren tres técnicos en total y un vehículo apto para esa zona. ¿Qué brigada cumple las condiciones?\",\n    \"opciones\": {\n      \"a\": \"Zona difícil, tres técnicos y vehículo no apto para la zona.\",\n      \"b\": \"Zona difícil, dos técnicos y vehículo apto para la zona.\",\n      \"c\": \"Zona común, dos técnicos y un vehículo disponible para salir.\",\n      \"d\": \"Zona común, tres técnicos y vehículo ocupado.\"\n    },\n    \"respuesta\": \"c\",\n    \"explicacion\": \"En zona común bastan dos técnicos y un vehículo disponible. En zona difícil, el tercer técnico y el vehículo apto son exigencias simultáneas, no alternativas.\"\n  },\n  {\n    \"id\": \"L09\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Condiciones y excepciones\",\n    \"tema\": \"Ayudas de transporte\",\n    \"pregunta\": \"Una institución concede la ayuda si el viaje dura 60 minutos o más. También la concede si dura menos y la persona debe hacer dos o más transbordos. La ayuda solo se concede a quien presentó el formulario. ¿Quién cumple?\",\n    \"opciones\": {\n      \"a\": \"Mar: 59 minutos, dos transbordos y formulario entregado.\",\n      \"b\": \"Leo: 60 minutos, dos transbordos, sin formulario entregado.\",\n      \"c\": \"Sol: 59 minutos, un transbordo y formulario entregado.\",\n      \"d\": \"Ian: 58 minutos, tres transbordos, sin formulario entregado.\"\n    },\n    \"respuesta\": \"a\",\n    \"explicacion\": \"Mar cumple la excepción para viajes de menos de 60 minutos y entregó el formulario. La duración o los transbordos no dispensan del formulario.\"\n  },\n  {\n    \"id\": \"L10\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Condiciones y excepciones\",\n    \"tema\": \"Laboratorio escolar\",\n    \"pregunta\": \"El protocolo permite repetir una medición si la calibración está vencida o el registro está incompleto. Si el registro está incompleto, exige, además, conservar el original. Una medición tiene calibración al día y registro incompleto. ¿Qué procede?\",\n    \"opciones\": {\n      \"a\": \"No repetir: una calibración vigente impide aplicar la regla.\",\n      \"b\": \"Repetir solo después de eliminar el registro original.\",\n      \"c\": \"Repetir la medición y conservar el registro original.\",\n      \"d\": \"No repetir hasta que la calibración también se venza.\"\n    },\n    \"respuesta\": \"c\",\n    \"explicacion\": \"Un registro incompleto basta para habilitar la repetición, pero obliga a conservar el original. Pedir también calibración vencida confunde «o» con «y».\"\n  },\n  {\n    \"id\": \"L11\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Interpretación de datos\",\n    \"tema\": \"Atención al público\",\n    \"pregunta\": \"Enero: 20 quejas de 400 trámites. Febrero: 30 quejas de 750 trámites. Cada queja corresponde a un trámite distinto. ¿Qué pasó con la proporción de trámites con queja?\",\n    \"opciones\": {\n      \"a\": \"Subió del 5 % al 7,5 % del total.\",\n      \"b\": \"Se mantuvo en el 5 % del total.\",\n      \"c\": \"Bajó del 5 % al 4 % del total.\",\n      \"d\": \"Bajó del 6 % al 4 % del total.\"\n    },\n    \"respuesta\": \"c\",\n    \"explicacion\": \"En enero, 20 ÷ 400 = 5 %. En febrero, 30 ÷ 750 = 4 %. El número absoluto subió, pero los trámites crecieron lo suficiente para que la proporción bajara.\"\n  },\n  {\n    \"id\": \"L12\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Interpretación de datos\",\n    \"tema\": \"Entregas de materiales\",\n    \"pregunta\": \"Ruta Norte: 8 de 10 entregas a tiempo. Ruta Sur: 46 de 50 entregas a tiempo. Si se agrupan las 60 entregas, ¿qué porcentaje quedó a tiempo?\",\n    \"opciones\": {\n      \"a\": \"El 90 % de las 60 entregas.\",\n      \"b\": \"El 86 % de las 60 entregas.\",\n      \"c\": \"El 80 % de las 60 entregas.\",\n      \"d\": \"El 92 % de las 60 entregas.\"\n    },\n    \"respuesta\": \"a\",\n    \"explicacion\": \"Suma casos a tiempo: 8 + 46 = 54. Sobre 60 entregas, 54 ÷ 60 = 90 %. El 86 % promedia los dos porcentajes como si ambas rutas tuvieran el mismo número de entregas.\"\n  },\n  {\n    \"id\": \"L13\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Interpretación de datos\",\n    \"tema\": \"Programa de mentorías\",\n    \"pregunta\": \"Una oficina tenía 80 mentorías previstas. Completó 60 en el primer mes. En el segundo mes completó el 50 % de las que faltaban al cierre del primero. No añadió ni canceló mentorías. ¿Qué pasó al cierre del segundo mes?\",\n    \"opciones\": {\n      \"a\": \"Había 75 completadas y aún quedaban 5 pendientes.\",\n      \"b\": \"Había 70 completadas y quedaban 10 pendientes.\",\n      \"c\": \"Había 65 completadas y quedaban 15 pendientes.\",\n      \"d\": \"Había 80 completadas y no quedó ninguna pendiente.\"\n    },\n    \"respuesta\": \"b\",\n    \"explicacion\": \"Tras el primer mes faltaban 20. El 50 % de esas 20 es 10. Al sumar 60 + 10, hay 70 completadas y quedan otras 10.\"\n  },\n  {\n    \"id\": \"L14\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Interpretación de datos\",\n    \"tema\": \"Gestión de proyectos\",\n    \"pregunta\": \"En abril se atendió a tiempo el 60 % de los casos; en mayo, el 75 %. Se quiere reportar tanto el aumento en puntos porcentuales como el aumento relativo a abril. ¿Qué pareja es correcta, en ese orden?\",\n    \"opciones\": {\n      \"a\": \"25 puntos porcentuales y 15 % de aumento relativo.\",\n      \"b\": \"15 puntos porcentuales y 15 % de aumento relativo.\",\n      \"c\": \"25 puntos porcentuales y 25 % de aumento relativo.\",\n      \"d\": \"15 puntos porcentuales y 25 % de aumento relativo.\"\n    },\n    \"respuesta\": \"d\",\n    \"explicacion\": \"La diferencia es 75 − 60 = 15 puntos porcentuales. Para el aumento relativo se divide el cambio entre el valor inicial: 15 ÷ 60 = 25 %.\"\n  },\n  {\n    \"id\": \"L15\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Interpretación de datos\",\n    \"tema\": \"Tiempos de respuesta\",\n    \"pregunta\": \"Los tiempos de cinco casos son 2, 3, 4, 6 y 30 días. Se detecta que el último tiempo era 10, no 30. Al corregir solo ese dato, ¿qué cambia?\",\n    \"opciones\": {\n      \"a\": \"Bajan el promedio y la mediana, aunque en distinta medida.\",\n      \"b\": \"Baja el promedio y la mediana sigue en 4 días.\",\n      \"c\": \"El promedio no cambia, pero la mediana sí baja.\",\n      \"d\": \"El promedio y la mediana quedan en el mismo valor.\"\n    },\n    \"respuesta\": \"b\",\n    \"explicacion\": \"El promedio baja de 9 a 5 días al reducir 20 días en una serie de 5 valores. La mediana sigue siendo 4, el tercer dato al ordenar la lista.\"\n  },\n  {\n    \"id\": \"L16\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Evidencia y decisiones\",\n    \"tema\": \"Inspección de sedes\",\n    \"pregunta\": \"Para estimar fallas en todas las sedes, se revisan solo las que el mes anterior reportaron más problemas. Allí se encuentran fallas en el 40 % de los equipos inspeccionados. ¿Qué conclusión puede sostenerse directamente?\",\n    \"opciones\": {\n      \"a\": \"El 40 % de los equipos de toda la red presenta fallas.\",\n      \"b\": \"Las sedes no revisadas tienen menos del 40 % de fallas.\",\n      \"c\": \"La tasa de toda la red supera el 40 % observado.\",\n      \"d\": \"El 40 % describe los equipos revisados, no toda la red.\"\n    },\n    \"respuesta\": \"d\",\n    \"explicacion\": \"La muestra se concentró deliberadamente en sedes con muchos problemas, así que la cifra describe los equipos revisados. No determina el porcentaje de toda la red ni el de las sedes omitidas.\"\n  },\n  {\n    \"id\": \"L17\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Evidencia y decisiones\",\n    \"tema\": \"Gestión de turnos\",\n    \"pregunta\": \"Una oficina cambió su agenda y en el mismo mes bajó la espera. También contrató personal ese mes. ¿Qué comparación ayudaría más a separar el efecto de la agenda del aumento de personal?\",\n    \"opciones\": {\n      \"a\": \"Comparar la espera de esa oficina con su propio promedio del mes anterior.\",\n      \"b\": \"Comparar oficinas que aumentaron personal por igual, pero solo una cambió su agenda.\",\n      \"c\": \"Comparar la espera de la mañana y de la tarde después de cambiar la agenda.\",\n      \"d\": \"Comparar oficinas que cambiaron agenda, pero recibieron aumentos de personal distintos.\"\n    },\n    \"respuesta\": \"b\",\n    \"explicacion\": \"Si ambos grupos recibieron aumentos comparables de personal y solo difieren en el cambio de agenda, la comparación ayuda a aislar ese cambio. El simple antes y después mezcla ambos efectos; la última opción varía personal, no agenda.\"\n  },\n  {\n    \"id\": \"L18\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Evidencia y decisiones\",\n    \"tema\": \"Un rumor sobre compras\",\n    \"pregunta\": \"En 8 procesos antes de un cambio de reglas y en 12 después, ganó al menos uno de dos proveedores. Se quiere comparar la proporción de procesos en que al menos uno de ellos ganó, entre los procesos en que participó al menos uno. ¿Qué falta conocer?\",\n    \"opciones\": {\n      \"a\": \"Cuántos procesos disputó al menos uno de ellos en cada periodo.\",\n      \"b\": \"En cuántos procesos de cada periodo participó toda la lista de proveedores.\",\n      \"c\": \"Cuál fue el valor máximo de los contratos en cada periodo.\",\n      \"d\": \"Cuántos proveedores nuevos se registraron tras el cambio.\"\n    },\n    \"respuesta\": \"a\",\n    \"explicacion\": \"Los numeradores ya son 8 y 12. Para construir cada tasa se necesita el número de procesos en que participó al menos uno de los dos, contando una sola vez los procesos en que participaron ambos. El total de compras de la entidad no es ese denominador.\"\n  },\n  {\n    \"id\": \"L19\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Evidencia y decisiones\",\n    \"tema\": \"Encuesta escolar\",\n    \"pregunta\": \"Una encuesta voluntaria obtuvo 50 opiniones de 500 estudiantes: 35 favorables. ¿Cuál frase puede ir en un informe sin extender la conclusión más allá de los datos?\",\n    \"opciones\": {\n      \"a\": \"El 70 % de todo el estudiantado está a favor de la medida.\",\n      \"b\": \"La opinión favorable es mayoritaria entre quienes no respondieron.\",\n      \"c\": \"El 70 % de quienes respondieron expresó una opinión favorable.\",\n      \"d\": \"La mitad del estudiantado respalda la medida, como mínimo.\"\n    },\n    \"respuesta\": \"c\",\n    \"explicacion\": \"35 ÷ 50 = 70 %, pero el porcentaje corresponde a quienes respondieron. Una encuesta voluntaria no indica por sí sola si esas personas representan a las demás.\"\n  },\n  {\n    \"id\": \"L20\",\n    \"tipo_pregunta\": \"opcion_multiple\",\n    \"categoria\": \"Evidencia y decisiones\",\n    \"tema\": \"Verificación de entregas\",\n    \"pregunta\": \"Un sistema marca como entregados todos los paquetes con comprobante de salida. La verificación debe establecer si llegaron al destinatario. ¿Qué evidencia revisaría primero para cada paquete?\",\n    \"opciones\": {\n      \"a\": \"El registro del vehículo que lo sacó del almacén.\",\n      \"b\": \"La lista de paquetes de esa ruta y su hora de salida.\",\n      \"c\": \"La orden de despacho firmada por quien lo preparó.\",\n      \"d\": \"El comprobante de recepción identificado con ese paquete.\"\n    },\n    \"respuesta\": \"d\",\n    \"explicacion\": \"Salir del almacén no equivale a llegar al destinatario. Un comprobante de recepción asociado al paquete acredita la etapa que interesa; los demás documentos describen momentos anteriores.\"\n  }\n]\u003c/script>\u003cscript>\n'use strict';\nconst bank=JSON.parse(document.getElementById('bank').textContent), byId=Object.fromEntries(bank.map(q=>[q.id,q]));\nconst $=id=>document.getElementById(id), preferredMode='__MODO_LOGICA__', legacyKey='asallam-logica-transversal-2', key=legacyKey+'-'+preferredMode;let state=null,timer,base=null,paused=false;\nconst modeExam=()=>state?.mode==='exam';\nfunction shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}\nfunction save(){if(base||!state)return;try{localStorage.setItem(key,JSON.stringify(state))}catch{}}\nfunction load(){try{const s=JSON.parse(localStorage.getItem(key) ?? localStorage.getItem(legacyKey));return s?.ids?.length===20&&new Set(s.ids).size===20&&s.ids.every(id=>byId[id]&&Array.isArray(s.orders?.[id])&&s.orders[id].slice().sort().join('')==='abcd')&&s.mode===preferredMode&&Number.isInteger(s.index)&&s.index>=0&&s.index\u003c20&&s.answers&&s.checked?s:null}catch{return null}}\nfunction show(id){['inicio','sesion','resultado'].forEach(n=>$(n).hidden=n!==id)}\nfunction start(mode,ids=shuffle(bank.map(q=>q.id))){paused=false;state={mode,ids,orders:Object.fromEntries(ids.map(id=>[id,shuffle(Object.keys(byId[id].opciones))])),answers:{},checked:{},index:0,limit:mode==='exam'?Date.now()+1800000:null,done:false,expired:false};save();render(true);runTimer()}\nfunction runTimer(){clearInterval(timer);if(modeExam()&&!state.done&&!paused){tick();if(!state.done)timer=setInterval(tick,500)}}\nfunction tick(){if(!modeExam()||state.done)return;const sec=Math.max(0,Math.ceil((state.limit-Date.now())/1000));$('reloj').textContent=Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');$('reloj').classList.toggle('warn',sec\u003c=300);if(sec===0)finish(true)}\nfunction guard(){if(modeExam()&&!state.done&&Date.now()>=state.limit){finish(true);return false}return !state.done}\nfunction render(focus=false){\n const id=state.ids[state.index], q=byId[id], selected=state.answers[id], reveal=!!state.checked[id], n=state.ids.length;\n show('sesion');$('avance').textContent=(base?'Repaso · ':'')+'Pregunta '+(state.index+1)+' de '+n;\n $('barra').max=n;$('barra').value=Object.keys(state.answers).length;$('reloj').hidden=!modeExam();\n $('tema').textContent=q.tema;$('enunciado').textContent=q.pregunta;$('opciones').replaceChildren();\n state.orders[id].forEach((k,i)=>{const btn=document.createElement('button');btn.className='opt';btn.type='button';btn.setAttribute('aria-pressed',String(selected===k));btn.disabled=reveal;\n const l=document.createElement('span');l.className='letter';l.textContent='ABCD'[i]+'.';btn.append(l,document.createTextNode(q.opciones[k]));\n if(reveal&&k===q.respuesta){btn.classList.add('correct');btn.append(document.createTextNode(' ✓'))}\n if(reveal&&k===selected&&k!==q.respuesta){btn.classList.add('wrong');btn.append(document.createTextNode(' ✗'))}\n btn.onclick=()=>{if(!guard())return;state.answers[id]=k;save();render();$('opciones').children[i].focus()};$('opciones').append(btn)});\n $('feedback').hidden=!reveal;$('feedback').textContent=reveal?(selected===q.respuesta?'Correcto. ':'Incorrecto. ')+q.explicacion:'';\n $('prev').disabled=state.index===0;$('next').disabled=state.index===n-1;$('check').hidden=modeExam();$('check').disabled=!selected||reveal;\n $('finish').textContent=base?'Terminar repaso':'Entregar';$('finish').classList.toggle('primary',modeExam()||base!==null);\n $('menu').textContent=base?'Volver al resultado':'Inicio';$('map').replaceChildren();\n state.ids.forEach((id,i)=>{const b=document.createElement('button'),answered=!!state.answers[id];b.textContent=i+1;b.title=answered?'Respondida':'Sin responder';b.setAttribute('aria-label','Pregunta '+(i+1)+', '+b.title);b.classList.toggle('mark',answered);if(i===state.index)b.setAttribute('aria-current','step');b.onclick=()=>navigate(i);$('map').append(b)});\n if(focus)$('enunciado').focus();\n}\nfunction navigate(i){if(!guard()||i\u003c0||i>=state.ids.length)return;state.index=i;save();render(true)}\nfunction finish(expired=false){if(state.done)return;clearInterval(timer);state.done=true;state.expired=expired;save();results()}\nfunction results(){\n clearInterval(timer);show('resultado');$('resultadoTitulo').textContent=base?'Resultado del repaso':'Resultado';\n const n=state.ids.length, missed=state.ids.filter(id=>state.answers[id]!==byId[id].respuesta), omitted=state.ids.filter(id=>!state.answers[id]).length;\n $('nota').textContent=(state.expired?'Tiempo agotado. ':'')+(n-missed.length)+'/'+n+' aciertos · '+(missed.length-omitted)+' errores · '+omitted+' sin responder';\n $('bloques').replaceChildren();const cats={};state.ids.forEach(id=>{const q=byId[id], v=cats[q.categoria]??=[0,0];v[1]++;v[0]+=state.answers[id]===q.respuesta});\n Object.entries(cats).forEach(([label,[good,total]])=>{const n=document.createElement('div');n.className='stat';const b=document.createElement('strong');b.textContent=good+'/'+total;n.append(b,document.createElement('br'),document.createTextNode(label));$('bloques').append(n)});\n $('review').hidden=missed.length===0||!!base;$('review').textContent='Repasar fallos y omitidas ('+missed.length+')';\n $('review').onclick=()=>{base=state;start('study',shuffle([...missed]))};\n $('again').textContent=base?'Volver al resultado inicial':'Volver al inicio';\n $('detalle').replaceChildren();state.ids.forEach((id,i)=>{\n const q=byId[id],ans=state.answers[id],d=document.createElement('details'),s=document.createElement('summary');s.textContent=(i+1)+'. '+q.tema+' · '+(!ans?'Sin responder':ans===q.respuesta?'Correcta':'Incorrecta');d.append(s);\n [q.pregunta,'Tu respuesta: '+(ans?q.opciones[ans]:'Sin responder'),'Respuesta correcta: '+q.opciones[q.respuesta],q.explicacion].forEach(t=>{const p=document.createElement('p');p.textContent=t;d.append(p)});$('detalle').append(d)});\n $('resultadoTitulo').focus();\n}\nfunction home(){\n if(base){state=base;base=null;results();return}\n paused=true;clearInterval(timer);save();show('inicio');$('resume').hidden=!state;\n}\nfunction askStart(mode){if(state&&!state.done&&!confirm('¿Empezar de nuevo? Se perderá el avance guardado.'))return;start(mode)}\n$('exam').onclick=()=>askStart('exam');$('study').onclick=()=>askStart('study');\n$('resume').onclick=()=>{paused=false;if(state.done)results();else{render(true);runTimer()}};\n$('check').onclick=()=>{if(!guard())return;const id=state.ids[state.index];if(state.answers[id]){state.checked[id]=true;save();render();($('next').disabled?$('finish'):$('next')).focus()}};\n$('prev').onclick=()=>navigate(state.index-1);$('next').onclick=()=>navigate(state.index+1);$('menu').onclick=home;$('again').onclick=home;\n$('finish').onclick=()=>{if(!guard())return;const left=state.ids.length-Object.keys(state.answers).length;if(confirm(left?'Quedan '+left+' sin responder. ¿Entregar?':'¿Entregar y ver el resultado?'))finish()};\ndocument.addEventListener('visibilitychange',()=>{if(!document.hidden&&!paused)tick()});\n$('modoActivo').textContent=preferredMode==='exam'?'Modo examen':'Modo estudio';\n$(preferredMode==='exam'?'study':'exam').hidden=true;\n$('backToSimulacros').onclick=()=>parent.cerrarLogica();\nstate=load();$('resume').hidden=!state;\n\u003c/script>\u003c/body>\u003c/html>\n"</script>
-<script type="application/json" id="plantillaFormatosPGN">"\u003c!doctype html>\n\u003chtml lang=\"es-CO\">\u003chead>\u003cmeta charset=\"utf-8\">\u003cmeta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\u003ctitle>Competencias PGN · Formatos históricos\u003c/title>\n\u003cstyle>\n:root{color-scheme:dark;--bg:#101321;--panel:#1a2034;--line:#485476;--text:#f2f4ff;--muted:#bfc9df;--accent:#c1b1ff;--good:#83e6bd;--err:#ffb0bd}\n*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.5 system-ui,sans-serif}main{max-width:58rem;margin:auto;padding:clamp(1rem,3.5vw,2.5rem) 1rem}h1{font-size:clamp(1.7rem,4vw,2.55rem);line-height:1.2;margin:.35rem 0}h2{font-size:1.24rem;margin:.25rem 0 .8rem}p{margin:.55rem 0}a{color:var(--accent)}.muted{color:var(--muted)}.brand{color:var(--accent);font-size:.8rem;font-weight:800}.panel{margin:1rem 0;padding:clamp(.85rem,3vw,1.5rem);border:1px solid var(--line);border-radius:1rem;background:var(--panel)}.flex{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65rem}.scroll{overflow:auto;border:1px solid var(--line);border-radius:.65rem;margin:1rem 0}table{width:100%;border-collapse:collapse;line-height:1.4}th,td{text-align:left;padding:.7rem .8rem;vertical-align:top;border-bottom:1px solid var(--line)}tr:last-child td,tr:last-child th{border-bottom:0}thead th{background:#303953;color:#f5f1ff}label.option{display:flex;align-items:center;gap:.7rem;padding:.55rem .65rem;border:1px solid var(--line);border-radius:.65rem;margin:.45rem 0;cursor:pointer}label.option:has(input:checked){border-color:var(--accent);background:#302752}input{accent-color:var(--accent)}select,button{background:#272e4b;color:var(--text);font:inherit;border:1px solid #7785ab;border-radius:.6rem;padding:.5rem .75rem;min-height:44px}select{width:100%;min-width:6.5rem}button{cursor:pointer;font-weight:650}button.primary{background:var(--accent);color:#19132c;border-color:var(--accent)}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}#feedback{border-left:4px solid var(--good);padding:.7rem;background:#111725;margin:.8rem 0}#error{color:var(--err)}progress{width:100%;height:.6rem;accent-color:var(--accent);display:block;margin:.5rem 0 1rem}.small,footer{font-size:.88rem;color:var(--muted)}footer{margin:1.5rem 0} [hidden]{display:none!important}@media(max-width:520px){th,td{padding:.5rem .6rem;font-size:.92rem}select{min-width:4.8rem;padding:.25rem}label.option{padding:.5rem}.flex{align-items:flex-start}}\n\u003c/style>\u003c/head>\u003cbody>\u003cmain>\n\u003cheader>\u003cdiv class=\"brand\">ASALLAM SENSEI ☆ CEREBROS FRITOS\u003c/div>\u003ch1>Competencias comportamentales\u003c/h1>\u003cp class=\"muted\">Formatos históricos · 12 ejercicios de familiarización\u003c/p>\u003cp>\u003cbutton type=\"button\" id=\"volverEstudioPGN\">← Volver a estudio\u003c/button>\u003c/p>\u003c/header>\n\u003csection class=\"panel\">\u003cp>\u003cstrong>Práctica complementaria.\u003c/strong> Basada en formatos documentados en concursos anteriores (2012–2013 y 2016). El formato de la convocatoria 2026 se confirmará con su guía oficial. No es un test psicométrico: no hay una personalidad «correcta» ni una nota oficial. Responda de acuerdo con su conducta real.\u003c/p>\u003c/section>\n\u003csection id=\"ejercicio\" class=\"panel\" aria-labelledby=\"enunciado\">\u003cdiv class=\"flex\">\u003cb id=\"avance\">\u003c/b>\u003cspan id=\"tipo\" class=\"muted\">\u003c/span>\u003c/div>\u003cprogress id=\"progreso\" max=\"12\" value=\"0\">\u003c/progress>\u003ch2 id=\"enunciado\" tabindex=\"-1\">\u003c/h2>\u003cp id=\"instruccion\">\u003c/p>\u003cdiv id=\"respuestas\">\u003c/div>\u003cp id=\"suma\" aria-live=\"polite\">\u003c/p>\u003cp id=\"error\" role=\"alert\">\u003c/p>\u003cbutton id=\"validar\" class=\"primary\">Comprobar formato\u003c/button>\u003cdiv id=\"feedback\" aria-live=\"polite\" hidden>\u003c/div>\u003cdiv class=\"flex\" style=\"margin-top:.8rem\">\u003cbutton id=\"anterior\">← Anterior\u003c/button>\u003cbutton id=\"siguiente\">Siguiente →\u003c/button>\u003c/div>\u003c/section>\n\u003csection id=\"final\" class=\"panel\" hidden>\u003ch2>Práctica completada\u003c/h2>\u003cp>Has comprobado el formato de los 12 ejercicios. No se calcula una calificación de aptitud. Lo importante es poder explicar qué conducta describe mejor tu experiencia laboral y reconocer las diferencias de alcance de cada competencia.\u003c/p>\u003cbutton id=\"repetir\" class=\"primary\">Repetir práctica\u003c/button> \u003cbutton type=\"button\" id=\"volverEstudioPGNFinal\">Volver al banco de preguntas\u003c/button>\u003c/section>\n\u003cfooter>Referencias: \u003ca href=\"https://www.procuraduria.gov.co/portal/media/docs/Guia_pruebas2.pdf#page=34\" target=\"_blank\" rel=\"noopener noreferrer\">Guía PGN 2012–2013\u003c/a> · \u003ca href=\"https://www.procuraduria.gov.co/portal/media/docs/Guia_pruebas2.pdf#page=37\" target=\"_blank\" rel=\"noopener noreferrer\">Afirmaciones negativas\u003c/a> · \u003ca href=\"https://www.procuraduria.gov.co/portal/media/docs/Tutela%20Jessica%20Baron%282%29.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">Ejemplo histórico documentado de 2016 (p. 4)\u003c/a> · \u003ca href=\"https://apps.procuraduria.gov.co/Normograma/compilacion/docs/resolucion_procuraduria_0076_2026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Convocatoria 2026\u003c/a>\u003cp>© Asallam Sensei ☆ Salón de Honor\u003c/p>\u003c/footer>\n\u003c/main>\u003cscript id=\"datos\" type=\"application/json\">[{\"competencia\":\"Responsabilidad con la organización · B\",\"pagina\":7,\"tipo\":\"positiva\",\"contexto\":\"En un equipo que atiende solicitudes recurrentes.\",\"frases\":[\"Busco que los cambios en el proceso ayuden también a las demás dependencias.\",\"Entrego con cuidado los casos a mi cargo y atiendo los problemas que me asignan.\"],\"reflexion\":\"Ambas conductas aportan. La primera enfatiza el objetivo común y la mejora institucional; la segunda se centra en las responsabilidades y necesidades que ya tiene la persona asignadas.\"},{\"competencia\":\"Cumplimiento de parámetros de trabajo · B\",\"pagina\":12,\"tipo\":\"negativa\",\"contexto\":\"Cuando cambian los criterios de dos procedimientos.\",\"frases\":[\"Mantengo las metas del equipo sin revisar los criterios de los procedimientos nuevos.\",\"Resuelvo las dudas solo en mis expedientes, aunque me corresponde actualizar las pautas del equipo.\"],\"reflexion\":\"La primera puede dejar vigentes metas incompatibles con las reglas actuales; la segunda deja al equipo sin una pauta común. El nivel de referencia exige trasladar los procedimientos a objetivos del equipo.\"},{\"competencia\":\"Investigación · B\",\"pagina\":25,\"tipo\":\"positiva\",\"contexto\":\"Al estudiar las causas de devoluciones.\",\"frases\":[\"Colaboro con las otras oficinas para diseñar una comparación que permita contrastar nuestras hipótesis.\",\"Aporto expedientes verificados y datos confiables a las investigaciones que realiza mi grupo.\"],\"reflexion\":\"La colaboración en el diseño metodológico se acerca al nivel B; aportar datos verificados es también valioso, pero apoya una investigación definida por otros.\"},{\"competencia\":\"Organización en el trabajo · B\",\"pagina\":28,\"tipo\":\"negativa\",\"contexto\":\"Ante un programa de visitas para el trimestre.\",\"frases\":[\"Fijo las fechas de las visitas antes de comprobar la disponibilidad de los recursos compartidos.\",\"Reservo recursos para las tareas inmediatas sin proyectar los vencimientos de las siguientes etapas.\"],\"reflexion\":\"Una conducta compromete fechas sin verificar recursos; la otra se limita al corto plazo. La programación de mediano plazo requiere anticipar cargas, tiempos y dependencias.\"},{\"competencia\":\"Orientación a resultados · A\",\"pagina\":29,\"tipo\":\"positiva\",\"contexto\":\"Cuando un programa ya cumple sus metas institucionales.\",\"frases\":[\"Aseguro el resultado previsto de mi área y preparo acciones para enfrentar obstáculos.\",\"Propongo mejorar el resultado institucional y concreto qué recursos y tiempos permitirían lograrlo.\"],\"reflexion\":\"Cumplir y superar objetivos de la dependencia aporta mucho. El nivel A se caracteriza además por impulsar metas institucionales que vayan más allá de las previstas y comprometer capacidad para alcanzarlas.\"},{\"competencia\":\"Pensamiento conceptual · A\",\"pagina\":35,\"tipo\":\"negativa\",\"contexto\":\"Cuando varias oficinas interpretan de manera distinta un mismo indicador.\",\"frases\":[\"Unifico los totales sin examinar si cada oficina está midiendo el mismo fenómeno.\",\"Cuando me piden una directriz común, describo las diferencias sin proponer criterios para resolverlas.\"],\"reflexion\":\"La primera omite una diferencia de significado; la segunda identifica el problema, pero no fija una directriz. El nivel A combina análisis riguroso y orientación conceptual.\"},{\"competencia\":\"Responsabilidad con la organización · B\",\"pagina\":7,\"tipo\":\"reparto\",\"contexto\":\"El equipo cumple sus tiempos, pero otras áreas vuelven a solicitar información que ya existe. ¿Cómo suele actuar usted ante un problema de este tipo?\",\"frases\":[\"Apoyo al grupo que tiene el mayor número de solicitudes pendientes.\",\"Propongo al responsable un mecanismo compartido para evitar solicitudes repetidas.\",\"Reviso que mis entregas sean completas y comunico los hallazgos del periodo.\"],\"reflexion\":\"El apoyo inmediato alivia la situación; el mecanismo compartido apunta a mejorar sostenidamente el proceso; la revisión propia fortalece la calidad. La segunda conducta ilustra más directamente la mejora institucional de nivel B.\"},{\"competencia\":\"Cumplimiento de parámetros de trabajo · B\",\"pagina\":12,\"tipo\":\"reparto\",\"contexto\":\"Una instrucción interna cambia el control de un producto del equipo. ¿Cómo suele afrontar esta modificación?\",\"frases\":[\"Ajusto las pautas y objetivos del equipo para que incorporen el procedimiento actualizado.\",\"Reviso personalmente los primeros productos y comunico los hallazgos al responsable.\",\"Organizo las actividades propias según la nueva instrucción y verifico mis entregas.\"],\"reflexion\":\"Actualizar instrucciones y objetivos de equipo expresa integración de los procedimientos. Revisar productos y ajustar tareas personales son conductas útiles de supervisión y ejecución, pero de alcance distinto.\"},{\"competencia\":\"Investigación · B\",\"pagina\":25,\"tipo\":\"reparto\",\"contexto\":\"Una entidad universitaria propone estudiar barreras de atención. ¿Cómo participaría normalmente?\",\"frases\":[\"Aporto registros confiables y referencias que ayuden a delimitar el problema.\",\"Coordino encuentros para conocer experiencias de estudios realizados en otras ciudades.\",\"Trabajo con el equipo universitario en el diseño, los métodos y la comprobación del instrumento.\"],\"reflexion\":\"Los antecedentes y datos son necesarios; el intercambio facilita el aprendizaje. Diseñar conjuntamente el estudio y probar su instrumento se ajusta especialmente a la competencia Investigación B.\"},{\"competencia\":\"Organización en el trabajo · B\",\"pagina\":28,\"tipo\":\"reparto\",\"contexto\":\"Tiene tres actividades de un proyecto trimestral que comparten personal y sala de revisión. ¿Cuál podría describir mejor su forma habitual de actuar?\",\"frases\":[\"Estimo cargas, proyecto hitos y reservo los recursos según la secuencia requerida.\",\"Coordino reuniones frecuentes para comprobar avances y resolver dificultades del grupo.\",\"Utilizo un procedimiento uniforme para realizar con eficiencia mis tareas asignadas.\"],\"reflexion\":\"Las tres conductas ilustran planificación, coordinación o ejecución. La estimación anticipada de carga y recursos corresponde más directamente a la programación de mediano plazo de nivel B.\"},{\"competencia\":\"Orientación a resultados · A\",\"pagina\":29,\"tipo\":\"reparto\",\"contexto\":\"La entidad ya alcanzó su meta anual de oportunidad en respuestas. ¿Cómo contribuiría habitualmente al siguiente periodo?\",\"frases\":[\"Organizo el trabajo del equipo para superar la meta asignada a nuestra dependencia.\",\"Fijo una propuesta institucional más exigente y comprometo horas y recursos para concretarla.\",\"Apoyo a los compañeros que necesitan terminar las tareas previstas para el periodo.\"],\"reflexion\":\"Mejorar la meta de la dependencia, impulsar una meta institucional superior y ayudar al grupo son conductas de diferente alcance. El nivel A supone fijar resultados institucionales desafiantes y comprometer capacidad.\"},{\"competencia\":\"Pensamiento conceptual · A\",\"pagina\":35,\"tipo\":\"reparto\",\"contexto\":\"Distintas áreas usan una misma palabra para referirse a resultados diferentes. ¿Cómo suele abordar esta situación?\",\"frases\":[\"Contrasto la información primaria y secundaria y explico las diferencias a mis compañeros.\",\"Clasifico los reportes según cada definición y verifico que no existan errores de registro.\",\"Aclaro los conceptos implicados y formulo criterios comunes para interpretar situaciones complejas.\"],\"reflexion\":\"Las tres conductas son razonables. El análisis de fuentes y la clasificación aportan claridad; formular una directriz común a partir de conceptos rigurosos es la característica más cercana al nivel A.\"}]\u003c/script>\n\u003cscript>\n\"use strict\";\nconst bank=JSON.parse(document.getElementById(\"datos\").textContent);\nconst source=\"https://www.procuraduria.gov.co/portal/media/docs/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf\";\nconst $=id=>document.getElementById(id), states=bank.map(()=>({values:null,checked:false}));let at=0;\nconst combos=[[3,0],[0,3],[2,1],[1,2]];\nfunction put(parent,tag,txt){const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;parent.appendChild(e);return e}\nfunction changed(){states[at].checked=false;$(\"feedback\").hidden=true;$(\"error\").textContent=\"\";$(\"siguiente\").disabled=true;updateSum();updateProgress()}\nfunction updateProgress(){$(\"progreso\").value=states.filter(s=>s.checked).length}\nfunction updateSum(){let v=states[at].values;if(bank[at].tipo===\"reparto\"){$(\"suma\").textContent=v&&v.every(n=>n!==null)?\"Total asignado: \"+v.reduce((a,b)=>a+b,0)+\" de 10\":\"Asigne un valor a cada una de las tres actuaciones, aun cuando sea cero.\"}else $(\"suma\").textContent=\"\"}\nfunction showFeedback(){const q=bank[at],box=$(\"feedback\");box.replaceChildren();put(box,\"strong\",\"Formato válido. Reflexión sobre la competencia\");put(box,\"p\",q.reflexion);const a=put(box,\"a\",q.competencia+\" · p. \"+q.pagina);a.href=source+\"#page=\"+q.pagina;a.target=\"_blank\";a.rel=\"noopener noreferrer\";box.hidden=false;}\nfunction render(){const q=bank[at],s=states[at];$(\"ejercicio\").hidden=false;$(\"final\").hidden=true;$(\"avance\").textContent=\"Ejercicio \"+(at+1)+\" de \"+bank.length;\n $(\"tipo\").textContent=q.tipo===\"reparto\"?\"Distribución de 10 puntos · 2016\":q.tipo===\"positiva\"?\"Comparación positiva · 2012–2013\":\"Comparación negativa · 2012–2013\";\n $(\"enunciado\").textContent=q.contexto;$(\"instruccion\").textContent=q.tipo===\"reparto\"?\"Distribuya 10 puntos entre las tres actuaciones conforme a su forma habitual de actuar. Marque un valor en cada fila, incluido 0 si corresponde.\":q.tipo===\"positiva\"?\"Compare las afirmaciones. El valor más alto indica aquella con la que se identifica más. Los dos valores deben sumar 3.\":\"Compare las afirmaciones negativas. El valor más alto indica aquella con la que se identifica menos. Los dos valores deben sumar 3.\";\n const box=$(\"respuestas\");box.replaceChildren();const wrap=put(box,\"div\");wrap.className=\"scroll\";const table=put(wrap,\"table\");const head=table.createTHead().insertRow(),body=table.createTBody();function th(row,txt,scope){let e=put(row,\"th\",txt);e.scope=scope;return e}\n if(q.tipo===\"reparto\"){th(head,\"Actuación\",\"col\");th(head,\"Puntos (0–10)\",\"col\");if(!s.values)s.values=[null,null,null];q.frases.forEach((x,i)=>{let row=body.insertRow();th(row,String.fromCharCode(65+i)+\". \"+x,\"row\");let cell=row.insertCell(),sel=put(cell,\"select\");sel.setAttribute(\"aria-label\",\"Puntos de la actuación \"+String.fromCharCode(65+i));let op=put(sel,\"option\",\"Elegir\");op.value=\"\";for(let n=0;n\u003c=10;n++){let op=put(sel,\"option\",String(n));op.value=String(n)}sel.value=s.values[i]===null?\"\":String(s.values[i]);sel.onchange=()=>{s.values[i]=sel.value===\"\"?null:Number(sel.value);changed()}})}\n else{th(head,\"Izquierda\",\"col\");th(head,\"Derecha\",\"col\");let row=body.insertRow();q.frases.forEach(x=>put(row,\"td\",x));const group=put(box,\"div\");group.setAttribute(\"role\",\"radiogroup\");group.setAttribute(\"aria-label\",\"Elija el par de valores\");combos.forEach((c,i)=>{let label=put(group,\"label\");label.className=\"option\";let input=put(label,\"input\");input.type=\"radio\";input.name=\"par\";input.value=String(i);input.checked=s.values===i;put(label,\"span\",String.fromCharCode(65+i)+\". Izquierda: \"+c[0]+\" · Derecha: \"+c[1]);input.onchange=()=>{s.values=i;changed()}})}\n $(\"error\").textContent=\"\";$(\"feedback\").hidden=true;if(s.checked)showFeedback();$(\"anterior\").disabled=at===0;$(\"siguiente\").disabled=!s.checked;$(\"siguiente\").textContent=at===bank.length-1?\"Finalizar\":\"Siguiente →\";updateSum();updateProgress();}\n$(\"validar\").onclick=()=>{const s=states[at],q=bank[at];let valid=q.tipo===\"reparto\"?Array.isArray(s.values)&&s.values.length===3&&s.values.every(n=>Number.isInteger(n)&&n>=0&&n\u003c=10)&&s.values.reduce((a,b)=>a+b,0)===10:Number.isInteger(s.values)&&s.values>=0&&s.values\u003ccombos.length;if(!valid){$(\"error\").textContent=q.tipo===\"reparto\"?\"Seleccione un número en las tres filas. La suma debe ser exactamente 10.\":\"Seleccione una de las cuatro distribuciones.\";return} s.checked=true;$(\"error\").textContent=\"\";showFeedback();$(\"siguiente\").disabled=false;updateProgress()};\n$(\"anterior\").onclick=()=>{if(at>0){at--;render();$(\"enunciado\").focus()}};\n$(\"siguiente\").onclick=()=>{if(!states[at].checked)return;if(at\u003cbank.length-1){at++;render();$(\"enunciado\").focus()}else{const pendiente=states.findIndex(s=>!s.checked);if(pendiente>=0){at=pendiente;render();$(\"enunciado\").focus()}else{$(\"ejercicio\").hidden=true;$(\"final\").hidden=false}}};\n$(\"volverEstudioPGN\").onclick=()=>parent.cerrarFormatosPGN();$(\"volverEstudioPGNFinal\").onclick=()=>parent.cerrarFormatosPGN();$(\"repetir\").onclick=()=>{states.forEach(s=>{s.values=null;s.checked=false});at=0;render()};render();\n\u003c/script>\u003c/body>\u003c/html>"</script>
 <script>
-let tituloAntesFormatosPGN = "";
-let focoAntesFormatosPGN = null;
-let overflowAntesFormatosPGN = "";
-function abrirFormatosPGN(){
-  if(!accesoActual?.comportamental || modoExamen || modoRepaso || document.getElementById("vistaLogica")) return;
-  let marco=document.getElementById("vistaFormatosPGN");
-  if(marco && !marco.hidden) return;
-  tituloAntesFormatosPGN=document.title;
-  focoAntesFormatosPGN=document.activeElement;
-  overflowAntesFormatosPGN=document.body.style.overflow;
-  if(!marco){
-    marco=document.createElement("iframe");
-    marco.id="vistaFormatosPGN";
-    marco.title="Competencias comportamentales · Formatos históricos";
-    marco.style.cssText="position:fixed;inset:0;width:100%;height:100vh;height:100dvh;border:0;background:#101321;z-index:10000";
-    marco.srcdoc=JSON.parse(document.getElementById("plantillaFormatosPGN").textContent);
-    document.body.appendChild(marco);
-  }
-  document.getElementById("contenedorSimulacros").inert=true;
-  document.body.style.overflow="hidden";
-  marco.hidden=false;
-  marco.style.display="block";
-  document.title="Procuraduría · Formatos históricos";
-  marco.focus();
-}
-function cerrarFormatosPGN(){
-  const marco=document.getElementById("vistaFormatosPGN");
-  if(!marco || marco.hidden) return;
-  marco.hidden=true;
-  marco.style.display="none";
-  document.getElementById("contenedorSimulacros").inert=false;
-  document.body.style.overflow=overflowAntesFormatosPGN;
-  document.title=tituloAntesFormatosPGN;
-  if(focoAntesFormatosPGN?.isConnected) focoAntesFormatosPGN.focus();
-}
 function abrirLogica(modo){
   const marco = document.createElement("iframe");
   marco.id = "vistaLogica";
@@ -817,6 +785,7 @@ let intervaloReloj = null;
 let claveAccesoActual = null;
 const PREFIJO_PROGRESO = "asallam_simulacro_progreso_v1:";
 let copiaProgresoGuardada = null;
+let repartosPGN = {};
 let progresoEnConflicto = false;
 
 function esBancoProcuraduria(){
@@ -861,6 +830,7 @@ function guardarProgreso(avisar = false){
     respuestasUsuario,
     preguntasValidadas,
     ordenOpciones,
+    ...(accesoActual?.comportamental ? {repartosPGN} : {}),
     modoExamen,
     examenFinalizado,
     entregaPorTiempo,
@@ -930,8 +900,8 @@ const ACCESOS = {
   "licencias1076_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Decreto 1076 de 2015 · Estudio","subtitulo":"3PU-17 · Arts. 2.2.2.3.2.2 y 2.2.2.3.2.3 · Autoridades competentes en licenciamiento · 20 preguntas","archivo":"data/simulacro_pgn_licencias1076_20.json","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=78153","comportamental":false},
   "disciplinario1952": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Ley 1952 de 2019","subtitulo":"3PU-17 · Arts. 12, 38–39 y 86 · Código General Disciplinario · 20 preguntas","archivo":"data/simulacro_pgn_disciplinario1952_20.json","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm","comportamental":false},
   "disciplinario1952_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Ley 1952 de 2019 · Estudio","subtitulo":"3PU-17 · Arts. 12, 38–39 y 86 · Código General Disciplinario · 20 preguntas","archivo":"data/simulacro_pgn_disciplinario1952_20.json","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm","comportamental":false},
-  "competenciaspgn": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Competencias comportamentales","subtitulo":"3PU-17 · Diccionario de la Procuraduría · Seis competencias del cargo · 30 preguntas","archivo":"data/simulacro_pgn_competenciaspgn_30_v5.json","revisionBanco":"2026-12-28-v5","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/portal/media/file/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf","comportamental":true},
-  "competenciaspgn_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Competencias comportamentales · Estudio","subtitulo":"3PU-17 · Diccionario de la Procuraduría · Seis competencias del cargo · 30 preguntas","archivo":"data/simulacro_pgn_competenciaspgn_30_v5.json","revisionBanco":"2026-12-28-v5","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/portal/media/file/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf","comportamental":true},
+  "competenciaspgn": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Competencias comportamentales","subtitulo":"3PU-17 · Diccionario de la Procuraduría · Seis competencias del cargo · 50 ejercicios","archivo":"data/simulacro_pgn_competenciaspgn_50_v6.json","revisionBanco":"2026-12-28-v6","ordenAleatorio":true,"modoExamen":true,"minutos":50,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/portal/media/file/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf","comportamental":true},
+  "competenciaspgn_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Competencias comportamentales · Estudio","subtitulo":"3PU-17 · Diccionario de la Procuraduría · Seis competencias del cargo · 50 ejercicios","archivo":"data/simulacro_pgn_competenciaspgn_50_v6.json","revisionBanco":"2026-12-28-v6","ordenAleatorio":true,"modoExamen":false,"minutos":50,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/portal/media/file/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf","comportamental":true},
 
 
   "constitucion": {
@@ -1448,6 +1418,34 @@ function cargarSimulacro(archivo, ordenAleatorio = true){
     });
 }
 
+function esAutoPGN(p){
+  return p?.tipo_pregunta==="auto_pares" || p?.tipo_pregunta==="auto_reparto";
+}
+function instruccionesAutoPGN(p){
+  if(p.tipo_pregunta==="auto_reparto") return "Formato histórico 2016. Distribuye exactamente 10 puntos entre las tres actuaciones según tu conducta real. Selecciona un valor en cada fila, incluso 0.";
+  return "Formato histórico 2012–2013. " + (p.sentido==="negativa" ? "Mayor valor para la afirmación negativa con la que menos te identificas." : "Mayor valor para la afirmación con la que más te identificas.") + " Los dos valores deben sumar 3.";
+}
+function repartoValidoPGN(v){
+  return Array.isArray(v) && v.length===3 && v.every(n=>Number.isInteger(n)&&n>=0&&n<=10) && v.reduce((a,b)=>a+b,0)===10;
+}
+function autoRespondidaPGN(p,valor){
+  if(p.tipo_pregunta==="auto_pares") return typeof valor==="string" && Object.hasOwn(p.opciones,valor);
+  if(p.tipo_pregunta==="auto_reparto"){
+    if(typeof valor!=="string" || !/^\d{1,2}\|\d{1,2}\|\d{1,2}$/.test(valor)) return false;
+    return repartoValidoPGN(valor.split("|").map(Number));
+  }
+  return false;
+}
+function autoPreguntaValidaPGN(p){
+  if(!accesoActual?.comportamental || typeof p.formato_historico!=="string") return false;
+  const keys=Object.keys(p.opciones).sort().join("");
+  return p.tipo_pregunta==="auto_reparto" ? keys==="abc" : keys==="abcd" && ["positiva","negativa"].includes(p.sentido) && p.tabla?.encabezados?.length===2 && p.tabla?.filas?.length===1;
+}
+function descripcionAutoPGN(p,valor){
+  if(!autoRespondidaPGN(p,valor)) return "Sin responder";
+  if(p.tipo_pregunta==="auto_pares") return p.opciones[valor];
+  return Object.keys(p.opciones).sort().map((k,i)=>k.toUpperCase()+": "+valor.split("|")[i]+" puntos — "+p.opciones[k]).join(" · ");
+}
 function tablaPGNValida(t){
   if(t == null) return true;
   return typeof t.titulo === "string" && t.titulo.trim() && Array.isArray(t.encabezados) &&
@@ -1472,7 +1470,7 @@ function prepararPreguntas(data, ordenAleatorio){
   data.forEach((p, i) => {
     if(!p || p.id == null || ids.has(p.id) || typeof p.pregunta !== "string" || !p.pregunta.trim()
       || !p.opciones || typeof p.opciones !== "object" || Array.isArray(p.opciones)
-      || !Object.hasOwn(p.opciones, String(p.respuesta).toLowerCase())
+      || (esAutoPGN(p) ? !autoPreguntaValidaPGN(p) : !Object.hasOwn(p.opciones, String(p.respuesta).toLowerCase()))
       || Object.values(p.opciones).some(op => typeof op !== "string" || !op.trim()) || !tablaPGNValida(p.tabla)){
       throw new Error(`Revisa la estructura de la pregunta ${i + 1}.`);
     }
@@ -1494,6 +1492,7 @@ function prepararPreguntas(data, ordenAleatorio){
     respuestasUsuario = progreso.respuestasUsuario || {};
     preguntasValidadas = progreso.preguntasValidadas || {};
     ordenOpciones = progreso.ordenOpciones || {};
+    repartosPGN = accesoActual?.comportamental ? (progreso.repartosPGN || {}) : {};
     modoExamen = progreso.modoExamen === true;
     examenFinalizado = progreso.examenFinalizado === true;
     entregaPorTiempo = progreso.entregaPorTiempo === true;
@@ -1596,10 +1595,10 @@ function configurarModo(){
   if(accesoActual?.esPGNTematico){
     aviso.classList.remove("hidden");
     aviso.innerText = (modoExamen
-      ? "Examen de práctica de 30 minutos. Puedes omitir, volver y cambiar respuestas. Las explicaciones aparecen al entregar. "
-      : "Estudio sin límite de tiempo. Elige una opción y pulsa Comprobar para leer la explicación. ")
+      ? `Examen de práctica de ${accesoActual.minutos || 30} minutos. Puedes omitir, volver y cambiar respuestas. Las explicaciones aparecen al entregar. `
+      : "Estudio sin límite de tiempo. Responde y pulsa Comprobar para leer la explicación. ")
       + (accesoActual.comportamental
-        ? "Casos orientativos para reconocer conductas del perfil; no replican la prueba oficial ni su escala de calificación. En una prueba de autoevaluación, responde de acuerdo con tu comportamiento real."
+        ? "Casos de aplicación y formatos históricos mezclados. La nota considera solo las preguntas objetivas; en autodescripción se verifica el formato, no tu personalidad. Responde según tu conducta real. Práctica no oficial."
         : "Material de práctica no oficial. Cada explicación indica su referencia normativa.");
     if(!modoExamen && !modoRepaso){
       const enlace = document.createElement("a");
@@ -1608,13 +1607,6 @@ function configurarModo(){
       enlace.rel = "noopener noreferrer";
       enlace.textContent = "Consulta la fuente oficial";
       aviso.append(document.createTextNode(" "), enlace);
-      if(accesoActual.comportamental){
-        const formato=document.createElement("a");
-        formato.href="#formatos-pgn";
-        formato.textContent="Practicar formatos históricos";
-        formato.addEventListener("click",event=>{event.preventDefault();abrirFormatosPGN();});
-        aviso.append(document.createTextNode(" · "),formato);
-      }
     }
   }
   if(modoRepaso){
@@ -1680,7 +1672,7 @@ function confirmarEntrega(){
   if(!preguntas.length || !comprobarTiempo()) return;
   const omitidas = preguntas.length - Object.keys(respuestasUsuario).length;
   const mensaje = omitidas
-    ? `Tienes ${omitidas} pregunta(s) sin responder. No sumarán aciertos. ¿Quieres entregar el examen?`
+    ? `Tienes ${omitidas} pregunta(s) sin responder. ${accesoActual?.comportamental ? "Los repartos incompletos quedan sin responder." : "No sumarán aciertos."} ¿Quieres entregar el examen?`
     : "¿Entregar el examen y ver los resultados? Ya no podrás cambiar tus respuestas.";
   if(window.confirm(mensaje)) terminarSimulacro();
 }
@@ -1707,6 +1699,7 @@ function renderPregunta(){
 
 
   document.getElementById("tipoPreguntaLabel").innerText =
+    esAutoPGN(p) ? (p.tipo_pregunta==="auto_reparto" ? "Reparto de puntos" : "Comparación de afirmaciones") :
     p.tipo_pregunta === "juicio_situacional"
       ? "Analiza el caso y selecciona la mejor respuesta"
       : p.tipo_pregunta === "verdadero_falso"
@@ -1724,7 +1717,7 @@ function renderPregunta(){
     `Pregunta ${indiceActual + 1} de ${preguntas.length}`;
 
   document.getElementById("pregunta").innerText =
-    p.pregunta || "Pregunta sin texto.";
+    (p.pregunta || "Pregunta sin texto.") + (esAutoPGN(p) ? " " + instruccionesAutoPGN(p) : "");
 
   const tablaBox = document.getElementById("tablaPregunta");
   tablaBox.replaceChildren();
@@ -1734,9 +1727,12 @@ function renderPregunta(){
   const opcionesBox = document.getElementById("opciones");
   opcionesBox.innerHTML = "";
 
+  if(p.tipo_pregunta==="auto_reparto"){
+    renderRepartoPGN(p,opcionesBox);
+  }else{
   let clavesOpciones = Object.keys(p.opciones || {});
   
-  if(p.tipo_pregunta !== "verdadero_falso"){
+  if(p.tipo_pregunta !== "verdadero_falso" && !esAutoPGN(p)){
     if(!ordenOpciones[indiceActual]) ordenOpciones[indiceActual] = fisherYates([...clavesOpciones]);
     clavesOpciones = ordenOpciones[indiceActual];
   }
@@ -1775,6 +1771,7 @@ clavesOpciones.forEach((letra, indice) => {
   
     opcionesBox.appendChild(btn);
   });
+  }
 
   const validada = preguntasValidadas[indiceActual] === true;
 
@@ -1804,6 +1801,39 @@ clavesOpciones.forEach((letra, indice) => {
   guardarProgreso();
 }
 
+function renderRepartoPGN(p,box){
+  const i=indiceActual;
+  let v=repartosPGN[i];
+  if(!Array.isArray(v) || v.length!==3) v=autoRespondidaPGN(p,respuestasUsuario[i]) ? respuestasUsuario[i].split("|").map(Number) : [null,null,null];
+  repartosPGN[i]=v;
+  const cont=document.createElement("div");cont.className="tabla-pgn";
+  const table=document.createElement("table"), head=table.createTHead().insertRow(), body=table.createTBody();
+  ["Actuación","Puntos (0–10)"].forEach(x=>{const th=document.createElement("th");th.scope="col";th.textContent=x;head.appendChild(th);});
+  const total=document.createElement("p");total.className="instrucciones";total.setAttribute("aria-live","polite");
+  function actualizarSuma(){
+    const completos=v.every(n=>Number.isInteger(n)&&n>=0&&n<=10);
+    total.textContent=completos ? `Total asignado: ${v.reduce((a,b)=>a+b,0)} de 10` : "Selecciona un valor en las tres filas, incluso cero.";
+    total.classList.toggle("reparto-valido",repartoValidoPGN(v));
+  }
+  Object.keys(p.opciones).sort().forEach((k,j)=>{
+    const tr=body.insertRow(),th=document.createElement("th");th.scope="row";
+    th.textContent=k.toUpperCase()+". "+p.opciones[k];tr.appendChild(th);
+    const sel=document.createElement("select");sel.className="puntos-pgn";sel.setAttribute("aria-label","Puntos de la actuación "+k.toUpperCase());
+    const reserva=document.createElement("option");reserva.value="";reserva.textContent="Elegir";sel.appendChild(reserva);
+    for(let n=0;n<=10;n++){const op=document.createElement("option");op.value=String(n);op.textContent=String(n);sel.appendChild(op);}
+    sel.value=Number.isInteger(v[j]) ? String(v[j]) : "";
+    sel.disabled=!modoExamen && preguntasValidadas[i]===true;
+    sel.onchange=()=>{
+      if(i!==indiceActual || !comprobarTiempo() || (!modoExamen && preguntasValidadas[i])) return;
+      v[j]=sel.value==="" ? null : Number(sel.value);
+      if(repartoValidoPGN(v)) respuestasUsuario[i]=v.join("|"); else delete respuestasUsuario[i];
+      actualizarSuma();
+      document.getElementById("btnResponder").disabled=modoExamen || !respuestasUsuario[i];
+      actualizarPanel();actualizarProgreso();actualizarMapa();guardarProgreso();
+    };tr.insertCell().appendChild(sel);
+  });
+  cont.appendChild(table);box.append(cont,total);actualizarSuma();
+}
 function seleccionarRespuesta(letra){
   if(!preguntas.length || !comprobarTiempo() || (!modoExamen && preguntasValidadas[indiceActual])) return;
   respuestasUsuario[indiceActual] = letra;
@@ -1828,7 +1858,7 @@ function validarRespuesta(){
 
   const seleccion = respuestasUsuario[indiceActual];
 
-  if(!seleccion) return;
+  if(!seleccion || (esAutoPGN(preguntas[indiceActual]) && !autoRespondidaPGN(preguntas[indiceActual],seleccion))) return;
 
   preguntasValidadas[indiceActual] = true;
 
@@ -1845,6 +1875,24 @@ function mostrarCorreccion(conSonido = false){
   if(modoExamen && !examenFinalizado) return;
   const p = preguntas[indiceActual];
   const seleccion = respuestasUsuario[indiceActual];
+  if(esAutoPGN(p)){
+    const feedback=document.getElementById("feedback");
+    feedback.classList.remove("correcto","incorrecto");
+    feedback.classList.add("visible","formato-pgn");
+    document.getElementById("feedbackTitulo").innerText="Formato válido · reflexión sin calificación";
+    const explicacion=document.getElementById("explicacion");
+    explicacion.innerText=p.explicacion || "";
+    if(p.fuente_conceptual){
+      const a=document.createElement("a");a.href=p.fuente_conceptual;a.target="_blank";a.rel="noopener noreferrer";a.textContent=p.referencia_normativa;
+      const nota=document.createElement("span");nota.style.display="block";nota.append("Referencia: ",a);explicacion.append(nota);
+    }
+    if(p.fuente_formato && /^https?:\/\//.test(p.fuente_formato)){
+      const a=document.createElement("a");a.href=p.fuente_formato;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Referencia del formato histórico";
+      explicacion.append(document.createElement("br"),a);
+    }
+    document.querySelectorAll("#opciones button,#opciones select").forEach(el=>el.disabled=true);
+    return;
+  }
   const correcta = String(p.respuesta).toLowerCase();
   const acierto = seleccion === correcta;
   document.querySelectorAll(".opcion").forEach(btn => {
@@ -1854,6 +1902,7 @@ function mostrarCorreccion(conSonido = false){
   });
   const feedback = document.getElementById("feedback");
   feedback.classList.add("visible");
+  feedback.classList.remove("formato-pgn");
   feedback.classList.toggle("correcto", acierto);
   feedback.classList.toggle("incorrecto", !acierto);
   document.getElementById("feedbackTitulo").innerText = `${acierto ? "Correcto" : "Incorrecto"}. Respuesta: ${p.opciones[correcta]}`;
@@ -1881,7 +1930,8 @@ function ocultarFeedback(){
   feedback.classList.remove(
     "visible",
     "correcto",
-    "incorrecto"
+    "incorrecto",
+    "formato-pgn"
   );
 
   document.getElementById("feedbackTitulo").innerText = "";
@@ -1917,22 +1967,29 @@ function actualizarProgreso(){
 }
 
 function calcularStats(){
-  let aciertos = 0, errores = 0, respondidas = 0, omitidas = 0;
-  const temas = {};
-  preguntas.forEach((p,i) => {
+  let aciertos=0, errores=0, respondidas=0, omitidas=0, formatosRespondidos=0, objetivasRespondidas=0;
+  const temas={};
+  const formatos=preguntas.filter(esAutoPGN).length, objetivas=preguntas.length-formatos;
+  preguntas.forEach((p,i)=>{
     if(!examenFinalizado && !preguntasValidadas[i]) return;
-    const seleccion = respuestasUsuario[i];
-    const tema = p.tema || "General";
-    temas[tema] ||= { total:0, correctas:0 };
+    const seleccion=respuestasUsuario[i];
+    if(esAutoPGN(p)){
+      if(autoRespondidaPGN(p,seleccion)){respondidas++;formatosRespondidos++;}else omitidas++;
+      return;
+    }
+    let tema=p.tema || "General";
+    if(accesoActual?.comportamental){
+      tema=tema.split(" · ")[0].replace(/^Organización del trabajo$/,"Organización en el trabajo");
+    }
+    temas[tema] ||= {total:0,correctas:0};
     temas[tema].total++;
-    if(!seleccion){ omitidas++; return; }
-    respondidas++;
-    if(seleccion === String(p.respuesta).toLowerCase()){
-      aciertos++;
-      temas[tema].correctas++;
+    if(!seleccion){omitidas++;return;}
+    respondidas++;objetivasRespondidas++;
+    if(seleccion===String(p.respuesta).toLowerCase()){
+      aciertos++;temas[tema].correctas++;
     }else errores++;
   });
-  return { aciertos, errores, respondidas, omitidas, temas };
+  return {aciertos,errores,respondidas,omitidas,temas,formatos,formatosRespondidos,objetivas,objetivasRespondidas};
 }
 
 function actualizarPanel(){
@@ -1950,13 +2007,9 @@ function actualizarPanel(){
   document.getElementById("errores").innerText = s.errores;
   document.getElementById("respondidas").innerText = s.respondidas;
 
-  const precision =
-    (examenFinalizado ? preguntas.length : s.respondidas)
-      ? Math.round(s.aciertos / (examenFinalizado ? preguntas.length : s.respondidas) * 100)
-      : 0;
-
-  document.getElementById("precision").innerText =
-    precision + "%";
+  const denominador=examenFinalizado ? s.objetivas : s.objetivasRespondidas;
+  const precision=denominador ? Math.round(s.aciertos/denominador*100) : 0;
+  document.getElementById("precision").innerText=s.formatos && !denominador ? "—" : precision+"%";
 
   const box = document.getElementById("resultadosTemas");
   const nombres = Object.keys(s.temas);
@@ -1994,10 +2047,7 @@ function terminarSimulacro(tiempoAgotado = false){
 
   const s = calcularStats();
 
-  const precision =
-    preguntas.length
-      ? Math.round((s.aciertos / preguntas.length) * 100)
-      : 0;
+  const precision=s.objetivas ? Math.round(s.aciertos/s.objetivas*100) : 0;
 
   document.getElementById("zonaExamen").classList.add("hidden");
   document.getElementById("resultadoFinal").classList.add("visible");
@@ -2043,7 +2093,8 @@ function terminarSimulacro(tiempoAgotado = false){
   
   if(accesoActual?.esPGNTematico){
     document.getElementById("mensajeFinal").innerText =
-      `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. Resultado de práctica, no puntaje oficial.`;
+      s.formatos ? `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${s.objetivas} preguntas objetivas · ${s.errores} errores · ${s.objetivas-s.objetivasRespondidas} objetivas sin responder. Formatos de autodescripción: ${s.formatosRespondidos}/${s.formatos} completados, sin nota. Resultado de práctica, no puntaje oficial.`
+      : `${tiempoAgotado ? "Tiempo agotado. " : ""}${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores · ${s.omitidas} sin responder. Resultado de práctica, no puntaje oficial.`;
   }
   if(modoRepaso){
     document.getElementById("mensajeFinal").innerText = `Repaso completado: ${s.aciertos} aciertos de ${preguntas.length} · ${s.errores} errores. Este resultado corresponde solo a esta ronda y no cambia tu resultado inicial. ${s.errores ? "Puedes volver a practicar los errores de esta ronda." : "Has resuelto correctamente todos los fallos de esta ronda."}`;
@@ -2056,7 +2107,7 @@ function terminarSimulacro(tiempoAgotado = false){
 function indicesFallados(){
   return preguntas.reduce((indices,p,i) => {
     const elegida = respuestasUsuario[i];
-    if(elegida && elegida !== String(p.respuesta).toLowerCase()) indices.push(i);
+    if(!esAutoPGN(p) && elegida && elegida !== String(p.respuesta).toLowerCase()) indices.push(i);
     return indices;
   }, []);
 }
@@ -2088,6 +2139,7 @@ function iniciarRepasoFallos(){
     sesionInicialRepaso = {
       preguntas: [...preguntas],
       respuestas: {...respuestasUsuario},
+      repartos: {...repartosPGN},
       validadas: {...preguntasValidadas},
       opciones: Object.fromEntries(Object.entries(ordenOpciones).map(([i,orden]) => [i,[...orden]])),
       indice: indiceActual,
@@ -2109,6 +2161,7 @@ function volverResultadoInicial(){
   clearInterval(intervaloReloj);
   preguntas = [...inicial.preguntas];
   respuestasUsuario = {...inicial.respuestas};
+  repartosPGN = {...(inicial.repartos || {})};
   preguntasValidadas = {...inicial.validadas};
   ordenOpciones = Object.fromEntries(Object.entries(inicial.opciones).map(([i,orden]) => [i,[...orden]]));
   indiceActual = inicial.indice;
@@ -2150,14 +2203,16 @@ function mostrarRevision(){
   }
   preguntas.forEach((p,i) => {
     const elegida = respuestasUsuario[i];
-    const correcta = String(p.respuesta).toLowerCase();
-    const bien = elegida === correcta;
-    const details = document.createElement("details");
-    const summary = document.createElement("summary");
-    summary.className = bien ? "estado-bien" : "estado-mal";
-    summary.innerText = `${i+1}. ${bien ? "Correcta" : elegida ? "Incorrecta" : "Sin responder"} · ${p.tema || "General"}`;
+    const auto=esAutoPGN(p), correcta=String(p.respuesta).toLowerCase();
+    const bien=!auto && elegida===correcta;
+    const valido=auto && autoRespondidaPGN(p,elegida);
+    const details=document.createElement("details");
+    const summary=document.createElement("summary");
+    summary.className=auto ? "estado-formato" : bien ? "estado-bien" : "estado-mal";
+    summary.innerText=`${i+1}. ${auto ? (valido ? "Formato válido · sin nota" : "Sin responder · formato histórico") : bien ? "Correcta" : elegida ? "Incorrecta" : "Sin responder"} · ${p.tema || "General"}`;
     details.appendChild(summary);
-    const lineas = [p.pregunta, `Tu respuesta: ${elegida ? p.opciones[elegida] : "Sin responder"}`, `Respuesta correcta: ${p.opciones[correcta]}`, p.explicacion || "Sin explicación disponible."];
+    const lineas=auto ? [p.pregunta+" "+instruccionesAutoPGN(p), "Tu selección: "+descripcionAutoPGN(p,elegida), "Reflexión: "+(p.explicacion || "")]
+      : [p.pregunta, `Tu respuesta: ${elegida ? p.opciones[elegida] : "Sin responder"}`, `Respuesta correcta: ${p.opciones[correcta]}`, p.explicacion || "Sin explicación disponible."];
     lineas.forEach((texto,j) => {
       const parrafo = document.createElement("p"); parrafo.innerText = texto; details.appendChild(parrafo);
       if(j===0 && p.tabla){
@@ -2172,6 +2227,10 @@ function mostrarRevision(){
       enlace.rel = "noopener noreferrer";
       enlace.innerText = esBancoProcuraduria() && p.referencia_normativa ? p.referencia_normativa : "Consultar referencia";
       details.appendChild(enlace);
+    }
+    if(auto && p.fuente_formato && /^https?:\/\//.test(p.fuente_formato)){
+      const a=document.createElement("a");a.href=p.fuente_formato;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Referencia del formato histórico";
+      details.append(document.createElement("br"),a);
     }
     box.appendChild(details);
   });
@@ -2191,10 +2250,13 @@ function reiniciarSimulacro(){
     preguntas = barajarPorCasos([1,2,3].flatMap(banco =>
       fisherYates(bancoMezclaPGN.filter(p => p.bancoOrigen === banco)).slice(0,10)));
     modoExamen = accesoActual.modoExamen === true;
+  }else if(accesoActual?.comportamental && !modoRepaso){
+    preguntas=barajarPorCasos([...preguntas]);
   }
   clearInterval(intervaloReloj);
   indiceActual = 0;
   respuestasUsuario = {};
+  repartosPGN = {};
   preguntasValidadas = {};
   ordenOpciones = {};
   examenFinalizado = false;
