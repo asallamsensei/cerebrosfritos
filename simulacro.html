@@ -174,6 +174,14 @@ h1{
   margin:0;
 }
 
+.tabla-pgn{margin:14px 0;overflow:auto;border:1px solid rgba(255,255,255,.18);border-radius:10px}
+.tabla-pgn table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.4}
+.tabla-pgn caption{text-align:left;padding:10px 12px;font-weight:700;color:var(--text);background:rgba(255,255,255,.045)}
+.tabla-pgn th,.tabla-pgn td{padding:9px 12px;border-top:1px solid rgba(255,255,255,.16);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.tabla-pgn thead th{background:rgba(125,92,255,.15);color:var(--text)}
+.tabla-pgn tbody th{font-weight:600}
+.tabla-pgn tbody tr:nth-child(even){background:rgba(255,255,255,.035)}
+@media(max-width:560px){.tabla-pgn th,.tabla-pgn td{padding:7px 8px;font-size:13px}}
 .opciones{
   display:grid;
   gap:10px;
@@ -561,6 +569,7 @@ h1{
             Cargando preguntas...
           </p>
 
+          <div id="tablaPregunta" class="tabla-pgn hidden"></div>
           <div class="opciones" id="opciones"></div>
 
           <div class="feedback" id="feedback">
@@ -885,8 +894,8 @@ const ACCESOS = {
   "licencias1076_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Decreto 1076 de 2015 · Estudio","subtitulo":"3PU-17 · Arts. 2.2.2.3.2.2 y 2.2.2.3.2.3 · Autoridades competentes en licenciamiento · 20 preguntas","archivo":"data/simulacro_pgn_licencias1076_20.json","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=78153","comportamental":false},
   "disciplinario1952": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Ley 1952 de 2019","subtitulo":"3PU-17 · Arts. 12, 38–39 y 86 · Código General Disciplinario · 20 preguntas","archivo":"data/simulacro_pgn_disciplinario1952_20.json","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm","comportamental":false},
   "disciplinario1952_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Ley 1952 de 2019 · Estudio","subtitulo":"3PU-17 · Arts. 12, 38–39 y 86 · Código General Disciplinario · 20 preguntas","archivo":"data/simulacro_pgn_disciplinario1952_20.json","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/gi/gi/docs/ley_1952_2019.htm","comportamental":false},
-  "competenciaspgn": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Competencias comportamentales","subtitulo":"3PU-17 · Diccionario de la Procuraduría · Seis competencias del cargo · 30 preguntas","archivo":"data/simulacro_pgn_competenciaspgn_30_v4.json","revisionBanco":"2026-12-28-v4","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/portal/media/file/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf","comportamental":true},
-  "competenciaspgn_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Competencias comportamentales · Estudio","subtitulo":"3PU-17 · Diccionario de la Procuraduría · Seis competencias del cargo · 30 preguntas","archivo":"data/simulacro_pgn_competenciaspgn_30_v4.json","revisionBanco":"2026-12-28-v4","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/portal/media/file/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf","comportamental":true},
+  "competenciaspgn": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Competencias comportamentales","subtitulo":"3PU-17 · Diccionario de la Procuraduría · Seis competencias del cargo · 30 preguntas","archivo":"data/simulacro_pgn_competenciaspgn_30_v5.json","revisionBanco":"2026-12-28-v5","ordenAleatorio":true,"modoExamen":true,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/portal/media/file/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf","comportamental":true},
+  "competenciaspgn_estudio": {"estudiante":"Preparación profesional","titulo":"Procuraduría · Competencias comportamentales · Estudio","subtitulo":"3PU-17 · Diccionario de la Procuraduría · Seis competencias del cargo · 30 preguntas","archivo":"data/simulacro_pgn_competenciaspgn_30_v5.json","revisionBanco":"2026-12-28-v5","ordenAleatorio":true,"modoExamen":false,"minutos":30,"esPGNTematico":true,"fuenteTematica":"https://apps.procuraduria.gov.co/portal/media/file/DICCIONARIO%20DE%20COMPETENCIAS%20COMPORTAMENTALES%205-JUL-12.pdf","comportamental":true},
 
 
   "constitucion": {
@@ -1403,6 +1412,24 @@ function cargarSimulacro(archivo, ordenAleatorio = true){
     });
 }
 
+function tablaPGNValida(t){
+  if(t == null) return true;
+  return typeof t.titulo === "string" && t.titulo.trim() && Array.isArray(t.encabezados) &&
+    t.encabezados.length >= 2 && t.encabezados.length <= 5 &&
+    t.encabezados.every(v=>typeof v==="string" && v.trim()) &&
+    Array.isArray(t.filas) && t.filas.length>0 && t.filas.length<=20 &&
+    t.filas.every(r=>Array.isArray(r) && r.length===t.encabezados.length && r.every(v=>typeof v==="string" && v.trim()));
+}
+function construirTablaPGN(t){
+  if(!t || !tablaPGNValida(t)) return null;
+  const table=document.createElement("table"), caption=table.createCaption();
+  caption.textContent=t.titulo;
+  const header=table.createTHead().insertRow();
+  t.encabezados.forEach(v=>{const th=document.createElement("th");th.scope="col";th.textContent=v;header.appendChild(th)});
+  const body=table.createTBody();
+  t.filas.forEach(f=>{const row=body.insertRow();f.forEach((v,i)=>{if(i===0){const th=document.createElement("th");th.scope="row";th.textContent=v;row.appendChild(th)}else row.insertCell().textContent=v})});
+  return table;
+}
 function prepararPreguntas(data, ordenAleatorio){
   if(!Array.isArray(data) || !data.length) throw new Error("El JSON debe contener una lista de preguntas.");
   const ids = new Set();
@@ -1410,7 +1437,7 @@ function prepararPreguntas(data, ordenAleatorio){
     if(!p || p.id == null || ids.has(p.id) || typeof p.pregunta !== "string" || !p.pregunta.trim()
       || !p.opciones || typeof p.opciones !== "object" || Array.isArray(p.opciones)
       || !Object.hasOwn(p.opciones, String(p.respuesta).toLowerCase())
-      || Object.values(p.opciones).some(op => typeof op !== "string" || !op.trim())){
+      || Object.values(p.opciones).some(op => typeof op !== "string" || !op.trim()) || !tablaPGNValida(p.tabla)){
       throw new Error(`Revisa la estructura de la pregunta ${i + 1}.`);
     }
     ids.add(p.id);
@@ -1545,6 +1572,13 @@ function configurarModo(){
       enlace.rel = "noopener noreferrer";
       enlace.textContent = "Consulta la fuente oficial";
       aviso.append(document.createTextNode(" "), enlace);
+      if(accesoActual.comportamental){
+        const formato=document.createElement("a");
+        formato.href="competencias-pgn-formatos.html";
+        formato.target="_blank"; formato.rel="noopener noreferrer";
+        formato.textContent="Practicar formatos históricos";
+        aviso.append(document.createTextNode(" · "),formato);
+      }
     }
   }
   if(modoRepaso){
@@ -1656,6 +1690,11 @@ function renderPregunta(){
   document.getElementById("pregunta").innerText =
     p.pregunta || "Pregunta sin texto.";
 
+  const tablaBox = document.getElementById("tablaPregunta");
+  tablaBox.replaceChildren();
+  const tabla = construirTablaPGN(p.tabla);
+  tablaBox.classList.toggle("hidden", !tabla);
+  if(tabla) tablaBox.appendChild(tabla);
   const opcionesBox = document.getElementById("opciones");
   opcionesBox.innerHTML = "";
 
@@ -2083,7 +2122,13 @@ function mostrarRevision(){
     summary.innerText = `${i+1}. ${bien ? "Correcta" : elegida ? "Incorrecta" : "Sin responder"} · ${p.tema || "General"}`;
     details.appendChild(summary);
     const lineas = [p.pregunta, `Tu respuesta: ${elegida ? p.opciones[elegida] : "Sin responder"}`, `Respuesta correcta: ${p.opciones[correcta]}`, p.explicacion || "Sin explicación disponible."];
-    lineas.forEach(texto => { const parrafo = document.createElement("p"); parrafo.innerText = texto; details.appendChild(parrafo); });
+    lineas.forEach((texto,j) => {
+      const parrafo = document.createElement("p"); parrafo.innerText = texto; details.appendChild(parrafo);
+      if(j===0 && p.tabla){
+        const tabla=construirTablaPGN(p.tabla);
+        if(tabla){const cont=document.createElement("div");cont.className="tabla-pgn";cont.appendChild(tabla);details.appendChild(cont);}
+      }
+    });
     if(p.fuente_conceptual && /^https?:\/\//.test(p.fuente_conceptual)){
       const enlace = document.createElement("a");
       enlace.href = p.fuente_conceptual;
